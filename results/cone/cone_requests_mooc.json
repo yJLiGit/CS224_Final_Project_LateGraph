@@ -1,0 +1,35 @@
+{
+ "data": "mooc",
+ "steps": 309,
+ "window_updates": 35109,
+ "requests": {
+  "user": {
+   "requests": 300,
+   "events_median": 17.0,
+   "expected": 0.7690441587425253,
+   "median": 0.9129703624601114,
+   "effective": 0.9033333333333333
+  },
+  "batch1": {
+   "requests": 300,
+   "events_median": 1.0,
+   "expected": 0.31739572065397537,
+   "median": 0.0,
+   "effective": 0.4533333333333333
+  },
+  "batch10": {
+   "requests": 300,
+   "events_median": 10.0,
+   "expected": 0.7824350669628243,
+   "median": 0.8711680251149863,
+   "effective": 0.9933333333333333
+  },
+  "batch100": {
+   "requests": 300,
+   "events_median": 100.0,
+   "expected": 0.9372570867337022,
+   "median": 0.9430968934136992,
+   "effective": 1.0
+  }
+ }
+}

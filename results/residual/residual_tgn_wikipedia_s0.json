@@ -1,0 +1,34 @@
+{
+ "config": {
+  "data": "wikipedia",
+  "model": "tgn_wikipedia_s0",
+  "K": 1000,
+  "jdel": 0.5,
+  "after": 50,
+  "seed": 0,
+  "every": 10,
+  "threads": 2
+ },
+ "rho": null,
+ "steps": 50,
+ "changed_nodes": 2034,
+ "residual_users_A_median": 0.8184964656829834,
+ "residual_users_B_max": 1.638404369354248,
+ "max_residual": 1.8914172649383545,
+ "users_A_upd_0_0": {
+  "n": 141,
+  "median_residual": 1.0700583457946777
+ },
+ "users_A_upd_1_4": {
+  "n": 143,
+  "median_residual": 0.8178117275238037
+ },
+ "users_A_upd_5_19": {
+  "n": 40,
+  "median_residual": 0.13061121106147766
+ },
+ "users_A_upd_20_1000000000": {
+  "n": 14,
+  "median_residual": 0.023648500442504883
+ }
+}

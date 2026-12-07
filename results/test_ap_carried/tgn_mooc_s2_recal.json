@@ -1,0 +1,8 @@
+{
+ "model": "tgn_mooc_s2_recal",
+ "data": "mooc",
+ "test_ap": 0.8347764035658949,
+ "val_ap": 0.8538627252723817,
+ "last_update_max": 2250150,
+ "t_last_val": 2250150
+}

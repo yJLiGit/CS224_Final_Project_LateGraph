@@ -1,0 +1,10 @@
+# round 21: attack the released memories of the noise mechanism (delta-bounded repair with coordinate-wise bounds, fallback to
+# exact repair above the budget, Gaussian noise fixed by the budget), with all and with 25 candidate pairs
+scripts/run_lira.py --data wikipedia --model tgn_wikipedia_s0_ssm0.9c0.8 --seed 0 --shadows 64 --threads 2 --methods mech:0.0005:0.01,mech:0.0005:0.005 --outdir lira_mech
+scripts/run_lira.py --data wikipedia --model tgn_wikipedia_s1_ssm0.9c0.8 --seed 1 --shadows 64 --threads 2 --methods mech:0.0005:0.01,mech:0.0005:0.005 --outdir lira_mech
+scripts/run_lira.py --data wikipedia --model tgn_wikipedia_s2_ssm0.9c0.8 --seed 2 --shadows 64 --threads 2 --methods mech:0.0005:0.01,mech:0.0005:0.005 --outdir lira_mech
+scripts/run_lira.py --data wikipedia --model tgn_wikipedia_s0_ssm0.9c0.8 --seed 0 --shadows 64 --threads 2 --methods mech:0.0005:0.01,mech:0.0005:0.005 --K 25 --outdir lira_mech
+scripts/run_lira.py --data wikipedia --model tgn_wikipedia_s1_ssm0.9c0.8 --seed 1 --shadows 64 --threads 2 --methods mech:0.0005:0.01,mech:0.0005:0.005 --K 25 --outdir lira_mech
+scripts/run_lira.py --data wikipedia --model tgn_wikipedia_s2_ssm0.9c0.8 --seed 2 --shadows 64 --threads 2 --methods mech:0.0005:0.01,mech:0.0005:0.005 --K 25 --outdir lira_mech
+scripts/run_lira.py --data mooc --model tgn_mooc_s0_ssm0.9c0.8_nemb --seed 0 --shadows 64 --threads 2 --methods mech:0.0005:0.01,mech:0.0005:0.005 --outdir lira_mech
+scripts/run_lira.py --data reddit --model tgn_reddit_s0_ssm0.9c0.8 --seed 0 --shadows 64 --threads 2 --methods mech:0.0005:0.01,mech:0.0005:0.005 --outdir lira_mech

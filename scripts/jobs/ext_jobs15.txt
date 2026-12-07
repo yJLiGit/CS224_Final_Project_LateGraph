@@ -1,0 +1,6 @@
+# Extended experiments, round 15: DyGFormer (memory-free baseline, DyGLib configuration) with test AP and the streaming MRR
+scripts/train_dygformer.py --data wikipedia --seed 0 --epochs 12 --threads 4
+scripts/train_dygformer.py --data mooc --seed 0 --epochs 8 --threads 4
+scripts/train_dygformer.py --data wikipedia --seed 1 --epochs 12 --threads 4
+scripts/train_dygformer.py --data wikipedia --seed 2 --epochs 12 --threads 4
+scripts/train_dygformer.py --data reddit --seed 0 --epochs 6 --threads 4

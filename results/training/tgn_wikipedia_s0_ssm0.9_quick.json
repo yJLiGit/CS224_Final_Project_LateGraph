@@ -1,0 +1,32 @@
+{
+ "dataset": "wikipedia",
+ "seed": 0,
+ "epochs": 1,
+ "best_epoch": 1,
+ "best_val_ap": 0.754907562734341,
+ "lam": 0.0,
+ "rho": 0.9,
+ "cfg": {
+  "memory_dim": 100,
+  "time_dim": 100,
+  "emb_dim": 100,
+  "n_neighbors": 10,
+  "emb": "attn",
+  "updater": "ssm",
+  "crnn_amin": 0.19999999999999996,
+  "crnn_c": 0.5,
+  "ssm_lmax": 0.8,
+  "proj_mean": 0.0,
+  "proj_std": 1.0
+ },
+ "history": [
+  {
+   "epoch": 1,
+   "loss": 1.2783960131586996,
+   "val_ap": 0.754907562734341,
+   "sec": 8.042054176330566
+  }
+ ],
+ "tag": "tgn_wikipedia_s0_ssm0.9_quick",
+ "wall_sec": 8.074907779693604
+}

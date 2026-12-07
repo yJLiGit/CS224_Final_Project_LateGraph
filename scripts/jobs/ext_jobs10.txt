@@ -1,0 +1,6 @@
+# Extended experiments, round 10: the same selective cell WITHOUT the contraction constraint (does contraction, or the
+# cell, cost the accuracy?); fading against a half-knowledge attacker; delta-bounded repair at K = 25
+scripts/train_tgn.py --data mooc --seed 0 --updater ssm --ssm_free --threads 2
+scripts/train_tgn.py --data mooc --seed 1 --updater ssm --ssm_free --threads 2
+scripts/train_tgn.py --data mooc --seed 2 --updater ssm --ssm_free --threads 2
+scripts/train_tgn.py --data wikipedia --seed 0 --updater ssm --ssm_free --threads 2

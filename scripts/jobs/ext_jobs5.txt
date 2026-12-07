@@ -1,0 +1,15 @@
+# Extended experiments, round 5: more seeds for the fading study on Reddit (200 steps after the request), and residuals
+scripts/train_tgn.py --data reddit --seed 1 --updater ssm --crho 0.9 --c 0.8 --threads 2
+scripts/train_tgn.py --data reddit --seed 2 --updater ssm --crho 0.9 --c 0.8 --threads 2
+scripts/run_lira.py --data reddit --model tgn_reddit_s1 --seed 1 --shadows 64 --threads 2 --methods store,reset --after 200 --save_pairs --outdir lira_fading
+scripts/run_lira.py --data reddit --model tgn_reddit_s2 --seed 2 --shadows 64 --threads 2 --methods store,reset --after 200 --save_pairs --outdir lira_fading
+scripts/run_lira.py --data reddit --model tgn_reddit_s1_crnn0.9 --seed 1 --shadows 64 --threads 2 --methods store,reset --after 200 --save_pairs --outdir lira_fading
+scripts/run_lira.py --data reddit --model tgn_reddit_s2_crnn0.9 --seed 2 --shadows 64 --threads 2 --methods store,reset --after 200 --save_pairs --outdir lira_fading
+scripts/run_lira.py --data reddit --model tgn_reddit_s1_ssm0.9c0.8 --seed 1 --shadows 64 --threads 2 --methods store,reset --after 200 --save_pairs --outdir lira_fading
+scripts/run_lira.py --data reddit --model tgn_reddit_s2_ssm0.9c0.8 --seed 2 --shadows 64 --threads 2 --methods store,reset --after 200 --save_pairs --outdir lira_fading
+scripts/run_residual.py --data reddit --model tgn_reddit_s1 --seed 1 --after 200
+scripts/run_residual.py --data reddit --model tgn_reddit_s2 --seed 2 --after 200
+scripts/run_residual.py --data reddit --model tgn_reddit_s1_crnn0.9 --seed 1 --after 200
+scripts/run_residual.py --data reddit --model tgn_reddit_s2_crnn0.9 --seed 2 --after 200
+scripts/run_residual.py --data reddit --model tgn_reddit_s1_ssm0.9c0.8 --seed 1 --after 200
+scripts/run_residual.py --data reddit --model tgn_reddit_s2_ssm0.9c0.8 --seed 2 --after 200

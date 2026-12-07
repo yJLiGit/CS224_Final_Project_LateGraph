@@ -1,0 +1,8 @@
+{
+ "model": "tgn_mooc_s0_mixer_k20_dyglib_p3_ep40",
+ "data": "mooc",
+ "test_ap": 0.7263903560060342,
+ "val_ap_recomputed": 0.7277823640718363,
+ "val_ap": 0.7277823640718363,
+ "order": "eval"
+}

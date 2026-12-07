@@ -1,0 +1,56 @@
+{
+ "info": {
+  "J": 309,
+  "test_events": 61763,
+  "late_frac": 0.20016838610172272,
+  "never_received": 569,
+  "late_steps_median": 10.0,
+  "late_steps_p90": 34.0,
+  "late_steps_max": 267,
+  "queries": 61763
+ },
+ "methods": {
+  "oracle": {
+   "mrr": 0.2661425471305847,
+   "mrr_hist": 0.26470130681991577,
+   "total_updates": 35017,
+   "normal_updates": 35017,
+   "repair_updates": 0,
+   "sec": 0.30717443116009235,
+   "repairs": 0,
+   "fallback": 0,
+   "skipped": 0,
+   "max_window": 0,
+   "cost_x_normal": 1.0
+  }
+ },
+ "strata": {
+  "in_transit_frac": 0.6155627155416673,
+  "hub_frac": 0.15546524618298982,
+  "methods": {
+   "oracle": {
+    "in_transit": 0.2623564302921295,
+    "not_in_transit": 0.2722048759460449,
+    "hub_items": 0.5919985771179199,
+    "tail_items": 0.20615771412849426
+   }
+  }
+ },
+ "config": {
+  "data": "mooc",
+  "model": "tgn_mooc_s3_ssm0.9c0.8_nemb",
+  "delay": "rand",
+  "seed": 3,
+  "p": 0.2,
+  "med": 2.0,
+  "bq": 200,
+  "max_steps": null,
+  "methods": "oracle",
+  "threads": 2,
+  "amend": 1,
+  "max_queries": null,
+  "no_index": false,
+  "out": null
+ },
+ "wall_sec": 5.225031852722168
+}

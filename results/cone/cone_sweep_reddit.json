@@ -1,0 +1,162 @@
+{
+ "data": "reddit",
+ "max_events": 100000,
+ "configs": {
+  "last|50": {
+   "steps": 2000,
+   "step_events": 50,
+   "edits": 1000,
+   "effective": 0.93,
+   "recent": {
+    "n": 29,
+    "expected": 0.01833740347610879,
+    "median_effective": 0.014106583072100314
+   },
+   "mid": {
+    "n": 80,
+    "expected": 0.10172097963138035,
+    "median_effective": 0.06371311689442075
+   },
+   "old": {
+    "n": 595,
+    "expected": 0.6951637858454368,
+    "median_effective": 0.8237840754348552
+   },
+   "all": {
+    "n": 1000,
+    "expected": 0.5624588138770691,
+    "median_effective": 0.724345722744241
+   }
+  },
+  "mean|50": {
+   "steps": 2000,
+   "step_events": 50,
+   "edits": 1000,
+   "effective": 0.996,
+   "recent": {
+    "n": 13,
+    "expected": 0.042331289066912095,
+    "median_effective": 0.018450370519735845
+   },
+   "mid": {
+    "n": 110,
+    "expected": 0.20117629491897535,
+    "median_effective": 0.19608885110001062
+   },
+   "old": {
+    "n": 584,
+    "expected": 0.845163866929404,
+    "median_effective": 0.8749082776995045
+   },
+   "all": {
+    "n": 1000,
+    "expected": 0.6964108948279943,
+    "median_effective": 0.8181482038561969
+   }
+  },
+  "last|200": {
+   "steps": 500,
+   "step_events": 200,
+   "edits": 1000,
+   "effective": 0.82,
+   "recent": {
+    "n": 22,
+    "expected": 0.0026053000158218873,
+    "median_effective": 0.0024975024975024975
+   },
+   "mid": {
+    "n": 71,
+    "expected": 0.026004312718856032,
+    "median_effective": 0.011967013075818125
+   },
+   "old": {
+    "n": 615,
+    "expected": 0.46675098964779765,
+    "median_effective": 0.6731908173049805
+   },
+   "all": {
+    "n": 1000,
+    "expected": 0.3482756305300598,
+    "median_effective": 0.48395822067617356
+   }
+  },
+  "mean|200": {
+   "steps": 500,
+   "step_events": 200,
+   "edits": 1000,
+   "effective": 0.995,
+   "recent": {
+    "n": 22,
+    "expected": 0.018303239863760288,
+    "median_effective": 0.005697050938337802
+   },
+   "mid": {
+    "n": 74,
+    "expected": 0.16762739876227242,
+    "median_effective": 0.14872746553552493
+   },
+   "old": {
+    "n": 602,
+    "expected": 0.8216317970523929,
+    "median_effective": 0.8547690573351507
+   },
+   "all": {
+    "n": 1000,
+    "expected": 0.6730228621319718,
+    "median_effective": 0.7965515248106889
+   }
+  },
+  "last|1000": {
+   "steps": 100,
+   "step_events": 1000,
+   "edits": 1000,
+   "effective": 0.647,
+   "recent": {
+    "n": 22,
+    "expected": 0.0002628844620186612,
+    "median_effective": 0.001122334455667789
+   },
+   "mid": {
+    "n": 82,
+    "expected": 0.0012375574443498508,
+    "median_effective": 0.0010927255697783327
+   },
+   "old": {
+    "n": 597,
+    "expected": 0.12120902223551923,
+    "median_effective": 0.08762357652358904
+   },
+   "all": {
+    "n": 1000,
+    "expected": 0.07553075543728885,
+    "median_effective": 0.005358602524900851
+   }
+  },
+  "mean|1000": {
+   "steps": 100,
+   "step_events": 1000,
+   "edits": 1000,
+   "effective": 0.995,
+   "recent": {
+    "n": 16,
+    "expected": 0.020615451567832524,
+    "median_effective": 0.009308504546599785
+   },
+   "mid": {
+    "n": 79,
+    "expected": 0.07638395736070736,
+    "median_effective": 0.058829961727720065
+   },
+   "old": {
+    "n": 595,
+    "expected": 0.7467603517903043,
+    "median_effective": 0.7687642153146323
+   },
+   "all": {
+    "n": 1000,
+    "expected": 0.5668727702034903,
+    "median_effective": 0.6845318714393206
+   }
+  }
+ }
+}

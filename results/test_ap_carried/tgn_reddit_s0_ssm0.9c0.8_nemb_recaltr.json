@@ -1,0 +1,8 @@
+{
+ "model": "tgn_reddit_s0_ssm0.9c0.8_nemb_recaltr",
+ "data": "reddit",
+ "test_ap": 0.9852372946058477,
+ "val_ap": 0.9863601504474535,
+ "last_update_max": 2261811,
+ "t_last_val": 2261811
+}

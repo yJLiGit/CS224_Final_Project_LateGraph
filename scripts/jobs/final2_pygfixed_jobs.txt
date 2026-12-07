@@ -1,0 +1,4 @@
+# test AP of the TGN models with PyG's two TGN bugs fixed, both protocols (scripts/pyg_fixes/)
+scripts/pyg_fixes/eval_with_fixes.sh tgn_wikipedia_s0 tgn_wikipedia_s1 tgn_wikipedia_s2 tgn_wikipedia_s3 tgn_wikipedia_s4
+scripts/pyg_fixes/eval_with_fixes.sh tgn_mooc_s0 tgn_mooc_s1 tgn_mooc_s2 tgn_mooc_s3 tgn_mooc_s4
+scripts/pyg_fixes/eval_with_fixes.sh tgn_reddit_s0 tgn_reddit_s1 tgn_reddit_s2 tgn_lastfm_s0 tgn_lastfm_s1 tgn_lastfm_s2

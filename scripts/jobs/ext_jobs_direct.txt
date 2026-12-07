@@ -1,0 +1,41 @@
+# Extended-experiment runs that were started by hand rather than from a job list (in order); run with the job runner like the others.
+# First trials of the contractive SSM and of static node embeddings
+scripts/train_tgn.py --data mooc --seed 0 --updater ssm --crho 0.99 --c 0.9 --threads 2
+scripts/train_tgn.py --data mooc --seed 0 --updater ssm --crho 0.9 --c 0.8 --ssm_heads 1 --threads 2
+scripts/train_tgn.py --data mooc --seed 0 --updater ssm --crho 0.99 --c 0.9 --ssm_heads 1 --threads 2
+scripts/train_tgn.py --data wikipedia --seed 0 --updater ssm --crho 0.9 --c 0.8 --ssm_heads 1 --threads 2
+scripts/train_tgn.py --data mooc --seed 0 --node_emb --threads 2
+scripts/train_tgn.py --data mooc --seed 0 --updater ssm --crho 0.9 --c 0.8 --node_emb --threads 2
+scripts/train_tgn.py --data mooc --seed 0 --emb mixer --node_emb --threads 2
+scripts/train_tgn.py --data wikipedia --seed 0 --node_emb --node_emb_std 0 --threads 2
+scripts/train_tgn.py --data wikipedia --seed 0 --updater ssm --crho 0.9 --c 0.8 --node_emb --node_emb_std 0 --threads 2
+scripts/train_tgn.py --data mooc --seed 0 --updater ssm --crho 0.9 --c 0.8 --node_emb --node_emb_std 0 --threads 2
+# What log-only deletion leaves in the memory (Proposition 5); Reddit seeds 1-2 are in ext_jobs5.txt
+scripts/run_residual.py --data wikipedia --model tgn_wikipedia_s0 --after 50 --seed 0
+scripts/run_residual.py --data wikipedia --model tgn_wikipedia_s0_ssm0.9c0.8 --after 50 --seed 0
+scripts/run_residual.py --data wikipedia --model tgn_wikipedia_s0_crnn0.9 --after 50 --seed 0
+scripts/run_residual.py --data wikipedia --model tgn_wikipedia_s1 --after 50 --seed 1
+scripts/run_residual.py --data wikipedia --model tgn_wikipedia_s1_ssm0.9c0.8 --after 50 --seed 1
+scripts/run_residual.py --data wikipedia --model tgn_wikipedia_s1_crnn0.9 --after 50 --seed 1
+scripts/run_residual.py --data wikipedia --model tgn_wikipedia_s2 --after 50 --seed 2
+scripts/run_residual.py --data wikipedia --model tgn_wikipedia_s2_ssm0.9c0.8 --after 50 --seed 2
+scripts/run_residual.py --data wikipedia --model tgn_wikipedia_s2_crnn0.9 --after 50 --seed 2
+scripts/run_residual.py --data reddit --model tgn_reddit_s0 --after 200
+scripts/run_residual.py --data reddit --model tgn_reddit_s0_ssm0.9c0.8 --after 200
+scripts/run_residual.py --data reddit --model tgn_reddit_s0_crnn0.9 --after 200
+scripts/run_residual.py --data mooc --model tgn_mooc_s0 --after 100
+scripts/run_residual.py --data mooc --model tgn_mooc_s0_ssm0.9c0.8 --after 100
+scripts/run_residual.py --data mooc --model tgn_mooc_s0_ssm0.9c0.8_nemb --after 100
+# The weight attack (after the shadows of ext_jobs.txt / ext_jobs2.txt), with the positive control
+scripts/run_shadow_weights.py --data wikipedia --seed 0 --shadows 16 --attack --threads 4
+scripts/run_shadow_weights.py --data wikipedia --seed 0 --shadows 16 --attack --node_emb --threads 4
+# What a formal guarantee would cost
+scripts/run_noise_utility.py --data wikipedia --model tgn_wikipedia_s0_ssm0.9c0.8 --trials 50 --threads 4
+scripts/run_noise_utility.py --data mooc --model tgn_mooc_s0_ssm0.9c0.8_nemb --trials 50 --threads 4
+scripts/run_noise_utility.py --data reddit --model tgn_reddit_s0_ssm0.9c0.8_nemb --trials 50 --threads 4
+# Structural analyses and timing (the timing on an otherwise idle machine)
+scripts/data_stats.py
+scripts/cone_percolation.py --data wikipedia mooc reddit lastfm tgbl-review --edits 2000 --window 500
+scripts/cone_sweep.py --data wikipedia mooc reddit lastfm --edits 1000
+scripts/bench_bitexact.py --data wikipedia mooc reddit --trials 100 --window 100
+scripts/bench_auto.py --data wikipedia mooc reddit lastfm --threads 4 --trials 200 --window 500

@@ -1,0 +1,89 @@
+# Extended experiments v3 (2): recalibration of the fixed-encoder models and 10-epoch recalibrations; noisy contractive memories at the
+# operating points of the waiting certificate; longer training (patience) of TGN and the memory-free baselines
+scripts/train_dygformer.py --data mooc --seed 0 --time_init dyglib --epochs 30 --patience 3 --threads 4
+scripts/train_tgn.py --data wikipedia --seed 0 --emb mixer --n_neighbors 20 --mixer_dyglib --epochs 40 --patience 3 --threads 2
+scripts/train_tgn.py --data mooc --seed 0 --emb mixer --n_neighbors 20 --mixer_dyglib --epochs 40 --patience 3 --threads 2
+scripts/train_tgn.py --data lastfm --seed 0 --updater ssm --crho 0.3 --c 0.2 --threads 2
+scripts/train_tgn.py --data lastfm --seed 0 --updater ssm --crho 0.3 --c 0.2 --ssm_noise 0.2 --threads 2
+scripts/train_tgn.py --data lastfm --seed 0 --updater ssm --crho 0.9 --c 0.8 --threads 2
+scripts/train_tgn.py --data lastfm --seed 0 --updater ssm --crho 0.9 --c 0.8 --ssm_noise 0.2 --threads 2
+scripts/train_tgn.py --data reddit --seed 0 --updater ssm --crho 0.3 --c 0.2 --threads 2
+scripts/train_tgn.py --data reddit --seed 0 --updater ssm --crho 0.3 --c 0.2 --ssm_noise 0.05 --threads 2
+scripts/train_tgn.py --data reddit --seed 0 --updater ssm --crho 0.3 --c 0.2 --ssm_noise 0.2 --threads 2
+scripts/train_tgn.py --data reddit --seed 0 --updater ssm --crho 0.5 --c 0.4 --ssm_noise 0.2 --threads 2
+scripts/train_tgn.py --data reddit --seed 0 --updater ssm --crho 0.9 --c 0.8 --ssm_noise 0.2 --threads 2
+scripts/train_tgn.py --data wikipedia --seed 0 --updater ssm --crho 0.3 --c 0.2 --threads 2
+scripts/train_tgn.py --data wikipedia --seed 0 --updater ssm --crho 0.3 --c 0.2 --ssm_noise 0.05 --threads 2
+scripts/train_tgn.py --data wikipedia --seed 0 --updater ssm --crho 0.3 --c 0.2 --ssm_noise 0.2 --threads 2
+scripts/train_tgn.py --data wikipedia --seed 0 --updater ssm --crho 0.5 --c 0.4 --ssm_noise 0.2 --threads 2
+scripts/train_tgn.py --data wikipedia --seed 0 --updater ssm --crho 0.9 --c 0.8 --ssm_noise 0.2 --threads 2
+scripts/train_tgn.py --data mooc --seed 0 --updater ssm --crho 0.3 --c 0.2 --threads 2
+scripts/train_tgn.py --data mooc --seed 0 --updater ssm --crho 0.3 --c 0.2 --ssm_noise 0.05 --threads 2
+scripts/train_tgn.py --data mooc --seed 0 --updater ssm --crho 0.3 --c 0.2 --ssm_noise 0.2 --threads 2
+scripts/train_tgn.py --data mooc --seed 0 --updater ssm --crho 0.5 --c 0.4 --ssm_noise 0.2 --threads 2
+scripts/train_tgn.py --data mooc --seed 0 --updater ssm --crho 0.9 --c 0.8 --ssm_noise 0.2 --threads 2
+scripts/train_tgn.py --data reddit --seed 0 --epochs 60 --patience 5 --threads 2
+scripts/train_tgn.py --data reddit --seed 0 --time_enc fixed --epochs 60 --patience 5 --threads 2
+scripts/train_tgn.py --data reddit --seed 0 --emb nomem --epochs 60 --patience 5 --threads 2
+scripts/train_tgn.py --data wikipedia --seed 0 --epochs 60 --patience 5 --threads 2
+scripts/train_tgn.py --data wikipedia --seed 0 --time_enc fixed --epochs 60 --patience 5 --threads 2
+scripts/train_tgn.py --data wikipedia --seed 0 --emb nomem --epochs 60 --patience 5 --threads 2
+scripts/train_tgn.py --data mooc --seed 0 --epochs 60 --patience 5 --threads 2
+scripts/train_tgn.py --data mooc --seed 0 --time_enc fixed --epochs 60 --patience 5 --threads 2
+scripts/train_tgn.py --data mooc --seed 0 --emb nomem --epochs 60 --patience 5 --threads 2
+scripts/recalibrate.py --model tgn_mooc_s0_tefixed --epochs 3 --threads 2
+scripts/recalibrate.py --model tgn_mooc_s1_tefixed --epochs 3 --threads 2
+scripts/recalibrate.py --model tgn_mooc_s2_tefixed --epochs 3 --threads 2
+scripts/recalibrate.py --model tgn_mooc_s3_tefixed --epochs 3 --threads 2
+scripts/recalibrate.py --model tgn_mooc_s4_tefixed --epochs 3 --threads 2
+scripts/recalibrate.py --model tgn_wikipedia_s0_tefixed --epochs 3 --threads 2
+scripts/recalibrate.py --model tgn_wikipedia_s1_tefixed --epochs 3 --threads 2
+scripts/recalibrate.py --model tgn_wikipedia_s2_tefixed --epochs 3 --threads 2
+scripts/recalibrate.py --model tgn_reddit_s0_tefixed --epochs 3 --threads 2
+scripts/recalibrate.py --model tgn_reddit_s1_tefixed --epochs 3 --threads 2
+scripts/recalibrate.py --model tgn_reddit_s2_tefixed --epochs 3 --threads 2
+scripts/recalibrate.py --model tgn_mooc_s0 --epochs 10 --threads 2
+scripts/recalibrate.py --model tgn_mooc_s0_tefixed --epochs 10 --threads 2
+scripts/recalibrate.py --model tgn_mooc_s1 --epochs 10 --threads 2
+scripts/recalibrate.py --model tgn_mooc_s1_tefixed --epochs 10 --threads 2
+scripts/recalibrate.py --model tgn_mooc_s2 --epochs 10 --threads 2
+scripts/recalibrate.py --model tgn_mooc_s2_tefixed --epochs 10 --threads 2
+scripts/recalibrate.py --model tgn_mooc_s3 --epochs 10 --threads 2
+scripts/recalibrate.py --model tgn_mooc_s3_tefixed --epochs 10 --threads 2
+scripts/recalibrate.py --model tgn_mooc_s4 --epochs 10 --threads 2
+scripts/recalibrate.py --model tgn_mooc_s4_tefixed --epochs 10 --threads 2
+scripts/eval_test_ap.py --threads 2 --models tgn_mooc_s0_tefixed_recal tgn_mooc_s1_tefixed_recal tgn_mooc_s2_tefixed_recal tgn_mooc_s3_tefixed_recal tgn_mooc_s4_tefixed_recal tgn_wikipedia_s0_tefixed_recal tgn_wikipedia_s1_tefixed_recal tgn_wikipedia_s2_tefixed_recal tgn_reddit_s0_tefixed_recal tgn_reddit_s1_tefixed_recal  # needs: tgn_mooc_s0_tefixed_recal.pt tgn_mooc_s1_tefixed_recal.pt tgn_mooc_s2_tefixed_recal.pt tgn_mooc_s3_tefixed_recal.pt tgn_mooc_s4_tefixed_recal.pt tgn_wikipedia_s0_tefixed_recal.pt tgn_wikipedia_s1_tefixed_recal.pt tgn_wikipedia_s2_tefixed_recal.pt tgn_reddit_s0_tefixed_recal.pt tgn_reddit_s1_tefixed_recal.pt
+scripts/eval_test_ap.py --threads 2 --models tgn_reddit_s2_tefixed_recal tgn_mooc_s0_recal10 tgn_mooc_s0_tefixed_recal10 tgn_mooc_s1_recal10 tgn_mooc_s1_tefixed_recal10 tgn_mooc_s2_recal10 tgn_mooc_s2_tefixed_recal10 tgn_mooc_s3_recal10 tgn_mooc_s3_tefixed_recal10 tgn_mooc_s4_recal10  # needs: tgn_reddit_s2_tefixed_recal.pt tgn_mooc_s0_recal10.pt tgn_mooc_s0_tefixed_recal10.pt tgn_mooc_s1_recal10.pt tgn_mooc_s1_tefixed_recal10.pt tgn_mooc_s2_recal10.pt tgn_mooc_s2_tefixed_recal10.pt tgn_mooc_s3_recal10.pt tgn_mooc_s3_tefixed_recal10.pt tgn_mooc_s4_recal10.pt
+scripts/eval_test_ap.py --threads 2 --models tgn_mooc_s4_tefixed_recal10  # needs: tgn_mooc_s4_tefixed_recal10.pt
+scripts/eval_test_ap.py --carried --threads 2 --models tgn_mooc_s0_tefixed_recal tgn_mooc_s1_tefixed_recal tgn_mooc_s2_tefixed_recal tgn_mooc_s3_tefixed_recal tgn_mooc_s4_tefixed_recal tgn_wikipedia_s0_tefixed_recal tgn_wikipedia_s1_tefixed_recal tgn_wikipedia_s2_tefixed_recal tgn_reddit_s0_tefixed_recal tgn_reddit_s1_tefixed_recal  # needs: tgn_mooc_s0_tefixed_recal.pt tgn_mooc_s1_tefixed_recal.pt tgn_mooc_s2_tefixed_recal.pt tgn_mooc_s3_tefixed_recal.pt tgn_mooc_s4_tefixed_recal.pt tgn_wikipedia_s0_tefixed_recal.pt tgn_wikipedia_s1_tefixed_recal.pt tgn_wikipedia_s2_tefixed_recal.pt tgn_reddit_s0_tefixed_recal.pt tgn_reddit_s1_tefixed_recal.pt
+scripts/eval_test_ap.py --carried --threads 2 --models tgn_reddit_s2_tefixed_recal tgn_mooc_s0_recal10 tgn_mooc_s0_tefixed_recal10 tgn_mooc_s1_recal10 tgn_mooc_s1_tefixed_recal10 tgn_mooc_s2_recal10 tgn_mooc_s2_tefixed_recal10 tgn_mooc_s3_recal10 tgn_mooc_s3_tefixed_recal10 tgn_mooc_s4_recal10  # needs: tgn_reddit_s2_tefixed_recal.pt tgn_mooc_s0_recal10.pt tgn_mooc_s0_tefixed_recal10.pt tgn_mooc_s1_recal10.pt tgn_mooc_s1_tefixed_recal10.pt tgn_mooc_s2_recal10.pt tgn_mooc_s2_tefixed_recal10.pt tgn_mooc_s3_recal10.pt tgn_mooc_s3_tefixed_recal10.pt tgn_mooc_s4_recal10.pt
+scripts/eval_test_ap.py --carried --threads 2 --models tgn_mooc_s4_tefixed_recal10  # needs: tgn_mooc_s4_tefixed_recal10.pt
+scripts/eval_test_ap.py --threads 2 --models tgn_lastfm_s0 tgn_lastfm_s1 tgn_lastfm_s2  # needs: tgn_lastfm_s0.pt tgn_lastfm_s1.pt tgn_lastfm_s2.pt
+scripts/eval_test_ap.py --carried --threads 2 --models tgn_lastfm_s0 tgn_lastfm_s1 tgn_lastfm_s2  # needs: tgn_lastfm_s0.pt tgn_lastfm_s1.pt tgn_lastfm_s2.pt
+scripts/eval_test_ap.py --threads 2 --models tgn_lastfm_s0_ssm0.3c0.2 tgn_lastfm_s0_ssm0.3c0.2n0.2 tgn_lastfm_s0_ssm0.9c0.8 tgn_lastfm_s0_ssm0.9c0.8n0.2 tgn_reddit_s0_ssm0.3c0.2 tgn_reddit_s0_ssm0.3c0.2n0.05 tgn_reddit_s0_ssm0.3c0.2n0.2 tgn_reddit_s0_ssm0.5c0.4n0.2 tgn_reddit_s0_ssm0.9c0.8n0.2 tgn_wikipedia_s0_ssm0.3c0.2  # needs: tgn_lastfm_s0_ssm0.3c0.2.pt tgn_lastfm_s0_ssm0.3c0.2n0.2.pt tgn_lastfm_s0_ssm0.9c0.8.pt tgn_lastfm_s0_ssm0.9c0.8n0.2.pt tgn_reddit_s0_ssm0.3c0.2.pt tgn_reddit_s0_ssm0.3c0.2n0.05.pt tgn_reddit_s0_ssm0.3c0.2n0.2.pt tgn_reddit_s0_ssm0.5c0.4n0.2.pt tgn_reddit_s0_ssm0.9c0.8n0.2.pt tgn_wikipedia_s0_ssm0.3c0.2.pt
+scripts/eval_test_ap.py --threads 2 --models tgn_wikipedia_s0_ssm0.3c0.2n0.05 tgn_wikipedia_s0_ssm0.3c0.2n0.2 tgn_wikipedia_s0_ssm0.5c0.4n0.2 tgn_wikipedia_s0_ssm0.9c0.8n0.2 tgn_mooc_s0_ssm0.3c0.2 tgn_mooc_s0_ssm0.3c0.2n0.05 tgn_mooc_s0_ssm0.3c0.2n0.2 tgn_mooc_s0_ssm0.5c0.4n0.2 tgn_mooc_s0_ssm0.9c0.8n0.2  # needs: tgn_wikipedia_s0_ssm0.3c0.2n0.05.pt tgn_wikipedia_s0_ssm0.3c0.2n0.2.pt tgn_wikipedia_s0_ssm0.5c0.4n0.2.pt tgn_wikipedia_s0_ssm0.9c0.8n0.2.pt tgn_mooc_s0_ssm0.3c0.2.pt tgn_mooc_s0_ssm0.3c0.2n0.05.pt tgn_mooc_s0_ssm0.3c0.2n0.2.pt tgn_mooc_s0_ssm0.5c0.4n0.2.pt tgn_mooc_s0_ssm0.9c0.8n0.2.pt
+scripts/eval_test_ap.py --carried --threads 2 --models tgn_lastfm_s0_ssm0.3c0.2 tgn_lastfm_s0_ssm0.3c0.2n0.2 tgn_lastfm_s0_ssm0.9c0.8 tgn_lastfm_s0_ssm0.9c0.8n0.2 tgn_reddit_s0_ssm0.3c0.2 tgn_reddit_s0_ssm0.3c0.2n0.05 tgn_reddit_s0_ssm0.3c0.2n0.2 tgn_reddit_s0_ssm0.5c0.4n0.2 tgn_reddit_s0_ssm0.9c0.8n0.2 tgn_wikipedia_s0_ssm0.3c0.2  # needs: tgn_lastfm_s0_ssm0.3c0.2.pt tgn_lastfm_s0_ssm0.3c0.2n0.2.pt tgn_lastfm_s0_ssm0.9c0.8.pt tgn_lastfm_s0_ssm0.9c0.8n0.2.pt tgn_reddit_s0_ssm0.3c0.2.pt tgn_reddit_s0_ssm0.3c0.2n0.05.pt tgn_reddit_s0_ssm0.3c0.2n0.2.pt tgn_reddit_s0_ssm0.5c0.4n0.2.pt tgn_reddit_s0_ssm0.9c0.8n0.2.pt tgn_wikipedia_s0_ssm0.3c0.2.pt
+scripts/eval_test_ap.py --carried --threads 2 --models tgn_wikipedia_s0_ssm0.3c0.2n0.05 tgn_wikipedia_s0_ssm0.3c0.2n0.2 tgn_wikipedia_s0_ssm0.5c0.4n0.2 tgn_wikipedia_s0_ssm0.9c0.8n0.2 tgn_mooc_s0_ssm0.3c0.2 tgn_mooc_s0_ssm0.3c0.2n0.05 tgn_mooc_s0_ssm0.3c0.2n0.2 tgn_mooc_s0_ssm0.5c0.4n0.2 tgn_mooc_s0_ssm0.9c0.8n0.2  # needs: tgn_wikipedia_s0_ssm0.3c0.2n0.05.pt tgn_wikipedia_s0_ssm0.3c0.2n0.2.pt tgn_wikipedia_s0_ssm0.5c0.4n0.2.pt tgn_wikipedia_s0_ssm0.9c0.8n0.2.pt tgn_mooc_s0_ssm0.3c0.2.pt tgn_mooc_s0_ssm0.3c0.2n0.05.pt tgn_mooc_s0_ssm0.3c0.2n0.2.pt tgn_mooc_s0_ssm0.5c0.4n0.2.pt tgn_mooc_s0_ssm0.9c0.8n0.2.pt
+scripts/run_stream.py --data lastfm --model tgn_lastfm_s0_ssm0.3c0.2 --delay rand --seed 0 --threads 2 --methods oracle
+scripts/run_stream.py --data lastfm --model tgn_lastfm_s0_ssm0.3c0.2n0.2 --delay rand --seed 0 --threads 2 --methods oracle
+scripts/run_stream.py --data lastfm --model tgn_lastfm_s0_ssm0.9c0.8 --delay rand --seed 0 --threads 2 --methods oracle
+scripts/run_stream.py --data lastfm --model tgn_lastfm_s0_ssm0.9c0.8n0.2 --delay rand --seed 0 --threads 2 --methods oracle
+scripts/run_stream.py --data reddit --model tgn_reddit_s0_ssm0.3c0.2 --delay rand --seed 0 --threads 2 --methods oracle
+scripts/run_stream.py --data reddit --model tgn_reddit_s0_ssm0.3c0.2n0.05 --delay rand --seed 0 --threads 2 --methods oracle
+scripts/run_stream.py --data reddit --model tgn_reddit_s0_ssm0.3c0.2n0.2 --delay rand --seed 0 --threads 2 --methods oracle
+scripts/run_stream.py --data reddit --model tgn_reddit_s0_ssm0.5c0.4n0.2 --delay rand --seed 0 --threads 2 --methods oracle
+scripts/run_stream.py --data reddit --model tgn_reddit_s0_ssm0.9c0.8n0.2 --delay rand --seed 0 --threads 2 --methods oracle
+scripts/run_stream.py --data wikipedia --model tgn_wikipedia_s0_ssm0.3c0.2 --delay rand --seed 0 --threads 2 --methods oracle
+scripts/run_stream.py --data wikipedia --model tgn_wikipedia_s0_ssm0.3c0.2n0.05 --delay rand --seed 0 --threads 2 --methods oracle
+scripts/run_stream.py --data wikipedia --model tgn_wikipedia_s0_ssm0.3c0.2n0.2 --delay rand --seed 0 --threads 2 --methods oracle
+scripts/run_stream.py --data wikipedia --model tgn_wikipedia_s0_ssm0.5c0.4n0.2 --delay rand --seed 0 --threads 2 --methods oracle
+scripts/run_stream.py --data wikipedia --model tgn_wikipedia_s0_ssm0.9c0.8n0.2 --delay rand --seed 0 --threads 2 --methods oracle
+scripts/run_stream.py --data mooc --model tgn_mooc_s0_ssm0.3c0.2 --delay rand --seed 0 --threads 2 --methods oracle
+scripts/run_stream.py --data mooc --model tgn_mooc_s0_ssm0.3c0.2n0.05 --delay rand --seed 0 --threads 2 --methods oracle
+scripts/run_stream.py --data mooc --model tgn_mooc_s0_ssm0.3c0.2n0.2 --delay rand --seed 0 --threads 2 --methods oracle
+scripts/run_stream.py --data mooc --model tgn_mooc_s0_ssm0.5c0.4n0.2 --delay rand --seed 0 --threads 2 --methods oracle
+scripts/run_stream.py --data mooc --model tgn_mooc_s0_ssm0.9c0.8n0.2 --delay rand --seed 0 --threads 2 --methods oracle
+scripts/eval_test_ap.py --threads 2 --models tgn_reddit_s0_p5_ep60 tgn_reddit_s0_tefixed_p5_ep60 tgn_reddit_s0_nomem_p5_ep60 tgn_wikipedia_s0_p5_ep60 tgn_wikipedia_s0_tefixed_p5_ep60 tgn_wikipedia_s0_nomem_p5_ep60 tgn_mooc_s0_p5_ep60 tgn_mooc_s0_tefixed_p5_ep60 tgn_mooc_s0_nomem_p5_ep60 tgn_wikipedia_s0_mixer_k20_dyglib_p3_ep40  # needs: tgn_reddit_s0_p5_ep60.pt tgn_reddit_s0_tefixed_p5_ep60.pt tgn_reddit_s0_nomem_p5_ep60.pt tgn_wikipedia_s0_p5_ep60.pt tgn_wikipedia_s0_tefixed_p5_ep60.pt tgn_wikipedia_s0_nomem_p5_ep60.pt tgn_mooc_s0_p5_ep60.pt tgn_mooc_s0_tefixed_p5_ep60.pt tgn_mooc_s0_nomem_p5_ep60.pt tgn_wikipedia_s0_mixer_k20_dyglib_p3_ep40.pt
+scripts/eval_test_ap.py --threads 2 --models tgn_mooc_s0_mixer_k20_dyglib_p3_ep40  # needs: tgn_mooc_s0_mixer_k20_dyglib_p3_ep40.pt
+scripts/eval_test_ap.py --carried --threads 2 --models tgn_reddit_s0_p5_ep60 tgn_reddit_s0_tefixed_p5_ep60 tgn_reddit_s0_nomem_p5_ep60 tgn_wikipedia_s0_p5_ep60 tgn_wikipedia_s0_tefixed_p5_ep60 tgn_wikipedia_s0_nomem_p5_ep60 tgn_mooc_s0_p5_ep60 tgn_mooc_s0_tefixed_p5_ep60 tgn_mooc_s0_nomem_p5_ep60 tgn_wikipedia_s0_mixer_k20_dyglib_p3_ep40  # needs: tgn_reddit_s0_p5_ep60.pt tgn_reddit_s0_tefixed_p5_ep60.pt tgn_reddit_s0_nomem_p5_ep60.pt tgn_wikipedia_s0_p5_ep60.pt tgn_wikipedia_s0_tefixed_p5_ep60.pt tgn_wikipedia_s0_nomem_p5_ep60.pt tgn_mooc_s0_p5_ep60.pt tgn_mooc_s0_tefixed_p5_ep60.pt tgn_mooc_s0_nomem_p5_ep60.pt tgn_wikipedia_s0_mixer_k20_dyglib_p3_ep40.pt
+scripts/eval_test_ap.py --carried --threads 2 --models tgn_mooc_s0_mixer_k20_dyglib_p3_ep40  # needs: tgn_mooc_s0_mixer_k20_dyglib_p3_ep40.pt

@@ -1,0 +1,7 @@
+{
+ "model": "tgn_reddit_s0_mixer",
+ "data": "reddit",
+ "test_ap": 0.9691818619706146,
+ "val_ap_recomputed": 0.9694079492267952,
+ "val_ap": 0.9694079492267952
+}

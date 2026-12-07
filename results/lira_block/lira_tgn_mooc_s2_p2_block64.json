@@ -1,0 +1,105 @@
+{
+ "config": {
+  "data": "mooc",
+  "model": "tgn_mooc_s2",
+  "bq": 200,
+  "K": 1000,
+  "jdel": 0.5,
+  "shadows": 64,
+  "methods": "store,exact,bexact",
+  "seed": 2,
+  "threads": 2,
+  "out": null,
+  "know": 1.0,
+  "after": 0,
+  "save_pairs": false,
+  "outdir": "lira_block",
+  "noise_seed": null,
+  "block": 64
+ },
+ "pairs_A": 1000,
+ "pairs_B": 1000,
+ "tested": 1997,
+ "jdel": 154,
+ "J": 309,
+ "repair_cost": {
+  "exact": {
+   "recomputed": 15925,
+   "window_updates": 16801,
+   "sec": 0.22953800112009048
+  },
+  "bexact": {
+   "recomputed": 16329,
+   "window_updates": 16801,
+   "sec": 0.23374908044934273
+  }
+ },
+ "mech_fallback": {},
+ "unknown_events": 0,
+ "methods": {
+  "store": {
+   "logit": {
+    "auc": 0.6471010088244558,
+    "tpr5": 0.17635270541082165,
+    "tpr1": 0.0531062124248497,
+    "auc_offline": 0.5593268619320724,
+    "in_out_gap": 0.48688949596979636,
+    "nA": 998,
+    "nB": 999
+   },
+   "cosine": {
+    "auc": 0.6623236462915821,
+    "tpr5": 0.1713426853707415,
+    "tpr1": 0.0841683366733467,
+    "auc_offline": 0.5887340246057681,
+    "in_out_gap": 0.6707867919335557,
+    "nA": 998,
+    "nB": 999
+   },
+   "raw_logit_auc": 0.5161614520331954
+  },
+  "exact": {
+   "logit": {
+    "auc": 0.5,
+    "tpr5": 0.0,
+    "tpr1": 0.0,
+    "auc_offline": 0.5,
+    "in_out_gap": 0.0,
+    "nA": 998,
+    "nB": 999
+   },
+   "cosine": {
+    "auc": 0.5,
+    "tpr5": 0.0,
+    "tpr1": 0.0,
+    "auc_offline": 0.5,
+    "in_out_gap": 0.0,
+    "nA": 998,
+    "nB": 999
+   },
+   "raw_logit_auc": 0.5087652783043565
+  },
+  "bexact": {
+   "logit": {
+    "auc": 0.5,
+    "tpr5": 0.0,
+    "tpr1": 0.0,
+    "auc_offline": 0.5,
+    "in_out_gap": 0.0,
+    "nA": 998,
+    "nB": 999
+   },
+   "cosine": {
+    "auc": 0.5,
+    "tpr5": 0.0,
+    "tpr1": 0.0,
+    "auc_offline": 0.5,
+    "in_out_gap": 0.0,
+    "nA": 998,
+    "nB": 999
+   },
+   "raw_logit_auc": 0.5087652783043565
+  }
+ },
+ "wall_sec": 224.9560890197754
+}

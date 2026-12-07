@@ -1,0 +1,31 @@
+# Extended experiments v3 (6): model selection under the protocol of deployment -- the epoch with the best validation AP on a rebuilt memory
+scripts/train_tgn.py --data mooc --seed 0 --select_rebuilt --threads 2
+scripts/train_tgn.py --data mooc --seed 1 --select_rebuilt --threads 2
+scripts/train_tgn.py --data mooc --seed 2 --select_rebuilt --threads 2
+scripts/train_tgn.py --data mooc --seed 3 --select_rebuilt --threads 2
+scripts/train_tgn.py --data mooc --seed 4 --select_rebuilt --threads 2
+scripts/train_tgn.py --data wikipedia --seed 0 --select_rebuilt --threads 2
+scripts/train_tgn.py --data wikipedia --seed 1 --select_rebuilt --threads 2
+scripts/train_tgn.py --data wikipedia --seed 2 --select_rebuilt --threads 2
+scripts/train_tgn.py --data reddit --seed 0 --select_rebuilt --threads 2
+scripts/train_tgn.py --data reddit --seed 1 --select_rebuilt --threads 2
+scripts/train_tgn.py --data reddit --seed 2 --select_rebuilt --threads 2
+scripts/train_tgn.py --data lastfm --seed 0 --select_rebuilt --threads 2
+scripts/train_tgn.py --data lastfm --seed 1 --select_rebuilt --threads 2
+scripts/train_tgn.py --data lastfm --seed 2 --select_rebuilt --threads 2
+scripts/train_tgn.py --data mooc --seed 0 --time_enc fixed --select_rebuilt --threads 2
+scripts/train_tgn.py --data mooc --seed 1 --time_enc fixed --select_rebuilt --threads 2
+scripts/train_tgn.py --data mooc --seed 2 --time_enc fixed --select_rebuilt --threads 2
+scripts/train_tgn.py --data mooc --seed 3 --time_enc fixed --select_rebuilt --threads 2
+scripts/train_tgn.py --data mooc --seed 4 --time_enc fixed --select_rebuilt --threads 2
+scripts/train_tgn.py --data lastfm --seed 0 --time_enc fixed --select_rebuilt --threads 2
+scripts/train_tgn.py --data lastfm --seed 1 --time_enc fixed --select_rebuilt --threads 2
+scripts/train_tgn.py --data lastfm --seed 2 --time_enc fixed --select_rebuilt --threads 2
+scripts/eval_test_ap.py --threads 2 --models tgn_mooc_s0_selrb tgn_mooc_s1_selrb tgn_mooc_s2_selrb tgn_mooc_s3_selrb tgn_mooc_s4_selrb tgn_wikipedia_s0_selrb  # needs: tgn_mooc_s0_selrb.pt tgn_mooc_s1_selrb.pt tgn_mooc_s2_selrb.pt tgn_mooc_s3_selrb.pt tgn_mooc_s4_selrb.pt tgn_wikipedia_s0_selrb.pt
+scripts/eval_test_ap.py --carried --threads 2 --models tgn_mooc_s0_selrb tgn_mooc_s1_selrb tgn_mooc_s2_selrb tgn_mooc_s3_selrb tgn_mooc_s4_selrb tgn_wikipedia_s0_selrb  # needs: tgn_mooc_s0_selrb.pt tgn_mooc_s1_selrb.pt tgn_mooc_s2_selrb.pt tgn_mooc_s3_selrb.pt tgn_mooc_s4_selrb.pt tgn_wikipedia_s0_selrb.pt
+scripts/eval_test_ap.py --threads 2 --models tgn_wikipedia_s1_selrb tgn_wikipedia_s2_selrb tgn_reddit_s0_selrb tgn_reddit_s1_selrb tgn_reddit_s2_selrb tgn_lastfm_s0_selrb  # needs: tgn_wikipedia_s1_selrb.pt tgn_wikipedia_s2_selrb.pt tgn_reddit_s0_selrb.pt tgn_reddit_s1_selrb.pt tgn_reddit_s2_selrb.pt tgn_lastfm_s0_selrb.pt
+scripts/eval_test_ap.py --carried --threads 2 --models tgn_wikipedia_s1_selrb tgn_wikipedia_s2_selrb tgn_reddit_s0_selrb tgn_reddit_s1_selrb tgn_reddit_s2_selrb tgn_lastfm_s0_selrb  # needs: tgn_wikipedia_s1_selrb.pt tgn_wikipedia_s2_selrb.pt tgn_reddit_s0_selrb.pt tgn_reddit_s1_selrb.pt tgn_reddit_s2_selrb.pt tgn_lastfm_s0_selrb.pt
+scripts/eval_test_ap.py --threads 2 --models tgn_lastfm_s1_selrb tgn_lastfm_s2_selrb tgn_mooc_s0_tefixed_selrb tgn_mooc_s1_tefixed_selrb tgn_mooc_s2_tefixed_selrb tgn_mooc_s3_tefixed_selrb  # needs: tgn_lastfm_s1_selrb.pt tgn_lastfm_s2_selrb.pt tgn_mooc_s0_tefixed_selrb.pt tgn_mooc_s1_tefixed_selrb.pt tgn_mooc_s2_tefixed_selrb.pt tgn_mooc_s3_tefixed_selrb.pt
+scripts/eval_test_ap.py --carried --threads 2 --models tgn_lastfm_s1_selrb tgn_lastfm_s2_selrb tgn_mooc_s0_tefixed_selrb tgn_mooc_s1_tefixed_selrb tgn_mooc_s2_tefixed_selrb tgn_mooc_s3_tefixed_selrb  # needs: tgn_lastfm_s1_selrb.pt tgn_lastfm_s2_selrb.pt tgn_mooc_s0_tefixed_selrb.pt tgn_mooc_s1_tefixed_selrb.pt tgn_mooc_s2_tefixed_selrb.pt tgn_mooc_s3_tefixed_selrb.pt
+scripts/eval_test_ap.py --threads 2 --models tgn_mooc_s4_tefixed_selrb tgn_lastfm_s0_tefixed_selrb tgn_lastfm_s1_tefixed_selrb tgn_lastfm_s2_tefixed_selrb  # needs: tgn_mooc_s4_tefixed_selrb.pt tgn_lastfm_s0_tefixed_selrb.pt tgn_lastfm_s1_tefixed_selrb.pt tgn_lastfm_s2_tefixed_selrb.pt
+scripts/eval_test_ap.py --carried --threads 2 --models tgn_mooc_s4_tefixed_selrb tgn_lastfm_s0_tefixed_selrb tgn_lastfm_s1_tefixed_selrb tgn_lastfm_s2_tefixed_selrb  # needs: tgn_mooc_s4_tefixed_selrb.pt tgn_lastfm_s0_tefixed_selrb.pt tgn_lastfm_s1_tefixed_selrb.pt tgn_lastfm_s2_tefixed_selrb.pt

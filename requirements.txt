@@ -1,0 +1,12 @@
+# Tested with torch 2.14.1 + numpy 2.x (the laptop's default BLAS) and torch 2.2.2 + numpy 1.26 (x86-64, Intel MKL).
+# On Colab, keep Colab's PyTorch: the notebook installs only torch_geometric.
+torch>=2.2
+torch_geometric==2.8.1
+numpy
+scipy
+scikit-learn
+pandas
+pyarrow
+matplotlib
+pytest
+nbformat

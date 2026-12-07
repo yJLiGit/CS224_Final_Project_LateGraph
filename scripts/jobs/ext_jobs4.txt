@@ -1,0 +1,11 @@
+# Extended experiments, round 4: what delta-certified repair changes in the predictions (contractive memories only)
+scripts/run_cert_predictions.py --data wikipedia --model tgn_wikipedia_s0_ssm0.9c0.8 --trials 100
+scripts/run_cert_predictions.py --data wikipedia --model tgn_wikipedia_s1_ssm0.9c0.8 --trials 100
+scripts/run_cert_predictions.py --data wikipedia --model tgn_wikipedia_s2_ssm0.9c0.8 --trials 100
+scripts/run_cert_predictions.py --data wikipedia --model tgn_wikipedia_s0_crnn0.9 --trials 100
+scripts/run_cert_predictions.py --data wikipedia --model tgn_wikipedia_s1_crnn0.9 --trials 100
+scripts/run_cert_predictions.py --data wikipedia --model tgn_wikipedia_s2_crnn0.9 --trials 100
+scripts/run_cert_predictions.py --data mooc --model tgn_mooc_s0_ssm0.9c0.8 --trials 100
+scripts/run_cert_predictions.py --data mooc --model tgn_mooc_s0_ssm0.9c0.8_nemb --trials 100
+scripts/run_cert_predictions.py --data mooc --model tgn_mooc_s1_ssm0.9c0.8_nemb --trials 100
+scripts/run_cert_predictions.py --data mooc --model tgn_mooc_s2_ssm0.9c0.8_nemb --trials 100

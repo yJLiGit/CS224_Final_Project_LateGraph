@@ -1,0 +1,81 @@
+{
+ "config": {
+  "data": "tgbl-review",
+  "model": "tgn_tgbl-review_s1",
+  "bq": 200,
+  "K": 1000,
+  "jdel": 0.5,
+  "shadows": 16,
+  "methods": "exact,bexact",
+  "seed": 1,
+  "threads": 2,
+  "out": null,
+  "know": 1.0,
+  "after": 0,
+  "save_pairs": false,
+  "outdir": "lira_bexact"
+ },
+ "pairs_A": 1000,
+ "pairs_B": 1000,
+ "tested": 2000,
+ "jdel": 1822,
+ "J": 3645,
+ "repair_cost": {
+  "exact": {
+   "recomputed": 196173,
+   "window_updates": 532218,
+   "sec": 12.540223333984613
+  },
+  "bexact": {
+   "recomputed": 530978,
+   "window_updates": 532218,
+   "sec": 10.997619500383735
+  }
+ },
+ "unknown_events": 0,
+ "methods": {
+  "exact": {
+   "logit": {
+    "auc": 0.507366,
+    "tpr5": 0.066,
+    "tpr1": 0.012,
+    "auc_offline": 0.48699499999999996,
+    "in_out_gap": 3.94167609099882e-05,
+    "nA": 1000,
+    "nB": 1000
+   },
+   "cosine": {
+    "auc": 0.5088585,
+    "tpr5": 0.036,
+    "tpr1": 0.021,
+    "auc_offline": 0.5060655,
+    "in_out_gap": 7.502836747921851e-06,
+    "nA": 1000,
+    "nB": 1000
+   },
+   "raw_logit_auc": 0.504482
+  },
+  "bexact": {
+   "logit": {
+    "auc": 0.5,
+    "tpr5": 0.0,
+    "tpr1": 0.0,
+    "auc_offline": 0.5,
+    "in_out_gap": 0.0,
+    "nA": 1000,
+    "nB": 1000
+   },
+   "cosine": {
+    "auc": 0.5,
+    "tpr5": 0.0,
+    "tpr1": 0.0,
+    "auc_offline": 0.5,
+    "in_out_gap": 0.0,
+    "nA": 1000,
+    "nB": 1000
+   },
+   "raw_logit_auc": 0.504482
+  }
+ },
+ "wall_sec": 652.8237092494965
+}

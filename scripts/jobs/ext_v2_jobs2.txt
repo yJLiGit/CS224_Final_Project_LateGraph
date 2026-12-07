@@ -1,0 +1,20 @@
+# Extended experiments v2: recalibrate the decoder of trained memory TGNs on the memories their final weights rebuild (memory frozen)
+scripts/recalibrate.py --model tgn_mooc_s0 --epochs 3 --threads 2
+scripts/recalibrate.py --model tgn_mooc_s1 --epochs 3 --threads 2
+scripts/recalibrate.py --model tgn_mooc_s2 --epochs 3 --threads 2
+scripts/recalibrate.py --model tgn_mooc_s3 --epochs 3 --threads 2
+scripts/recalibrate.py --model tgn_mooc_s4 --epochs 3 --threads 2
+scripts/recalibrate.py --model tgn_wikipedia_s0 --epochs 3 --threads 2
+scripts/recalibrate.py --model tgn_wikipedia_s1 --epochs 3 --threads 2
+scripts/recalibrate.py --model tgn_wikipedia_s2 --epochs 3 --threads 2
+scripts/recalibrate.py --model tgn_wikipedia_s3 --epochs 3 --threads 2
+scripts/recalibrate.py --model tgn_wikipedia_s4 --epochs 3 --threads 2
+scripts/recalibrate.py --model tgn_reddit_s0 --epochs 3 --threads 2
+scripts/recalibrate.py --model tgn_reddit_s1 --epochs 3 --threads 2
+scripts/recalibrate.py --model tgn_reddit_s2 --epochs 3 --threads 2
+scripts/recalibrate.py --model tgn_mooc_s0_nemb --epochs 3 --threads 2
+scripts/recalibrate.py --model tgn_mooc_s0_jodie --epochs 3 --threads 2
+scripts/recalibrate.py --model tgn_mooc_s1_nemb --epochs 3 --threads 2
+scripts/recalibrate.py --model tgn_mooc_s1_jodie --epochs 3 --threads 2
+scripts/recalibrate.py --model tgn_mooc_s2_nemb --epochs 3 --threads 2
+scripts/recalibrate.py --model tgn_mooc_s2_jodie --epochs 3 --threads 2

@@ -1,0 +1,8 @@
+{
+ "model": "tgn_reddit_s2_jodie",
+ "data": "reddit",
+ "test_ap": 0.902023799314139,
+ "val_ap_recomputed": 0.9016233654599518,
+ "val_ap": 0.9793017577985563,
+ "order": "train"
+}

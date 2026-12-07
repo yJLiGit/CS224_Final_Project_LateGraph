@@ -1,0 +1,8 @@
+{
+ "model": "tgn_mooc_s3_tefixed_recal",
+ "data": "mooc",
+ "test_ap": 0.8071787076569075,
+ "val_ap_recomputed": 0.8226878882000936,
+ "val_ap": 0.8226878882000936,
+ "order": "eval"
+}

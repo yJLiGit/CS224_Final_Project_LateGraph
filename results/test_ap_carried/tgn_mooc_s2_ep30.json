@@ -1,0 +1,8 @@
+{
+ "model": "tgn_mooc_s2_ep30",
+ "data": "mooc",
+ "test_ap": 0.8483611871117328,
+ "val_ap": 0.868763486252215,
+ "last_update_max": 2250150,
+ "t_last_val": 2250150
+}

@@ -1,0 +1,188 @@
+{
+ "data": "lastfm",
+ "deletions": 300,
+ "wait": 100,
+ "mu_star": 0.2680511232112938,
+ "settings": {
+  "0.3|0.05|10|request": {
+   "L": 7,
+   "w_star": 4.490712790927264e-07,
+   "necessary": 0.48333333333333334,
+   "certified": 0.4633333333333333,
+   "violations": 0
+  },
+  "0.3|0.05|10|waited": {
+   "L": 7,
+   "w_star": 4.490712790927264e-07,
+   "necessary": 0.9333333333333333,
+   "certified": 0.5866666666666667,
+   "violations": 0
+  },
+  "0.3|0.05|25|request": {
+   "L": 7,
+   "w_star": 4.490712790927264e-07,
+   "necessary": 0.5266666666666666,
+   "certified": 0.42333333333333334,
+   "violations": 0
+  },
+  "0.3|0.05|25|waited": {
+   "L": 7,
+   "w_star": 4.490712790927264e-07,
+   "necessary": 0.9533333333333334,
+   "certified": 0.5733333333333334,
+   "violations": 0
+  },
+  "0.3|0.2|10|request": {
+   "L": 5,
+   "w_star": 7.1851404654836225e-06,
+   "necessary": 0.51,
+   "certified": 0.4766666666666667,
+   "violations": 0
+  },
+  "0.3|0.2|10|waited": {
+   "L": 5,
+   "w_star": 7.1851404654836225e-06,
+   "necessary": 0.9666666666666667,
+   "certified": 0.7166666666666667,
+   "violations": 0
+  },
+  "0.3|0.2|25|request": {
+   "L": 5,
+   "w_star": 7.1851404654836225e-06,
+   "necessary": 0.61,
+   "certified": 0.44666666666666666,
+   "violations": 0
+  },
+  "0.3|0.2|25|waited": {
+   "L": 5,
+   "w_star": 7.1851404654836225e-06,
+   "necessary": 0.9733333333333334,
+   "certified": 0.7233333333333334,
+   "violations": 0
+  },
+  "0.3|grows": {
+   "share": 0.0,
+   "n": 162
+  },
+  "0.5|0.05|10|request": {
+   "L": 11,
+   "w_star": 4.490712790927264e-07,
+   "necessary": 0.46,
+   "certified": 0.46,
+   "violations": 0
+  },
+  "0.5|0.05|10|waited": {
+   "L": 11,
+   "w_star": 4.490712790927264e-07,
+   "necessary": 0.85,
+   "certified": 0.48,
+   "violations": 0
+  },
+  "0.5|0.05|25|request": {
+   "L": 11,
+   "w_star": 4.490712790927264e-07,
+   "necessary": 0.4633333333333333,
+   "certified": 0.42,
+   "violations": 0
+  },
+  "0.5|0.05|25|waited": {
+   "L": 11,
+   "w_star": 4.490712790927264e-07,
+   "necessary": 0.8533333333333334,
+   "certified": 0.43333333333333335,
+   "violations": 0
+  },
+  "0.5|0.2|10|request": {
+   "L": 9,
+   "w_star": 7.1851404654836225e-06,
+   "necessary": 0.46,
+   "certified": 0.46,
+   "violations": 0
+  },
+  "0.5|0.2|10|waited": {
+   "L": 9,
+   "w_star": 7.1851404654836225e-06,
+   "necessary": 0.89,
+   "certified": 0.49666666666666665,
+   "violations": 0
+  },
+  "0.5|0.2|25|request": {
+   "L": 9,
+   "w_star": 7.1851404654836225e-06,
+   "necessary": 0.48,
+   "certified": 0.42,
+   "violations": 0
+  },
+  "0.5|0.2|25|waited": {
+   "L": 9,
+   "w_star": 7.1851404654836225e-06,
+   "necessary": 0.9066666666666666,
+   "certified": 0.45666666666666667,
+   "violations": 0
+  },
+  "0.5|grows": {
+   "share": 0.0,
+   "n": 162
+  },
+  "0.9|0.05|10|request": {
+   "L": 70,
+   "w_star": 4.490712790927264e-07,
+   "necessary": 0.46,
+   "certified": 0.46,
+   "violations": 0
+  },
+  "0.9|0.05|10|waited": {
+   "L": 70,
+   "w_star": 4.490712790927264e-07,
+   "necessary": 0.4633333333333333,
+   "certified": 0.46,
+   "violations": 0
+  },
+  "0.9|0.05|25|request": {
+   "L": 70,
+   "w_star": 4.490712790927264e-07,
+   "necessary": 0.41,
+   "certified": 0.41,
+   "violations": 0
+  },
+  "0.9|0.05|25|waited": {
+   "L": 70,
+   "w_star": 4.490712790927264e-07,
+   "necessary": 0.41333333333333333,
+   "certified": 0.41,
+   "violations": 0
+  },
+  "0.9|0.2|10|request": {
+   "L": 57,
+   "w_star": 7.1851404654836225e-06,
+   "necessary": 0.46,
+   "certified": 0.46,
+   "violations": 0
+  },
+  "0.9|0.2|10|waited": {
+   "L": 57,
+   "w_star": 7.1851404654836225e-06,
+   "necessary": 0.47333333333333333,
+   "certified": 0.46,
+   "violations": 0
+  },
+  "0.9|0.2|25|request": {
+   "L": 57,
+   "w_star": 7.1851404654836225e-06,
+   "necessary": 0.41,
+   "certified": 0.41,
+   "violations": 0
+  },
+  "0.9|0.2|25|waited": {
+   "L": 57,
+   "w_star": 7.1851404654836225e-06,
+   "necessary": 0.43666666666666665,
+   "certified": 0.41,
+   "violations": 0
+  },
+  "0.9|grows": {
+   "share": 0.9814814814814815,
+   "n": 162
+  }
+ }
+}

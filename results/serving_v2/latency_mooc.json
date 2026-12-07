@@ -1,0 +1,21 @@
+{
+ "data": "mooc",
+ "threads": 4,
+ "queries": 200,
+ "candidates": 101,
+ "tgn_score_batch_sec": 0.004035498946905136,
+ "tgn_step_update_sec": 0.0004439596086740494,
+ "tgn_step_journaled_sec": 0.000545501708984375,
+ "mixer_model": "tgn_mooc_s0_mixer",
+ "mixer_score_batch_sec": 0.004868583753705025,
+ "mixer_fast_max_abs_diff": 0.0,
+ "mixer_score_batch_sec_subgraph": 0.005545917898416519,
+ "nomem_model": "tgn_mooc_s0_nomem",
+ "nomem_score_batch_sec": 0.0043387506157159805,
+ "dyg_score_batch_sec": 6.1725452076643705,
+ "dyg_L": 256,
+ "dyg_P": 8,
+ "ratio_score": 1529.5618432506733,
+ "ratio_score_mixer": 1267.8317802311653,
+ "ratio_score_nomem": 1422.6549885826469
+}

@@ -1,0 +1,105 @@
+{
+ "config": {
+  "data": "wikipedia",
+  "model": "tgn_wikipedia_s0_ssm0.9c0.8",
+  "bq": 200,
+  "K": 4,
+  "jdel": 0.5,
+  "shadows": 64,
+  "methods": "store,mech:0.0005:0.01,bexact",
+  "seed": 5,
+  "threads": 2,
+  "out": null,
+  "know": 1.0,
+  "after": 0,
+  "save_pairs": true,
+  "outdir": "lira_mech_small"
+ },
+ "pairs_A": 4,
+ "pairs_B": 4,
+ "tested": 8,
+ "jdel": 59,
+ "J": 119,
+ "repair_cost": {
+  "mech:0.0005:0.01": {
+   "recomputed": 138,
+   "window_updates": 8426,
+   "sec": 0.07244712486863136
+  },
+  "bexact": {
+   "recomputed": 8178,
+   "window_updates": 8426,
+   "sec": 0.06071750074625015
+  }
+ },
+ "mech_fallback": {
+  "mech:0.0005:0.01": 0.0
+ },
+ "unknown_events": 0,
+ "methods": {
+  "store": {
+   "logit": {
+    "auc": 1.0,
+    "tpr5": 1.0,
+    "tpr1": 1.0,
+    "auc_offline": 1.0,
+    "in_out_gap": 36.65964614724738,
+    "nA": 4,
+    "nB": 4
+   },
+   "cosine": {
+    "auc": 1.0,
+    "tpr5": 1.0,
+    "tpr1": 1.0,
+    "auc_offline": 1.0,
+    "in_out_gap": 858.9186463769342,
+    "nA": 4,
+    "nB": 4
+   },
+   "raw_logit_auc": 0.4375
+  },
+  "mech:0.0005:0.01": {
+   "logit": {
+    "auc": 0.4375,
+    "tpr5": 0.25,
+    "tpr1": 0.25,
+    "auc_offline": 0.8125,
+    "in_out_gap": 0.21683638955289536,
+    "nA": 4,
+    "nB": 4
+   },
+   "cosine": {
+    "auc": 0.3125,
+    "tpr5": 0.0,
+    "tpr1": 0.0,
+    "auc_offline": 0.4375,
+    "in_out_gap": 0.25850395082366323,
+    "nA": 4,
+    "nB": 4
+   },
+   "raw_logit_auc": 0.4375
+  },
+  "bexact": {
+   "logit": {
+    "auc": 0.5,
+    "tpr5": 0.0,
+    "tpr1": 0.0,
+    "auc_offline": 0.5,
+    "in_out_gap": 0.0,
+    "nA": 4,
+    "nB": 4
+   },
+   "cosine": {
+    "auc": 0.5,
+    "tpr5": 0.0,
+    "tpr1": 0.0,
+    "auc_offline": 0.5,
+    "in_out_gap": 0.0,
+    "nA": 4,
+    "nB": 4
+   },
+   "raw_logit_auc": 0.6875
+  }
+ },
+ "wall_sec": 19.14070415496826
+}

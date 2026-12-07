@@ -1,0 +1,8 @@
+{
+ "model": "tgn_reddit_s1_tegeo",
+ "data": "reddit",
+ "test_ap": 0.9700824830580218,
+ "val_ap_recomputed": 0.9727919707027433,
+ "val_ap": 0.9862962862406395,
+ "order": "eval"
+}

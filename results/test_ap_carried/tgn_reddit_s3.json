@@ -1,0 +1,8 @@
+{
+ "model": "tgn_reddit_s3",
+ "data": "reddit",
+ "test_ap": 0.9854590997102879,
+ "val_ap": 0.9859883208285978,
+ "last_update_max": 2261811,
+ "t_last_val": 2261811
+}

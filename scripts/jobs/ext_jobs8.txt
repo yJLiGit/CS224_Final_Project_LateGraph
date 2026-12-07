@@ -1,0 +1,25 @@
+# Extended experiments, round 8: attack delta-bounded repair; certified predictions with paired deletions,
+# item-id top-1 and skipped changes measured in the cell's norm
+scripts/run_lira.py --data wikipedia --model tgn_wikipedia_s0_ssm0.9c0.8 --seed 0 --shadows 64 --threads 2 --methods store,cert:0.005,cert:0.02,cert:0.05,exact --outdir lira_cert
+scripts/run_lira.py --data wikipedia --model tgn_wikipedia_s1_ssm0.9c0.8 --seed 1 --shadows 64 --threads 2 --methods store,cert:0.005,cert:0.02,cert:0.05,exact --outdir lira_cert
+scripts/run_lira.py --data wikipedia --model tgn_wikipedia_s2_ssm0.9c0.8 --seed 2 --shadows 64 --threads 2 --methods store,cert:0.005,cert:0.02,cert:0.05,exact --outdir lira_cert
+scripts/run_lira.py --data wikipedia --model tgn_wikipedia_s0_crnn0.9 --seed 0 --shadows 64 --threads 2 --methods store,cert:0.005,cert:0.02,cert:0.05,exact --outdir lira_cert
+scripts/run_lira.py --data wikipedia --model tgn_wikipedia_s1_crnn0.9 --seed 1 --shadows 64 --threads 2 --methods store,cert:0.005,cert:0.02,cert:0.05,exact --outdir lira_cert
+scripts/run_lira.py --data wikipedia --model tgn_wikipedia_s2_crnn0.9 --seed 2 --shadows 64 --threads 2 --methods store,cert:0.005,cert:0.02,cert:0.05,exact --outdir lira_cert
+scripts/run_lira.py --data mooc --model tgn_mooc_s0_ssm0.9c0.8 --seed 0 --shadows 64 --threads 2 --methods store,cert:0.005,cert:0.02,cert:0.05,exact --outdir lira_cert
+scripts/run_lira.py --data mooc --model tgn_mooc_s0_ssm0.9c0.8_nemb --seed 0 --shadows 64 --threads 2 --methods store,cert:0.005,cert:0.02,cert:0.05,exact --outdir lira_cert
+scripts/run_lira.py --data reddit --model tgn_reddit_s0_ssm0.9c0.8 --seed 0 --shadows 64 --threads 2 --methods store,cert:0.005,cert:0.02,cert:0.05,exact --outdir lira_cert
+scripts/run_lira.py --data reddit --model tgn_reddit_s0_crnn0.9 --seed 0 --shadows 64 --threads 2 --methods store,cert:0.005,cert:0.02,cert:0.05,exact --outdir lira_cert
+scripts/run_cert_predictions.py --data wikipedia --model tgn_wikipedia_s0_ssm0.9c0.8 --trials 100
+scripts/run_cert_predictions.py --data wikipedia --model tgn_wikipedia_s1_ssm0.9c0.8 --trials 100
+scripts/run_cert_predictions.py --data wikipedia --model tgn_wikipedia_s2_ssm0.9c0.8 --trials 100
+scripts/run_cert_predictions.py --data wikipedia --model tgn_wikipedia_s0_crnn0.9 --trials 100
+scripts/run_cert_predictions.py --data wikipedia --model tgn_wikipedia_s1_crnn0.9 --trials 100
+scripts/run_cert_predictions.py --data wikipedia --model tgn_wikipedia_s2_crnn0.9 --trials 100
+scripts/run_cert_predictions.py --data mooc --model tgn_mooc_s0_ssm0.9c0.8 --trials 100
+scripts/run_cert_predictions.py --data mooc --model tgn_mooc_s0_ssm0.9c0.8_nemb --trials 100
+scripts/run_cert_predictions.py --data mooc --model tgn_mooc_s1_ssm0.9c0.8_nemb --trials 100
+scripts/run_cert_predictions.py --data mooc --model tgn_mooc_s2_ssm0.9c0.8_nemb --trials 100
+scripts/run_cert_predictions.py --data reddit --model tgn_reddit_s0_ssm0.9c0.8 --trials 100
+scripts/run_cert_predictions.py --data reddit --model tgn_reddit_s0_ssm0.9c0.8_nemb --trials 100
+scripts/run_cert_predictions.py --data reddit --model tgn_reddit_s0_crnn0.9 --trials 100

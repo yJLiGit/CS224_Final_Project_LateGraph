@@ -1,0 +1,5 @@
+# Extended experiments, round 3: is GraphMixer under-tuned (20 links instead of 10), and do the contractive memories gain from 30 epochs?
+scripts/train_tgn.py --data wikipedia --seed 0 --emb mixer --n_neighbors 20 --threads 2
+scripts/train_tgn.py --data mooc --seed 0 --emb mixer --n_neighbors 20 --threads 2
+scripts/train_tgn.py --data wikipedia --seed 0 --updater ssm --crho 0.9 --c 0.8 --epochs 30 --threads 2
+scripts/train_tgn.py --data mooc --seed 0 --updater ssm --crho 0.9 --c 0.8 --node_emb --epochs 30 --threads 2

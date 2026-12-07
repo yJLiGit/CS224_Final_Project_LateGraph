@@ -1,0 +1,56 @@
+{
+ "info": {
+  "J": 505,
+  "test_events": 100867,
+  "late_frac": 0.20035293698310852,
+  "never_received": 764,
+  "late_steps_median": 9.0,
+  "late_steps_p90": 32.0,
+  "late_steps_max": 392,
+  "queries": 100867
+ },
+ "methods": {
+  "oracle": {
+   "mrr": 0.7308068871498108,
+   "mrr_hist": 0.6613301038742065,
+   "total_updates": 129690,
+   "normal_updates": 129690,
+   "repair_updates": 0,
+   "sec": 1.1490559540688992,
+   "repairs": 0,
+   "fallback": 0,
+   "skipped": 0,
+   "max_window": 0,
+   "cost_x_normal": 1.0
+  }
+ },
+ "strata": {
+  "in_transit_frac": 0.2547711342659145,
+  "hub_frac": 0.7286823242487632,
+  "methods": {
+   "oracle": {
+    "in_transit": 0.7321957945823669,
+    "not_in_transit": 0.7303320169448853,
+    "hub_items": 0.8429564833641052,
+    "tail_items": 0.4296049177646637
+   }
+  }
+ },
+ "config": {
+  "data": "reddit",
+  "model": "tgn_reddit_s0_ssm0.3c0.2n0.05",
+  "delay": "rand",
+  "seed": 0,
+  "p": 0.2,
+  "med": 2.0,
+  "bq": 200,
+  "max_steps": null,
+  "methods": "oracle",
+  "threads": 2,
+  "amend": 1,
+  "max_queries": null,
+  "no_index": false,
+  "out": null
+ },
+ "wall_sec": 23.23964214324951
+}

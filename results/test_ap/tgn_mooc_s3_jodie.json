@@ -1,0 +1,7 @@
+{
+ "model": "tgn_mooc_s3_jodie",
+ "data": "mooc",
+ "test_ap": 0.7193698356316465,
+ "val_ap_recomputed": 0.7448765526620735,
+ "val_ap": 0.8204950644993892
+}

@@ -1,0 +1,188 @@
+{
+ "data": "reddit",
+ "deletions": 300,
+ "wait": 100,
+ "mu_star": 0.2680511232112938,
+ "settings": {
+  "0.3|0.05|10|request": {
+   "L": 7,
+   "w_star": 4.490712790927264e-07,
+   "necessary": 0.4533333333333333,
+   "certified": 0.39,
+   "violations": 0
+  },
+  "0.3|0.05|10|waited": {
+   "L": 7,
+   "w_star": 4.490712790927264e-07,
+   "necessary": 0.7366666666666667,
+   "certified": 0.41333333333333333,
+   "violations": 0
+  },
+  "0.3|0.05|25|request": {
+   "L": 7,
+   "w_star": 4.490712790927264e-07,
+   "necessary": 0.4033333333333333,
+   "certified": 0.2866666666666667,
+   "violations": 0
+  },
+  "0.3|0.05|25|waited": {
+   "L": 7,
+   "w_star": 4.490712790927264e-07,
+   "necessary": 0.65,
+   "certified": 0.31,
+   "violations": 0
+  },
+  "0.3|0.2|10|request": {
+   "L": 5,
+   "w_star": 7.1851404654836225e-06,
+   "necessary": 0.4866666666666667,
+   "certified": 0.39666666666666667,
+   "violations": 0
+  },
+  "0.3|0.2|10|waited": {
+   "L": 5,
+   "w_star": 7.1851404654836225e-06,
+   "necessary": 0.7966666666666666,
+   "certified": 0.43,
+   "violations": 0
+  },
+  "0.3|0.2|25|request": {
+   "L": 5,
+   "w_star": 7.1851404654836225e-06,
+   "necessary": 0.45666666666666667,
+   "certified": 0.3,
+   "violations": 0
+  },
+  "0.3|0.2|25|waited": {
+   "L": 5,
+   "w_star": 7.1851404654836225e-06,
+   "necessary": 0.72,
+   "certified": 0.33666666666666667,
+   "violations": 0
+  },
+  "0.3|grows": {
+   "share": 0.0,
+   "n": 183
+  },
+  "0.5|0.05|10|request": {
+   "L": 11,
+   "w_star": 4.490712790927264e-07,
+   "necessary": 0.39,
+   "certified": 0.39,
+   "violations": 0
+  },
+  "0.5|0.05|10|waited": {
+   "L": 11,
+   "w_star": 4.490712790927264e-07,
+   "necessary": 0.6866666666666666,
+   "certified": 0.3933333333333333,
+   "violations": 0
+  },
+  "0.5|0.05|25|request": {
+   "L": 11,
+   "w_star": 4.490712790927264e-07,
+   "necessary": 0.36,
+   "certified": 0.2833333333333333,
+   "violations": 0
+  },
+  "0.5|0.05|25|waited": {
+   "L": 11,
+   "w_star": 4.490712790927264e-07,
+   "necessary": 0.5633333333333334,
+   "certified": 0.2866666666666667,
+   "violations": 0
+  },
+  "0.5|0.2|10|request": {
+   "L": 9,
+   "w_star": 7.1851404654836225e-06,
+   "necessary": 0.42,
+   "certified": 0.39,
+   "violations": 0
+  },
+  "0.5|0.2|10|waited": {
+   "L": 9,
+   "w_star": 7.1851404654836225e-06,
+   "necessary": 0.7066666666666667,
+   "certified": 0.4,
+   "violations": 0
+  },
+  "0.5|0.2|25|request": {
+   "L": 9,
+   "w_star": 7.1851404654836225e-06,
+   "necessary": 0.38,
+   "certified": 0.2833333333333333,
+   "violations": 0
+  },
+  "0.5|0.2|25|waited": {
+   "L": 9,
+   "w_star": 7.1851404654836225e-06,
+   "necessary": 0.61,
+   "certified": 0.29333333333333333,
+   "violations": 0
+  },
+  "0.5|grows": {
+   "share": 0.0,
+   "n": 183
+  },
+  "0.9|0.05|10|request": {
+   "L": 70,
+   "w_star": 4.490712790927264e-07,
+   "necessary": 0.39,
+   "certified": 0.39,
+   "violations": 0
+  },
+  "0.9|0.05|10|waited": {
+   "L": 70,
+   "w_star": 4.490712790927264e-07,
+   "necessary": 0.45,
+   "certified": 0.39,
+   "violations": 0
+  },
+  "0.9|0.05|25|request": {
+   "L": 70,
+   "w_star": 4.490712790927264e-07,
+   "necessary": 0.2833333333333333,
+   "certified": 0.2833333333333333,
+   "violations": 0
+  },
+  "0.9|0.05|25|waited": {
+   "L": 70,
+   "w_star": 4.490712790927264e-07,
+   "necessary": 0.34,
+   "certified": 0.2833333333333333,
+   "violations": 0
+  },
+  "0.9|0.2|10|request": {
+   "L": 57,
+   "w_star": 7.1851404654836225e-06,
+   "necessary": 0.39,
+   "certified": 0.39,
+   "violations": 0
+  },
+  "0.9|0.2|10|waited": {
+   "L": 57,
+   "w_star": 7.1851404654836225e-06,
+   "necessary": 0.4766666666666667,
+   "certified": 0.39,
+   "violations": 0
+  },
+  "0.9|0.2|25|request": {
+   "L": 57,
+   "w_star": 7.1851404654836225e-06,
+   "necessary": 0.2833333333333333,
+   "certified": 0.2833333333333333,
+   "violations": 0
+  },
+  "0.9|0.2|25|waited": {
+   "L": 57,
+   "w_star": 7.1851404654836225e-06,
+   "necessary": 0.35333333333333333,
+   "certified": 0.2833333333333333,
+   "violations": 0
+  },
+  "0.9|grows": {
+   "share": 0.8907103825136612,
+   "n": 183
+  }
+ }
+}

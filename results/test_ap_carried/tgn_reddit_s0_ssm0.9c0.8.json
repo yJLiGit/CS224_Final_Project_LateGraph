@@ -1,0 +1,8 @@
+{
+ "model": "tgn_reddit_s0_ssm0.9c0.8",
+ "data": "reddit",
+ "test_ap": 0.9782112434750345,
+ "val_ap": 0.9783791142795492,
+ "last_update_max": 2261811,
+ "t_last_val": 2261811
+}

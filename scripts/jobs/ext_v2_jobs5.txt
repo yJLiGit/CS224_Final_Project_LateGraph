@@ -1,0 +1,127 @@
+# Extended experiments v2: test AP (rebuilt and carried) and streaming MRR (oracle) for the new seeds and the noisy contractive memories
+scripts/eval_test_ap.py --threads 2 --models tgn_wikipedia_s3_ssm0.9c0.8  # needs: tgn_wikipedia_s3_ssm0.9c0.8.pt
+scripts/eval_test_ap.py --carried --threads 2 --models tgn_wikipedia_s3_ssm0.9c0.8  # needs: tgn_wikipedia_s3_ssm0.9c0.8.pt
+scripts/run_stream.py --data wikipedia --model tgn_wikipedia_s3_ssm0.9c0.8 --delay rand --seed 3 --threads 2 --methods oracle
+scripts/eval_test_ap.py --threads 2 --models tgn_wikipedia_s3_ssm0.9c0.8_nemb  # needs: tgn_wikipedia_s3_ssm0.9c0.8_nemb.pt
+scripts/eval_test_ap.py --carried --threads 2 --models tgn_wikipedia_s3_ssm0.9c0.8_nemb  # needs: tgn_wikipedia_s3_ssm0.9c0.8_nemb.pt
+scripts/run_stream.py --data wikipedia --model tgn_wikipedia_s3_ssm0.9c0.8_nemb --delay rand --seed 3 --threads 2 --methods oracle
+scripts/eval_test_ap.py --threads 2 --models tgn_wikipedia_s3_nemb  # needs: tgn_wikipedia_s3_nemb.pt
+scripts/eval_test_ap.py --carried --threads 2 --models tgn_wikipedia_s3_nemb  # needs: tgn_wikipedia_s3_nemb.pt
+scripts/run_stream.py --data wikipedia --model tgn_wikipedia_s3_nemb --delay rand --seed 3 --threads 2 --methods oracle
+scripts/eval_test_ap.py --threads 2 --models tgn_wikipedia_s4_ssm0.9c0.8  # needs: tgn_wikipedia_s4_ssm0.9c0.8.pt
+scripts/eval_test_ap.py --carried --threads 2 --models tgn_wikipedia_s4_ssm0.9c0.8  # needs: tgn_wikipedia_s4_ssm0.9c0.8.pt
+scripts/run_stream.py --data wikipedia --model tgn_wikipedia_s4_ssm0.9c0.8 --delay rand --seed 4 --threads 2 --methods oracle
+scripts/eval_test_ap.py --threads 2 --models tgn_wikipedia_s4_ssm0.9c0.8_nemb  # needs: tgn_wikipedia_s4_ssm0.9c0.8_nemb.pt
+scripts/eval_test_ap.py --carried --threads 2 --models tgn_wikipedia_s4_ssm0.9c0.8_nemb  # needs: tgn_wikipedia_s4_ssm0.9c0.8_nemb.pt
+scripts/run_stream.py --data wikipedia --model tgn_wikipedia_s4_ssm0.9c0.8_nemb --delay rand --seed 4 --threads 2 --methods oracle
+scripts/eval_test_ap.py --threads 2 --models tgn_wikipedia_s4_nemb  # needs: tgn_wikipedia_s4_nemb.pt
+scripts/eval_test_ap.py --carried --threads 2 --models tgn_wikipedia_s4_nemb  # needs: tgn_wikipedia_s4_nemb.pt
+scripts/run_stream.py --data wikipedia --model tgn_wikipedia_s4_nemb --delay rand --seed 4 --threads 2 --methods oracle
+scripts/eval_test_ap.py --threads 2 --models tgn_wikipedia_s0_ssm0.5c0.4  # needs: tgn_wikipedia_s0_ssm0.5c0.4.pt
+scripts/eval_test_ap.py --carried --threads 2 --models tgn_wikipedia_s0_ssm0.5c0.4  # needs: tgn_wikipedia_s0_ssm0.5c0.4.pt
+scripts/run_stream.py --data wikipedia --model tgn_wikipedia_s0_ssm0.5c0.4 --delay rand --seed 0 --threads 2 --methods oracle
+scripts/eval_test_ap.py --threads 2 --models tgn_wikipedia_s0_ssm0.5c0.4n0.02  # needs: tgn_wikipedia_s0_ssm0.5c0.4n0.02.pt
+scripts/eval_test_ap.py --carried --threads 2 --models tgn_wikipedia_s0_ssm0.5c0.4n0.02  # needs: tgn_wikipedia_s0_ssm0.5c0.4n0.02.pt
+scripts/run_stream.py --data wikipedia --model tgn_wikipedia_s0_ssm0.5c0.4n0.02 --delay rand --seed 0 --threads 2 --methods oracle
+scripts/eval_test_ap.py --threads 2 --models tgn_wikipedia_s0_ssm0.5c0.4n0.05  # needs: tgn_wikipedia_s0_ssm0.5c0.4n0.05.pt
+scripts/eval_test_ap.py --carried --threads 2 --models tgn_wikipedia_s0_ssm0.5c0.4n0.05  # needs: tgn_wikipedia_s0_ssm0.5c0.4n0.05.pt
+scripts/run_stream.py --data wikipedia --model tgn_wikipedia_s0_ssm0.5c0.4n0.05 --delay rand --seed 0 --threads 2 --methods oracle
+scripts/eval_test_ap.py --threads 2 --models tgn_wikipedia_s0_ssm0.7  # needs: tgn_wikipedia_s0_ssm0.7.pt
+scripts/eval_test_ap.py --carried --threads 2 --models tgn_wikipedia_s0_ssm0.7  # needs: tgn_wikipedia_s0_ssm0.7.pt
+scripts/run_stream.py --data wikipedia --model tgn_wikipedia_s0_ssm0.7 --delay rand --seed 0 --threads 2 --methods oracle
+scripts/eval_test_ap.py --threads 2 --models tgn_wikipedia_s0_ssm0.7n0.02  # needs: tgn_wikipedia_s0_ssm0.7n0.02.pt
+scripts/eval_test_ap.py --carried --threads 2 --models tgn_wikipedia_s0_ssm0.7n0.02  # needs: tgn_wikipedia_s0_ssm0.7n0.02.pt
+scripts/run_stream.py --data wikipedia --model tgn_wikipedia_s0_ssm0.7n0.02 --delay rand --seed 0 --threads 2 --methods oracle
+scripts/eval_test_ap.py --threads 2 --models tgn_wikipedia_s0_ssm0.7n0.05  # needs: tgn_wikipedia_s0_ssm0.7n0.05.pt
+scripts/eval_test_ap.py --carried --threads 2 --models tgn_wikipedia_s0_ssm0.7n0.05  # needs: tgn_wikipedia_s0_ssm0.7n0.05.pt
+scripts/run_stream.py --data wikipedia --model tgn_wikipedia_s0_ssm0.7n0.05 --delay rand --seed 0 --threads 2 --methods oracle
+scripts/eval_test_ap.py --threads 2 --models tgn_wikipedia_s0_ssm0.9c0.8n0.02  # needs: tgn_wikipedia_s0_ssm0.9c0.8n0.02.pt
+scripts/eval_test_ap.py --carried --threads 2 --models tgn_wikipedia_s0_ssm0.9c0.8n0.02  # needs: tgn_wikipedia_s0_ssm0.9c0.8n0.02.pt
+scripts/run_stream.py --data wikipedia --model tgn_wikipedia_s0_ssm0.9c0.8n0.02 --delay rand --seed 0 --threads 2 --methods oracle
+scripts/eval_test_ap.py --threads 2 --models tgn_wikipedia_s0_ssm0.9c0.8n0.05  # needs: tgn_wikipedia_s0_ssm0.9c0.8n0.05.pt
+scripts/eval_test_ap.py --carried --threads 2 --models tgn_wikipedia_s0_ssm0.9c0.8n0.05  # needs: tgn_wikipedia_s0_ssm0.9c0.8n0.05.pt
+scripts/run_stream.py --data wikipedia --model tgn_wikipedia_s0_ssm0.9c0.8n0.05 --delay rand --seed 0 --threads 2 --methods oracle
+scripts/eval_test_ap.py --threads 2 --models tgn_reddit_s3_ssm0.9c0.8  # needs: tgn_reddit_s3_ssm0.9c0.8.pt
+scripts/eval_test_ap.py --carried --threads 2 --models tgn_reddit_s3_ssm0.9c0.8  # needs: tgn_reddit_s3_ssm0.9c0.8.pt
+scripts/run_stream.py --data reddit --model tgn_reddit_s3_ssm0.9c0.8 --delay rand --seed 3 --threads 2 --methods oracle
+scripts/eval_test_ap.py --threads 2 --models tgn_reddit_s3_ssm0.9c0.8_nemb  # needs: tgn_reddit_s3_ssm0.9c0.8_nemb.pt
+scripts/eval_test_ap.py --carried --threads 2 --models tgn_reddit_s3_ssm0.9c0.8_nemb  # needs: tgn_reddit_s3_ssm0.9c0.8_nemb.pt
+scripts/run_stream.py --data reddit --model tgn_reddit_s3_ssm0.9c0.8_nemb --delay rand --seed 3 --threads 2 --methods oracle
+scripts/eval_test_ap.py --threads 2 --models tgn_reddit_s3_nemb  # needs: tgn_reddit_s3_nemb.pt
+scripts/eval_test_ap.py --carried --threads 2 --models tgn_reddit_s3_nemb  # needs: tgn_reddit_s3_nemb.pt
+scripts/run_stream.py --data reddit --model tgn_reddit_s3_nemb --delay rand --seed 3 --threads 2 --methods oracle
+scripts/eval_test_ap.py --threads 2 --models tgn_reddit_s4_ssm0.9c0.8  # needs: tgn_reddit_s4_ssm0.9c0.8.pt
+scripts/eval_test_ap.py --carried --threads 2 --models tgn_reddit_s4_ssm0.9c0.8  # needs: tgn_reddit_s4_ssm0.9c0.8.pt
+scripts/run_stream.py --data reddit --model tgn_reddit_s4_ssm0.9c0.8 --delay rand --seed 4 --threads 2 --methods oracle
+scripts/eval_test_ap.py --threads 2 --models tgn_reddit_s4_ssm0.9c0.8_nemb  # needs: tgn_reddit_s4_ssm0.9c0.8_nemb.pt
+scripts/eval_test_ap.py --carried --threads 2 --models tgn_reddit_s4_ssm0.9c0.8_nemb  # needs: tgn_reddit_s4_ssm0.9c0.8_nemb.pt
+scripts/run_stream.py --data reddit --model tgn_reddit_s4_ssm0.9c0.8_nemb --delay rand --seed 4 --threads 2 --methods oracle
+scripts/eval_test_ap.py --threads 2 --models tgn_reddit_s4_nemb  # needs: tgn_reddit_s4_nemb.pt
+scripts/eval_test_ap.py --carried --threads 2 --models tgn_reddit_s4_nemb  # needs: tgn_reddit_s4_nemb.pt
+scripts/run_stream.py --data reddit --model tgn_reddit_s4_nemb --delay rand --seed 4 --threads 2 --methods oracle
+scripts/eval_test_ap.py --threads 2 --models tgn_reddit_s0_ssm0.5c0.4  # needs: tgn_reddit_s0_ssm0.5c0.4.pt
+scripts/eval_test_ap.py --carried --threads 2 --models tgn_reddit_s0_ssm0.5c0.4  # needs: tgn_reddit_s0_ssm0.5c0.4.pt
+scripts/run_stream.py --data reddit --model tgn_reddit_s0_ssm0.5c0.4 --delay rand --seed 0 --threads 2 --methods oracle
+scripts/eval_test_ap.py --threads 2 --models tgn_reddit_s0_ssm0.5c0.4n0.02  # needs: tgn_reddit_s0_ssm0.5c0.4n0.02.pt
+scripts/eval_test_ap.py --carried --threads 2 --models tgn_reddit_s0_ssm0.5c0.4n0.02  # needs: tgn_reddit_s0_ssm0.5c0.4n0.02.pt
+scripts/run_stream.py --data reddit --model tgn_reddit_s0_ssm0.5c0.4n0.02 --delay rand --seed 0 --threads 2 --methods oracle
+scripts/eval_test_ap.py --threads 2 --models tgn_reddit_s0_ssm0.5c0.4n0.05  # needs: tgn_reddit_s0_ssm0.5c0.4n0.05.pt
+scripts/eval_test_ap.py --carried --threads 2 --models tgn_reddit_s0_ssm0.5c0.4n0.05  # needs: tgn_reddit_s0_ssm0.5c0.4n0.05.pt
+scripts/run_stream.py --data reddit --model tgn_reddit_s0_ssm0.5c0.4n0.05 --delay rand --seed 0 --threads 2 --methods oracle
+scripts/eval_test_ap.py --threads 2 --models tgn_reddit_s0_ssm0.7  # needs: tgn_reddit_s0_ssm0.7.pt
+scripts/eval_test_ap.py --carried --threads 2 --models tgn_reddit_s0_ssm0.7  # needs: tgn_reddit_s0_ssm0.7.pt
+scripts/run_stream.py --data reddit --model tgn_reddit_s0_ssm0.7 --delay rand --seed 0 --threads 2 --methods oracle
+scripts/eval_test_ap.py --threads 2 --models tgn_reddit_s0_ssm0.7n0.02  # needs: tgn_reddit_s0_ssm0.7n0.02.pt
+scripts/eval_test_ap.py --carried --threads 2 --models tgn_reddit_s0_ssm0.7n0.02  # needs: tgn_reddit_s0_ssm0.7n0.02.pt
+scripts/run_stream.py --data reddit --model tgn_reddit_s0_ssm0.7n0.02 --delay rand --seed 0 --threads 2 --methods oracle
+scripts/eval_test_ap.py --threads 2 --models tgn_reddit_s0_ssm0.7n0.05  # needs: tgn_reddit_s0_ssm0.7n0.05.pt
+scripts/eval_test_ap.py --carried --threads 2 --models tgn_reddit_s0_ssm0.7n0.05  # needs: tgn_reddit_s0_ssm0.7n0.05.pt
+scripts/run_stream.py --data reddit --model tgn_reddit_s0_ssm0.7n0.05 --delay rand --seed 0 --threads 2 --methods oracle
+scripts/eval_test_ap.py --threads 2 --models tgn_reddit_s0_ssm0.9c0.8n0.02  # needs: tgn_reddit_s0_ssm0.9c0.8n0.02.pt
+scripts/eval_test_ap.py --carried --threads 2 --models tgn_reddit_s0_ssm0.9c0.8n0.02  # needs: tgn_reddit_s0_ssm0.9c0.8n0.02.pt
+scripts/run_stream.py --data reddit --model tgn_reddit_s0_ssm0.9c0.8n0.02 --delay rand --seed 0 --threads 2 --methods oracle
+scripts/eval_test_ap.py --threads 2 --models tgn_reddit_s0_ssm0.9c0.8n0.05  # needs: tgn_reddit_s0_ssm0.9c0.8n0.05.pt
+scripts/eval_test_ap.py --carried --threads 2 --models tgn_reddit_s0_ssm0.9c0.8n0.05  # needs: tgn_reddit_s0_ssm0.9c0.8n0.05.pt
+scripts/run_stream.py --data reddit --model tgn_reddit_s0_ssm0.9c0.8n0.05 --delay rand --seed 0 --threads 2 --methods oracle
+scripts/eval_test_ap.py --threads 2 --models tgn_mooc_s3_ssm0.9c0.8  # needs: tgn_mooc_s3_ssm0.9c0.8.pt
+scripts/eval_test_ap.py --carried --threads 2 --models tgn_mooc_s3_ssm0.9c0.8  # needs: tgn_mooc_s3_ssm0.9c0.8.pt
+scripts/run_stream.py --data mooc --model tgn_mooc_s3_ssm0.9c0.8 --delay rand --seed 3 --threads 2 --methods oracle
+scripts/eval_test_ap.py --threads 2 --models tgn_mooc_s3_ssm0.9c0.8_nemb  # needs: tgn_mooc_s3_ssm0.9c0.8_nemb.pt
+scripts/eval_test_ap.py --carried --threads 2 --models tgn_mooc_s3_ssm0.9c0.8_nemb  # needs: tgn_mooc_s3_ssm0.9c0.8_nemb.pt
+scripts/run_stream.py --data mooc --model tgn_mooc_s3_ssm0.9c0.8_nemb --delay rand --seed 3 --threads 2 --methods oracle
+scripts/eval_test_ap.py --threads 2 --models tgn_mooc_s3_nemb  # needs: tgn_mooc_s3_nemb.pt
+scripts/eval_test_ap.py --carried --threads 2 --models tgn_mooc_s3_nemb  # needs: tgn_mooc_s3_nemb.pt
+scripts/run_stream.py --data mooc --model tgn_mooc_s3_nemb --delay rand --seed 3 --threads 2 --methods oracle
+scripts/eval_test_ap.py --threads 2 --models tgn_mooc_s4_ssm0.9c0.8  # needs: tgn_mooc_s4_ssm0.9c0.8.pt
+scripts/eval_test_ap.py --carried --threads 2 --models tgn_mooc_s4_ssm0.9c0.8  # needs: tgn_mooc_s4_ssm0.9c0.8.pt
+scripts/run_stream.py --data mooc --model tgn_mooc_s4_ssm0.9c0.8 --delay rand --seed 4 --threads 2 --methods oracle
+scripts/eval_test_ap.py --threads 2 --models tgn_mooc_s4_ssm0.9c0.8_nemb  # needs: tgn_mooc_s4_ssm0.9c0.8_nemb.pt
+scripts/eval_test_ap.py --carried --threads 2 --models tgn_mooc_s4_ssm0.9c0.8_nemb  # needs: tgn_mooc_s4_ssm0.9c0.8_nemb.pt
+scripts/run_stream.py --data mooc --model tgn_mooc_s4_ssm0.9c0.8_nemb --delay rand --seed 4 --threads 2 --methods oracle
+scripts/eval_test_ap.py --threads 2 --models tgn_mooc_s4_nemb  # needs: tgn_mooc_s4_nemb.pt
+scripts/eval_test_ap.py --carried --threads 2 --models tgn_mooc_s4_nemb  # needs: tgn_mooc_s4_nemb.pt
+scripts/run_stream.py --data mooc --model tgn_mooc_s4_nemb --delay rand --seed 4 --threads 2 --methods oracle
+scripts/eval_test_ap.py --threads 2 --models tgn_mooc_s0_ssm0.5c0.4  # needs: tgn_mooc_s0_ssm0.5c0.4.pt
+scripts/eval_test_ap.py --carried --threads 2 --models tgn_mooc_s0_ssm0.5c0.4  # needs: tgn_mooc_s0_ssm0.5c0.4.pt
+scripts/run_stream.py --data mooc --model tgn_mooc_s0_ssm0.5c0.4 --delay rand --seed 0 --threads 2 --methods oracle
+scripts/eval_test_ap.py --threads 2 --models tgn_mooc_s0_ssm0.5c0.4n0.02  # needs: tgn_mooc_s0_ssm0.5c0.4n0.02.pt
+scripts/eval_test_ap.py --carried --threads 2 --models tgn_mooc_s0_ssm0.5c0.4n0.02  # needs: tgn_mooc_s0_ssm0.5c0.4n0.02.pt
+scripts/run_stream.py --data mooc --model tgn_mooc_s0_ssm0.5c0.4n0.02 --delay rand --seed 0 --threads 2 --methods oracle
+scripts/eval_test_ap.py --threads 2 --models tgn_mooc_s0_ssm0.5c0.4n0.05  # needs: tgn_mooc_s0_ssm0.5c0.4n0.05.pt
+scripts/eval_test_ap.py --carried --threads 2 --models tgn_mooc_s0_ssm0.5c0.4n0.05  # needs: tgn_mooc_s0_ssm0.5c0.4n0.05.pt
+scripts/run_stream.py --data mooc --model tgn_mooc_s0_ssm0.5c0.4n0.05 --delay rand --seed 0 --threads 2 --methods oracle
+scripts/eval_test_ap.py --threads 2 --models tgn_mooc_s0_ssm0.7  # needs: tgn_mooc_s0_ssm0.7.pt
+scripts/eval_test_ap.py --carried --threads 2 --models tgn_mooc_s0_ssm0.7  # needs: tgn_mooc_s0_ssm0.7.pt
+scripts/run_stream.py --data mooc --model tgn_mooc_s0_ssm0.7 --delay rand --seed 0 --threads 2 --methods oracle
+scripts/eval_test_ap.py --threads 2 --models tgn_mooc_s0_ssm0.7n0.02  # needs: tgn_mooc_s0_ssm0.7n0.02.pt
+scripts/eval_test_ap.py --carried --threads 2 --models tgn_mooc_s0_ssm0.7n0.02  # needs: tgn_mooc_s0_ssm0.7n0.02.pt
+scripts/run_stream.py --data mooc --model tgn_mooc_s0_ssm0.7n0.02 --delay rand --seed 0 --threads 2 --methods oracle
+scripts/eval_test_ap.py --threads 2 --models tgn_mooc_s0_ssm0.7n0.05  # needs: tgn_mooc_s0_ssm0.7n0.05.pt
+scripts/eval_test_ap.py --carried --threads 2 --models tgn_mooc_s0_ssm0.7n0.05  # needs: tgn_mooc_s0_ssm0.7n0.05.pt
+scripts/run_stream.py --data mooc --model tgn_mooc_s0_ssm0.7n0.05 --delay rand --seed 0 --threads 2 --methods oracle
+scripts/eval_test_ap.py --threads 2 --models tgn_mooc_s0_ssm0.9c0.8n0.02  # needs: tgn_mooc_s0_ssm0.9c0.8n0.02.pt
+scripts/eval_test_ap.py --carried --threads 2 --models tgn_mooc_s0_ssm0.9c0.8n0.02  # needs: tgn_mooc_s0_ssm0.9c0.8n0.02.pt
+scripts/run_stream.py --data mooc --model tgn_mooc_s0_ssm0.9c0.8n0.02 --delay rand --seed 0 --threads 2 --methods oracle
+scripts/eval_test_ap.py --threads 2 --models tgn_mooc_s0_ssm0.9c0.8n0.05  # needs: tgn_mooc_s0_ssm0.9c0.8n0.05.pt
+scripts/eval_test_ap.py --carried --threads 2 --models tgn_mooc_s0_ssm0.9c0.8n0.05  # needs: tgn_mooc_s0_ssm0.9c0.8n0.05.pt
+scripts/run_stream.py --data mooc --model tgn_mooc_s0_ssm0.9c0.8n0.05 --delay rand --seed 0 --threads 2 --methods oracle

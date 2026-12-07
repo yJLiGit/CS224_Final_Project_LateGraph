@@ -1,0 +1,7 @@
+# Final project, E2: the cost of deleting one user (scripts/bench_user_delete.py -> results/bench_user/).
+# Timing: run on an otherwise idle machine, one job at a time:
+#   python scripts/jobs/jobrunner.py scripts/jobs/final2_bench_user_jobs.txt 1 final2_bench_user
+scripts/bench_user_delete.py --data wikipedia --seed 0 --N 100 --threads 1 # needs: tgn_wikipedia_s0.pt
+scripts/bench_user_delete.py --data reddit --seed 0 --N 100 --threads 1 # needs: tgn_reddit_s0.pt
+scripts/bench_user_delete.py --data mooc --seed 0 --N 100 --threads 1 # needs: tgn_mooc_s0.pt
+scripts/bench_user_delete.py --data lastfm --seed 0 --N 100 --threads 1 # needs: tgn_lastfm_s0.pt

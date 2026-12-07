@@ -1,0 +1,37 @@
+{
+ "config": {
+  "data": "mooc",
+  "model": "tgn_mooc_s0_ssm0.9c0.8",
+  "K": 1000,
+  "jdel": 0.5,
+  "after": 100,
+  "seed": 0,
+  "every": 10,
+  "threads": 2
+ },
+ "rho": 0.9000000505889147,
+ "steps": 100,
+ "changed_nodes": 2194,
+ "residual_users_A_median": 0.0047820210456848145,
+ "residual_users_B_max": 0.9340029358863831,
+ "max_residual": 1.1169036626815796,
+ "bound_holds": true,
+ "bound_holds_all_snapshots": true,
+ "D": 2.0,
+ "users_A_upd_0_0": {
+  "n": 676,
+  "median_residual": 0.014767676591873169
+ },
+ "users_A_upd_1_4": {
+  "n": 197,
+  "median_residual": 0.002282261848449707
+ },
+ "users_A_upd_5_19": {
+  "n": 126,
+  "median_residual": 3.563612699508667e-05
+ },
+ "users_A_upd_20_1000000000": {
+  "n": 1,
+  "median_residual": 1.434236764907837e-06
+ }
+}

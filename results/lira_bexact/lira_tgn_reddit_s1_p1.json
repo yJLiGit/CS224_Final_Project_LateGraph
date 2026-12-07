@@ -1,0 +1,81 @@
+{
+ "config": {
+  "data": "reddit",
+  "model": "tgn_reddit_s1",
+  "bq": 200,
+  "K": 1000,
+  "jdel": 0.5,
+  "shadows": 64,
+  "methods": "exact,bexact",
+  "seed": 1,
+  "threads": 2,
+  "out": null,
+  "know": 1.0,
+  "after": 0,
+  "save_pairs": false,
+  "outdir": "lira_bexact"
+ },
+ "pairs_A": 1000,
+ "pairs_B": 1000,
+ "tested": 2000,
+ "jdel": 252,
+ "J": 505,
+ "repair_cost": {
+  "exact": {
+   "recomputed": 48246,
+   "window_updates": 63047,
+   "sec": 1.161794500425458
+  },
+  "bexact": {
+   "recomputed": 61119,
+   "window_updates": 63047,
+   "sec": 1.2852589562535286
+  }
+ },
+ "unknown_events": 0,
+ "methods": {
+  "exact": {
+   "logit": {
+    "auc": 0.5092589999999999,
+    "tpr5": 0.055,
+    "tpr1": 0.004,
+    "auc_offline": 0.5052885,
+    "in_out_gap": 2.813636246596345e-05,
+    "nA": 1000,
+    "nB": 1000
+   },
+   "cosine": {
+    "auc": 0.5185905000000001,
+    "tpr5": 0.06,
+    "tpr1": 0.008,
+    "auc_offline": 0.49631749999999997,
+    "in_out_gap": 1.980521792914136e-05,
+    "nA": 1000,
+    "nB": 1000
+   },
+   "raw_logit_auc": 0.5310865
+  },
+  "bexact": {
+   "logit": {
+    "auc": 0.5,
+    "tpr5": 0.0,
+    "tpr1": 0.0,
+    "auc_offline": 0.5,
+    "in_out_gap": 0.0,
+    "nA": 1000,
+    "nB": 1000
+   },
+   "cosine": {
+    "auc": 0.5,
+    "tpr5": 0.0,
+    "tpr1": 0.0,
+    "auc_offline": 0.5,
+    "in_out_gap": 0.0,
+    "nA": 1000,
+    "nB": 1000
+   },
+   "raw_logit_auc": 0.531088
+  }
+ },
+ "wall_sec": 238.7671980857849
+}

@@ -1,0 +1,162 @@
+{
+ "data": "wikipedia",
+ "max_events": 100000,
+ "configs": {
+  "last|50": {
+   "steps": 473,
+   "step_events": 50,
+   "edits": 1000,
+   "effective": 0.553,
+   "recent": {
+    "n": 91,
+    "expected": 0.0072966075422118025,
+    "median_effective": 0.010087881591119334
+   },
+   "mid": {
+    "n": 337,
+    "expected": 0.014140962083539986,
+    "median_effective": 0.007666941167447529
+   },
+   "old": {
+    "n": 0,
+    "expected": null,
+    "median_effective": null
+   },
+   "all": {
+    "n": 1000,
+    "expected": 0.041476366218807896,
+    "median_effective": 0.016227428013665203
+   }
+  },
+  "mean|50": {
+   "steps": 473,
+   "step_events": 50,
+   "edits": 1000,
+   "effective": 0.981,
+   "recent": {
+    "n": 106,
+    "expected": 0.014931263266701938,
+    "median_effective": 0.00967852543195009
+   },
+   "mid": {
+    "n": 337,
+    "expected": 0.04984548089061438,
+    "median_effective": 0.008108135785238467
+   },
+   "old": {
+    "n": 0,
+    "expected": null,
+    "median_effective": null
+   },
+   "all": {
+    "n": 1000,
+    "expected": 0.1132275883066732,
+    "median_effective": 0.03217361932106063
+   }
+  },
+  "last|200": {
+   "steps": 119,
+   "step_events": 200,
+   "edits": 1000,
+   "effective": 0.379,
+   "recent": {
+    "n": 77,
+    "expected": 0.0037596457461417663,
+    "median_effective": 0.007159904534606206
+   },
+   "mid": {
+    "n": 336,
+    "expected": 0.004565895662805108,
+    "median_effective": 0.003143418467583497
+   },
+   "old": {
+    "n": 0,
+    "expected": null,
+    "median_effective": null
+   },
+   "all": {
+    "n": 1000,
+    "expected": 0.015457274415510789,
+    "median_effective": 0.005963029218843173
+   }
+  },
+  "mean|200": {
+   "steps": 119,
+   "step_events": 200,
+   "edits": 1000,
+   "effective": 0.992,
+   "recent": {
+    "n": 80,
+    "expected": 0.010355477182126354,
+    "median_effective": 0.010113249993608917
+   },
+   "mid": {
+    "n": 348,
+    "expected": 0.03219639049935247,
+    "median_effective": 0.0054816655641297075
+   },
+   "old": {
+    "n": 0,
+    "expected": null,
+    "median_effective": null
+   },
+   "all": {
+    "n": 1000,
+    "expected": 0.0904645198593025,
+    "median_effective": 0.013130515968933928
+   }
+  },
+  "last|1000": {
+   "steps": 24,
+   "step_events": 1000,
+   "edits": 1000,
+   "effective": 0.289,
+   "recent": {
+    "n": 78,
+    "expected": 0.0007131042240751473,
+    "median_effective": 0.0028129395218002813
+   },
+   "mid": {
+    "n": 345,
+    "expected": 0.0009487682430948774,
+    "median_effective": 0.0022749589095279526
+   },
+   "old": {
+    "n": 0,
+    "expected": null,
+    "median_effective": null
+   },
+   "all": {
+    "n": 1000,
+    "expected": 0.00175027256451164,
+    "median_effective": 0.0024390243902439024
+   }
+  },
+  "mean|1000": {
+   "steps": 24,
+   "step_events": 1000,
+   "edits": 1000,
+   "effective": 0.985,
+   "recent": {
+    "n": 78,
+    "expected": 0.007478549089546182,
+    "median_effective": 0.004352557127312296
+   },
+   "mid": {
+    "n": 341,
+    "expected": 0.011597946057370176,
+    "median_effective": 0.004526166902404526
+   },
+   "old": {
+    "n": 0,
+    "expected": null,
+    "median_effective": null
+   },
+   "all": {
+    "n": 1000,
+    "expected": 0.04495152889509342,
+    "median_effective": 0.0056874381800197825
+   }
+  }
+ }
+}

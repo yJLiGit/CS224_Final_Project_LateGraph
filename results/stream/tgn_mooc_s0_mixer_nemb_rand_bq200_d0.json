@@ -1,0 +1,198 @@
+{
+ "info": {
+  "J": 309,
+  "test_events": 61763,
+  "late_frac": 0.19767498970031738,
+  "never_received": 572,
+  "late_steps_median": 10.0,
+  "late_steps_p90": 34.0,
+  "late_steps_max": 227,
+  "queries": 61763
+ },
+ "methods": {
+  "oracle": {
+   "mrr": 0.16930723190307617,
+   "mrr_hist": 0.15816329419612885,
+   "total_updates": 35017,
+   "normal_updates": 35017,
+   "repair_updates": 0,
+   "sec": 0.4051769617944956,
+   "repairs": 0,
+   "fallback": 0,
+   "skipped": 0,
+   "max_window": 0,
+   "cost_x_normal": 1.0,
+   "mem_div": 0.6241148885785569,
+   "top1_agree": 0.8443151068894299,
+   "dlogit": 0.13346562719026817,
+   "dmrr_vs_exact_rand": [
+    0.001866734849618294,
+    0.0010210071939074296,
+    0.002695234846490879
+   ],
+   "dmrr_vs_exact_hist": [
+    0.002009277209433148,
+    0.001210456395839112,
+    0.0027947868150971418
+   ]
+  },
+  "exact": {
+   "mrr": 0.1674405038356781,
+   "mrr_hist": 0.15615402162075043,
+   "total_updates": 794951,
+   "normal_updates": 32588,
+   "repair_updates": 762363,
+   "sec": 12.437953099608421,
+   "repairs": 307,
+   "fallback": 0,
+   "skipped": 0,
+   "max_window": 182,
+   "cost_x_normal": 22.701859097010022,
+   "journal_MB": 27.995567321777344,
+   "mem_div": 0.0,
+   "top1_agree": 1.0,
+   "dlogit": 0.0,
+   "dmrr_vs_exact_rand": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "dmrr_vs_exact_hist": [
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  "arrival": {
+   "mrr": 0.1674405038356781,
+   "mrr_hist": 0.15615402162075043,
+   "total_updates": 42784,
+   "normal_updates": 42784,
+   "repair_updates": 0,
+   "sec": 0.37661824375391006,
+   "repairs": 0,
+   "fallback": 0,
+   "skipped": 0,
+   "max_window": 0,
+   "cost_x_normal": 1.2218065511037497,
+   "mem_div": 0.5075236709613631,
+   "top1_agree": 1.0,
+   "dlogit": 0.0,
+   "dmrr_vs_exact_rand": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "dmrr_vs_exact_hist": [
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  "drop": {
+   "mrr": 0.16812115907669067,
+   "mrr_hist": 0.15702100098133087,
+   "total_updates": 32588,
+   "normal_updates": 32588,
+   "repair_updates": 0,
+   "sec": 0.31206753477454185,
+   "repairs": 0,
+   "fallback": 0,
+   "skipped": 0,
+   "max_window": 0,
+   "cost_x_normal": 0.9306336922066425,
+   "mem_div": 0.32876432298842373,
+   "top1_agree": 0.9538840189517627,
+   "dlogit": 0.044673901227977986,
+   "dmrr_vs_exact_rand": [
+    0.0006806489134082906,
+    0.0002871114850609742,
+    0.0010797521851116131
+   ],
+   "dmrr_vs_exact_hist": [
+    0.0008669862559381972,
+    0.0005008550357858436,
+    0.0012349270014797569
+   ]
+  },
+  "buffer:1": {
+   "mrr": 0.12538060545921326,
+   "mrr_hist": 0.11195641756057739,
+   "total_updates": 53388,
+   "normal_updates": 53388,
+   "repair_updates": 0,
+   "sec": 0.6320366319268942,
+   "repairs": 0,
+   "fallback": 0,
+   "skipped": 0,
+   "max_window": 0,
+   "cost_x_normal": 1.5246308935659822,
+   "mem_div": 1.1551364230106564,
+   "top1_agree": 0.4555389151124038,
+   "dlogit": 0.5842196319770658,
+   "dmrr_vs_exact_rand": [
+    -0.042059909693037634,
+    -0.043723659796897206,
+    -0.04033272939930316
+   ],
+   "dmrr_vs_exact_hist": [
+    -0.04419760025457213,
+    -0.0459049443018313,
+    -0.04255084204088513
+   ]
+  }
+ },
+ "strata": {
+  "in_transit_frac": 0.6158379612389294,
+  "hub_frac": 0.15546524618298982,
+  "methods": {
+   "oracle": {
+    "in_transit": 0.16207164525985718,
+    "not_in_transit": 0.18090638518333435,
+    "hub_items": 0.5009860396385193,
+    "tail_items": 0.10825051367282867
+   },
+   "exact": {
+    "in_transit": 0.15845398604869843,
+    "not_in_transit": 0.1818464994430542,
+    "hub_items": 0.4964407682418823,
+    "tail_items": 0.10687685757875443
+   },
+   "arrival": {
+    "in_transit": 0.15845398604869843,
+    "not_in_transit": 0.1818464994430542,
+    "hub_items": 0.4964407682418823,
+    "tail_items": 0.10687685757875443
+   },
+   "drop": {
+    "in_transit": 0.15930606424808502,
+    "not_in_transit": 0.18225231766700745,
+    "hub_items": 0.5004144906997681,
+    "tail_items": 0.10695129632949829
+   },
+   "buffer:1": {
+    "in_transit": 0.10122258961200714,
+    "not_in_transit": 0.1641075313091278,
+    "hub_items": 0.34556305408477783,
+    "tail_items": 0.0848485454916954
+   }
+  }
+ },
+ "config": {
+  "data": "mooc",
+  "model": "tgn_mooc_s0_mixer_nemb",
+  "delay": "rand",
+  "seed": 0,
+  "p": 0.2,
+  "med": 2.0,
+  "bq": 200,
+  "max_steps": null,
+  "methods": "oracle,exact,arrival,drop,buffer:1",
+  "threads": 2,
+  "amend": 1,
+  "max_queries": null,
+  "no_index": false,
+  "out": null
+ },
+ "wall_sec": 50.076894998550415
+}

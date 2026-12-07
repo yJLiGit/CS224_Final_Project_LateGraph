@@ -1,0 +1,35 @@
+{
+ "data": "reddit",
+ "steps": 500,
+ "window_updates": 128656,
+ "requests": {
+  "user": {
+   "requests": 300,
+   "events_median": 6.0,
+   "expected": 0.52761987771217,
+   "median": 0.6817408751798008,
+   "effective": 0.86
+  },
+  "batch1": {
+   "requests": 300,
+   "events_median": 1.0,
+   "expected": 0.32364469674123236,
+   "median": 0.22726014676621809,
+   "effective": 0.79
+  },
+  "batch10": {
+   "requests": 300,
+   "events_median": 10.0,
+   "expected": 0.7459395149605742,
+   "median": 0.7700083487815147,
+   "effective": 1.0
+  },
+  "batch100": {
+   "requests": 300,
+   "events_median": 100.0,
+   "expected": 0.8500081562152353,
+   "median": 0.8538240933103889,
+   "effective": 1.0
+  }
+ }
+}

@@ -1,0 +1,5 @@
+# Final project: the stronger memory-free baseline on more seeds (settings of seed 0)
+scripts/train_dygformer.py --data reddit --seed 1 --epochs 6 --threads 3
+scripts/train_dygformer.py --data mooc --seed 1 --epochs 8 --threads 3
+scripts/train_dygformer.py --data reddit --seed 2 --epochs 6 --threads 3
+scripts/train_dygformer.py --data mooc --seed 2 --epochs 8 --threads 3

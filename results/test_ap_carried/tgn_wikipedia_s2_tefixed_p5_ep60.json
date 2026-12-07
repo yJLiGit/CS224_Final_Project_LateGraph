@@ -1,0 +1,8 @@
+{
+ "model": "tgn_wikipedia_s2_tefixed_p5_ep60",
+ "data": "wikipedia",
+ "test_ap": 0.9690624440143241,
+ "val_ap": 0.9750854402701975,
+ "last_update_max": 2218288,
+ "t_last_val": 2218288
+}

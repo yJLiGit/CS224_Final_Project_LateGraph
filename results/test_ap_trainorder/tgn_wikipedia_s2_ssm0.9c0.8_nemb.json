@@ -1,0 +1,8 @@
+{
+ "model": "tgn_wikipedia_s2_ssm0.9c0.8_nemb",
+ "data": "wikipedia",
+ "test_ap": 0.8912918445834357,
+ "val_ap_recomputed": 0.9162433333549317,
+ "val_ap": 0.9156179554923738,
+ "order": "train"
+}

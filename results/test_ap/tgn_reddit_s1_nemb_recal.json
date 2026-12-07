@@ -1,0 +1,8 @@
+{
+ "model": "tgn_reddit_s1_nemb_recal",
+ "data": "reddit",
+ "test_ap": 0.9870375381701442,
+ "val_ap_recomputed": 0.9875074104366239,
+ "val_ap": 0.9875074104366239,
+ "order": "eval"
+}

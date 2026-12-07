@@ -1,0 +1,17 @@
+# Extended experiments, round 11: delta-bounded repair re-attacked with the attacked deletion's own cost logged, at the
+# default K and at K = 25; fading against a half-knowledge attacker (Reddit, 3 seeds)
+scripts/run_lira.py --data wikipedia --model tgn_wikipedia_s0_ssm0.9c0.8 --seed 0 --shadows 64 --threads 2 --methods store,cert:0.005,cert:0.02,cert:0.05,exact --outdir lira_cert
+scripts/run_lira.py --data wikipedia --model tgn_wikipedia_s1_ssm0.9c0.8 --seed 1 --shadows 64 --threads 2 --methods store,cert:0.005,cert:0.02,cert:0.05,exact --outdir lira_cert
+scripts/run_lira.py --data wikipedia --model tgn_wikipedia_s2_ssm0.9c0.8 --seed 2 --shadows 64 --threads 2 --methods store,cert:0.005,cert:0.02,cert:0.05,exact --outdir lira_cert
+scripts/run_lira.py --data mooc --model tgn_mooc_s0_ssm0.9c0.8_nemb --seed 0 --shadows 64 --threads 2 --methods store,cert:0.005,cert:0.02,cert:0.05,exact --outdir lira_cert
+scripts/run_lira.py --data reddit --model tgn_reddit_s0_ssm0.9c0.8 --seed 0 --shadows 64 --threads 2 --methods store,cert:0.005,cert:0.02,cert:0.05,exact --outdir lira_cert
+scripts/run_lira.py --data wikipedia --model tgn_wikipedia_s0_ssm0.9c0.8 --seed 0 --shadows 64 --threads 2 --methods store,cert:0.005,cert:0.02,cert:0.05,exact --K 25 --outdir lira_cert
+scripts/run_lira.py --data wikipedia --model tgn_wikipedia_s1_ssm0.9c0.8 --seed 1 --shadows 64 --threads 2 --methods store,cert:0.005,cert:0.02,cert:0.05,exact --K 25 --outdir lira_cert
+scripts/run_lira.py --data wikipedia --model tgn_wikipedia_s2_ssm0.9c0.8 --seed 2 --shadows 64 --threads 2 --methods store,cert:0.005,cert:0.02,cert:0.05,exact --K 25 --outdir lira_cert
+scripts/run_lira.py --data mooc --model tgn_mooc_s0_ssm0.9c0.8_nemb --seed 0 --shadows 64 --threads 2 --methods store,cert:0.005,cert:0.02,cert:0.05,exact --K 25 --outdir lira_cert
+scripts/run_lira.py --data reddit --model tgn_reddit_s0 --seed 0 --shadows 64 --threads 2 --methods store,reset --after 200 --know 0.5 --save_pairs --outdir lira_fading
+scripts/run_lira.py --data reddit --model tgn_reddit_s1 --seed 1 --shadows 64 --threads 2 --methods store,reset --after 200 --know 0.5 --save_pairs --outdir lira_fading
+scripts/run_lira.py --data reddit --model tgn_reddit_s2 --seed 2 --shadows 64 --threads 2 --methods store,reset --after 200 --know 0.5 --save_pairs --outdir lira_fading
+scripts/run_lira.py --data reddit --model tgn_reddit_s0_ssm0.9c0.8 --seed 0 --shadows 64 --threads 2 --methods store,reset --after 200 --know 0.5 --save_pairs --outdir lira_fading
+scripts/run_lira.py --data reddit --model tgn_reddit_s1_ssm0.9c0.8 --seed 1 --shadows 64 --threads 2 --methods store,reset --after 200 --know 0.5 --save_pairs --outdir lira_fading
+scripts/run_lira.py --data reddit --model tgn_reddit_s2_ssm0.9c0.8 --seed 2 --shadows 64 --threads 2 --methods store,reset --after 200 --know 0.5 --save_pairs --outdir lira_fading

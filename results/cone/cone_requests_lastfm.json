@@ -1,0 +1,35 @@
+{
+ "data": "lastfm",
+ "steps": 500,
+ "window_updates": 89878,
+ "requests": {
+  "user": {
+   "requests": 300,
+   "events_median": 53.5,
+   "expected": 0.8549410889877798,
+   "median": 0.9127949346312106,
+   "effective": 0.9933333333333333
+  },
+  "batch1": {
+   "requests": 300,
+   "events_median": 1.0,
+   "expected": 0.444553122535798,
+   "median": 0.554246342672617,
+   "effective": 0.6666666666666666
+  },
+  "batch10": {
+   "requests": 300,
+   "events_median": 10.0,
+   "expected": 0.8586149661597068,
+   "median": 0.8920036768046189,
+   "effective": 1.0
+  },
+  "batch100": {
+   "requests": 300,
+   "events_median": 100.0,
+   "expected": 0.9251858582710342,
+   "median": 0.9296640627291528,
+   "effective": 1.0
+  }
+ }
+}

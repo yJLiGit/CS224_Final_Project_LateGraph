@@ -1,0 +1,56 @@
+{
+ "info": {
+  "J": 970,
+  "test_events": 193966,
+  "late_frac": 0.11763917654752731,
+  "never_received": 167,
+  "late_steps_median": 1.0,
+  "late_steps_p90": 3.0,
+  "late_steps_max": 27,
+  "queries": 193966
+ },
+ "methods": {
+  "oracle": {
+   "mrr": 0.20968642830848694,
+   "mrr_hist": 0.20682883262634277,
+   "total_updates": 184765,
+   "normal_updates": 184765,
+   "repair_updates": 0,
+   "sec": 1.5652964543551207,
+   "repairs": 0,
+   "fallback": 0,
+   "skipped": 0,
+   "max_window": 0,
+   "cost_x_normal": 1.0
+  }
+ },
+ "strata": {
+  "in_transit_frac": 0.3512161925285875,
+  "hub_frac": 0.15116566820989247,
+  "methods": {
+   "oracle": {
+    "in_transit": 0.3770308196544647,
+    "not_in_transit": 0.11909528821706772,
+    "hub_items": 0.12328197807073593,
+    "tail_items": 0.22507385909557343
+   }
+  }
+ },
+ "config": {
+  "data": "lastfm",
+  "model": "tgn_lastfm_s0_ssm0.3c0.2",
+  "delay": "rand",
+  "seed": 0,
+  "p": 0.2,
+  "med": 2.0,
+  "bq": 200,
+  "max_steps": null,
+  "methods": "oracle",
+  "threads": 2,
+  "amend": 1,
+  "max_queries": null,
+  "no_index": false,
+  "out": null
+ },
+ "wall_sec": 32.97982096672058
+}

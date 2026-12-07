@@ -1,0 +1,28 @@
+# noise mechanism again, with wall-clock times of exact repair, delta-bounded repair and replay
+scripts/run_noise_utility.py --data mooc --model tgn_mooc_s0_ssm0.9c0.8_nemb --trials 50 --threads 2
+scripts/run_noise_utility.py --data mooc --model tgn_mooc_s0_ssm0.9c0.8_nemb --trials 50 --threads 2 --bound tight
+scripts/run_noise_utility.py --data mooc --model tgn_mooc_s0_ssm0.9c0.8_nemb --trials 50 --threads 2 --bound vector
+scripts/run_noise_utility.py --data mooc --model tgn_mooc_s0_ssm0.9c0.8_nemb --trials 100 --threads 2 --bound vector --delta 0.0005
+scripts/run_noise_utility.py --data mooc --model tgn_mooc_s0_ssm0.9c0.8_nemb --trials 100 --threads 2 --bound vector --delta 0.001
+scripts/run_noise_utility.py --data mooc --model tgn_mooc_s0_ssm0.9c0.8_nemb --trials 100 --threads 2 --bound vector --delta 0.002
+scripts/run_noise_utility.py --data mooc --model tgn_mooc_s0_ssm0.9c0.8_nemb --trials 50 --threads 2 --bound vector --delta 0.02
+scripts/run_noise_utility.py --data reddit --model tgn_reddit_s0_ssm0.9c0.8_nemb --trials 50 --threads 2
+scripts/run_noise_utility.py --data reddit --model tgn_reddit_s0_ssm0.9c0.8_nemb --trials 50 --threads 2 --bound tight
+scripts/run_noise_utility.py --data reddit --model tgn_reddit_s0_ssm0.9c0.8_nemb --trials 50 --threads 2 --bound vector
+scripts/run_noise_utility.py --data reddit --model tgn_reddit_s0_ssm0.9c0.8_nemb --trials 100 --threads 2 --bound vector --delta 0.0005
+scripts/run_noise_utility.py --data reddit --model tgn_reddit_s0_ssm0.9c0.8_nemb --trials 100 --threads 2 --bound vector --delta 0.001
+scripts/run_noise_utility.py --data reddit --model tgn_reddit_s0_ssm0.9c0.8_nemb --trials 100 --threads 2 --bound vector --delta 0.002
+scripts/run_noise_utility.py --data reddit --model tgn_reddit_s0_ssm0.9c0.8_nemb --trials 50 --threads 2 --bound vector --delta 0.02
+scripts/run_noise_utility.py --data wikipedia --model tgn_wikipedia_s0_ssm0.9c0.8 --trials 50 --threads 2
+scripts/run_noise_utility.py --data wikipedia --model tgn_wikipedia_s0_ssm0.9c0.8 --trials 50 --threads 2 --bound tight
+scripts/run_noise_utility.py --data wikipedia --model tgn_wikipedia_s0_ssm0.9c0.8 --trials 50 --threads 2 --bound vector
+scripts/run_noise_utility.py --data wikipedia --model tgn_wikipedia_s0_ssm0.9c0.8 --trials 100 --threads 2 --bound vector --delta 0.0005
+scripts/run_noise_utility.py --data wikipedia --model tgn_wikipedia_s0_ssm0.9c0.8 --trials 100 --threads 2 --bound vector --delta 0.001
+scripts/run_noise_utility.py --data wikipedia --model tgn_wikipedia_s0_ssm0.9c0.8 --trials 100 --threads 2 --bound vector --delta 0.002
+scripts/run_noise_utility.py --data wikipedia --model tgn_wikipedia_s0_ssm0.9c0.8 --trials 50 --threads 2 --bound vector --delta 0.02
+scripts/run_noise_utility.py --data wikipedia --model tgn_wikipedia_s1_ssm0.9c0.8 --trials 100 --threads 2 --bound vector --delta 0.0005
+scripts/run_noise_utility.py --data wikipedia --model tgn_wikipedia_s1_ssm0.9c0.8 --trials 100 --threads 2 --bound vector --delta 0.001
+scripts/run_noise_utility.py --data wikipedia --model tgn_wikipedia_s1_ssm0.9c0.8 --trials 100 --threads 2 --bound vector --delta 0.002
+scripts/run_noise_utility.py --data wikipedia --model tgn_wikipedia_s2_ssm0.9c0.8 --trials 100 --threads 2 --bound vector --delta 0.0005
+scripts/run_noise_utility.py --data wikipedia --model tgn_wikipedia_s2_ssm0.9c0.8 --trials 100 --threads 2 --bound vector --delta 0.001
+scripts/run_noise_utility.py --data wikipedia --model tgn_wikipedia_s2_ssm0.9c0.8 --trials 100 --threads 2 --bound vector --delta 0.002

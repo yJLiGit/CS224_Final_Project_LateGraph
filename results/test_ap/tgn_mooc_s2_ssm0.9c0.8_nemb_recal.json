@@ -1,0 +1,8 @@
+{
+ "model": "tgn_mooc_s2_ssm0.9c0.8_nemb_recal",
+ "data": "mooc",
+ "test_ap": 0.8362190455869638,
+ "val_ap_recomputed": 0.8612713141962322,
+ "val_ap": 0.8612713141962322,
+ "order": "eval"
+}

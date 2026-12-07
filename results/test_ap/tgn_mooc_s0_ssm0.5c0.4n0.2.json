@@ -1,0 +1,8 @@
+{
+ "model": "tgn_mooc_s0_ssm0.5c0.4n0.2",
+ "data": "mooc",
+ "test_ap": 0.6579753911636641,
+ "val_ap_recomputed": 0.6671235967542906,
+ "val_ap": 0.6690390617278472,
+ "order": "eval"
+}

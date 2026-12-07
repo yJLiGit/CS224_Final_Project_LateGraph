@@ -1,0 +1,50 @@
+{
+ "experiment": "apcheck",
+ "config": {
+  "data": "tgbl-coin",
+  "model": "tgn_tgbl-coin_s0",
+  "threads": 4,
+  "window": 0,
+  "ages": [
+   1,
+   10,
+   100,
+   1000,
+   10000
+  ],
+  "n_cone": 200,
+  "n_uniform": 200,
+  "n_time": 20,
+  "n_users": 20,
+  "hub": 0.5,
+  "fractions": [
+   0.01,
+   0.1
+  ],
+  "seed": 0,
+  "outdir": "results/scale",
+  "only_rates": false,
+  "only_apcheck": true
+ },
+ "data": "tgbl-coin",
+ "model": "tgn_tgbl-coin_s0",
+ "val_steps": 17107,
+ "val_events": 3421416,
+ "val_ap_rebuilt": 0.8801995091609086,
+ "val_ap_logged_in_training": 0.9860344717063695,
+ "history_pass_sec": 46.231596544384956,
+ "machine_end": {
+  "cpu": "laptop CPU",
+  "cores": 16,
+  "loadavg": [
+   7.7314453125,
+   8.9560546875,
+   14.41796875
+  ],
+  "time": "2026-11-05 19:01:16",
+  "other_jobs": {
+   "processes": 0,
+   "threads": 0
+  }
+ }
+}

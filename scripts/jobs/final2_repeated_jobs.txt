@@ -1,0 +1,25 @@
+# Final project, E3: repeated user-deletion requests, R = 8 at j_r = round(r J / 9), K = 200 users per
+# group, attack after the last request (scripts/run_lira_users.py --requests 8 -> results/lira_users_rep/).
+scripts/run_lira_users.py --data wikipedia --model tgn_wikipedia_s0 --seed 0 --requests 8 --K 200 --shadows 64 --threads 2
+scripts/run_lira_users.py --data wikipedia --model tgn_wikipedia_s1 --seed 1 --requests 8 --K 200 --shadows 64 --threads 2
+scripts/run_lira_users.py --data wikipedia --model tgn_wikipedia_s2 --seed 2 --requests 8 --K 200 --shadows 64 --threads 2
+scripts/run_lira_users.py --data mooc --model tgn_mooc_s0 --seed 0 --requests 8 --K 200 --shadows 64 --threads 2
+scripts/run_lira_users.py --data mooc --model tgn_mooc_s1 --seed 1 --requests 8 --K 200 --shadows 64 --threads 2
+scripts/run_lira_users.py --data mooc --model tgn_mooc_s2 --seed 2 --requests 8 --K 200 --shadows 64 --threads 2
+scripts/run_lira_users.py --data reddit --model tgn_reddit_s0 --seed 0 --requests 8 --K 200 --shadows 32 --threads 2
+scripts/run_lira_users.py --data reddit --model tgn_reddit_s1 --seed 1 --requests 8 --K 200 --shadows 32 --threads 2
+scripts/run_lira_users.py --data reddit --model tgn_reddit_s2 --seed 2 --requests 8 --K 200 --shadows 32 --threads 2
+# Contractive cell (crnn0.9): plus delta-bounded repair (cert:0.02)
+scripts/run_lira_users.py --data wikipedia --model tgn_wikipedia_s0_crnn0.9 --seed 0 --requests 8 --K 200 --shadows 64 --threads 2 --methods store,exact,bexact,cert:0.02
+scripts/run_lira_users.py --data wikipedia --model tgn_wikipedia_s1_crnn0.9 --seed 1 --requests 8 --K 200 --shadows 64 --threads 2 --methods store,exact,bexact,cert:0.02
+scripts/run_lira_users.py --data wikipedia --model tgn_wikipedia_s2_crnn0.9 --seed 2 --requests 8 --K 200 --shadows 64 --threads 2 --methods store,exact,bexact,cert:0.02
+# Block-invariant memories (lategraph/blockinv.py, block 64; methods store,exact,bexact): the exact-vs-bexact drift must be 0
+scripts/run_lira_users.py --data wikipedia --model tgn_wikipedia_s0 --seed 0 --requests 8 --K 200 --shadows 64 --threads 2 --block 64
+scripts/run_lira_users.py --data wikipedia --model tgn_wikipedia_s1 --seed 1 --requests 8 --K 200 --shadows 64 --threads 2 --block 64
+scripts/run_lira_users.py --data wikipedia --model tgn_wikipedia_s2 --seed 2 --requests 8 --K 200 --shadows 64 --threads 2 --block 64
+scripts/run_lira_users.py --data mooc --model tgn_mooc_s0 --seed 0 --requests 8 --K 200 --shadows 64 --threads 2 --block 64
+scripts/run_lira_users.py --data mooc --model tgn_mooc_s1 --seed 1 --requests 8 --K 200 --shadows 64 --threads 2 --block 64
+scripts/run_lira_users.py --data mooc --model tgn_mooc_s2 --seed 2 --requests 8 --K 200 --shadows 64 --threads 2 --block 64
+scripts/run_lira_users.py --data reddit --model tgn_reddit_s0 --seed 0 --requests 8 --K 200 --shadows 32 --threads 2 --block 64
+scripts/run_lira_users.py --data reddit --model tgn_reddit_s1 --seed 1 --requests 8 --K 200 --shadows 32 --threads 2 --block 64
+scripts/run_lira_users.py --data reddit --model tgn_reddit_s2 --seed 2 --requests 8 --K 200 --shadows 32 --threads 2 --block 64

@@ -1,0 +1,16 @@
+{
+ "env": {
+  "torch": "2.2.2",
+  "blas": "mkl",
+  "machine": "x86_64"
+ },
+ "trials": 10,
+ "RetroactiveTGNMemory": {
+  "bit_identical": 0,
+  "max_abs_diff": 9.270362255620057e-15
+ },
+ "BlockInvariantTGNMemory": {
+  "bit_identical": 10,
+  "max_abs_diff": 0.0
+ }
+}

@@ -1,0 +1,16 @@
+# Final project: pair-level LiRA with block-invariant memories (exact should tie like bexact)
+scripts/run_lira.py --data reddit --model tgn_reddit_s0 --seed 0 --shadows 64 --K 100 --methods store,exact,bexact --block 64 --outdir lira_block --threads 2
+scripts/run_lira.py --data reddit --model tgn_reddit_s1 --seed 1 --shadows 64 --K 100 --methods store,exact,bexact --block 64 --outdir lira_block --threads 2
+scripts/run_lira.py --data reddit --model tgn_reddit_s2 --seed 2 --shadows 64 --K 100 --methods store,exact,bexact --block 64 --outdir lira_block --threads 2
+scripts/run_lira.py --data wikipedia --model tgn_wikipedia_s0 --seed 0 --shadows 64 --methods store,exact,bexact --block 64 --outdir lira_block --threads 2
+scripts/run_lira.py --data wikipedia --model tgn_wikipedia_s1 --seed 1 --shadows 64 --methods store,exact,bexact --block 64 --outdir lira_block --threads 2
+scripts/run_lira.py --data wikipedia --model tgn_wikipedia_s2 --seed 2 --shadows 64 --methods store,exact,bexact --block 64 --outdir lira_block --threads 2
+scripts/run_lira.py --data reddit --model tgn_reddit_s0 --seed 0 --shadows 64 --methods store,exact,bexact --block 64 --outdir lira_block --threads 2
+scripts/run_lira.py --data reddit --model tgn_reddit_s1 --seed 1 --shadows 64 --methods store,exact,bexact --block 64 --outdir lira_block --threads 2
+scripts/run_lira.py --data reddit --model tgn_reddit_s2 --seed 2 --shadows 64 --methods store,exact,bexact --block 64 --outdir lira_block --threads 2
+scripts/run_lira.py --data mooc --model tgn_mooc_s0 --seed 0 --shadows 64 --methods store,exact,bexact --block 64 --outdir lira_block --threads 2
+scripts/run_lira.py --data mooc --model tgn_mooc_s1 --seed 1 --shadows 64 --methods store,exact,bexact --block 64 --outdir lira_block --threads 2
+scripts/run_lira.py --data mooc --model tgn_mooc_s2 --seed 2 --shadows 64 --methods store,exact,bexact --block 64 --outdir lira_block --threads 2
+scripts/run_lira.py --data lastfm --model tgn_lastfm_s0 --seed 0 --shadows 64 --methods store,exact,bexact --block 64 --outdir lira_block --threads 2
+scripts/run_lira.py --data lastfm --model tgn_lastfm_s1 --seed 1 --shadows 64 --methods store,exact,bexact --block 64 --outdir lira_block --threads 2
+scripts/run_lira.py --data lastfm --model tgn_lastfm_s2 --seed 2 --shadows 64 --methods store,exact,bexact --block 64 --outdir lira_block --threads 2

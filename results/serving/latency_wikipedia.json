@@ -1,0 +1,21 @@
+{
+ "data": "wikipedia",
+ "threads": 4,
+ "queries": 200,
+ "candidates": 101,
+ "tgn_score_batch_sec": 0.009174752980470657,
+ "tgn_step_update_sec": 0.0003455840051174164,
+ "tgn_step_journaled_sec": 0.0003650002181529999,
+ "mixer_model": "tgn_wikipedia_s0_mixer_k20_dyglib",
+ "mixer_score_batch_sec": 0.07411616668105125,
+ "mixer_fast_max_abs_diff": 0.0,
+ "mixer_score_batch_sec_subgraph": 0.20956208370625973,
+ "nomem_model": "tgn_wikipedia_s0_nomem",
+ "nomem_score_batch_sec": 0.00890870951116085,
+ "dyg_score_batch_sec": 2.655006418004632,
+ "dyg_L": 32,
+ "dyg_P": 1,
+ "ratio_score": 289.3817875703104,
+ "ratio_score_mixer": 35.82223065353727,
+ "ratio_score_nomem": 298.02368285534897
+}

@@ -1,0 +1,37 @@
+{
+ "config": {
+  "data": "reddit",
+  "model": "tgn_reddit_s1_ssm0.9c0.8",
+  "K": 1000,
+  "jdel": 0.5,
+  "after": 200,
+  "seed": 1,
+  "every": 10,
+  "threads": 2
+ },
+ "rho": 0.9000000685077794,
+ "steps": 200,
+ "changed_nodes": 9229,
+ "residual_users_A_median": 0.01602652668952942,
+ "residual_users_B_max": 0.9279957413673401,
+ "max_residual": 1.2111378908157349,
+ "bound_holds": true,
+ "bound_holds_all_snapshots": true,
+ "D": 2.0,
+ "users_A_upd_0_0": {
+  "n": 218,
+  "median_residual": 0.20038092136383057
+ },
+ "users_A_upd_1_4": {
+  "n": 469,
+  "median_residual": 0.028176860883831978
+ },
+ "users_A_upd_5_19": {
+  "n": 278,
+  "median_residual": 0.0015810877084732056
+ },
+ "users_A_upd_20_1000000000": {
+  "n": 35,
+  "median_residual": 0.00036726146936416626
+ }
+}

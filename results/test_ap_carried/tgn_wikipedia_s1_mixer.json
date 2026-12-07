@@ -1,0 +1,8 @@
+{
+ "model": "tgn_wikipedia_s1_mixer",
+ "data": "wikipedia",
+ "test_ap": 0.9290297797140329,
+ "val_ap": 0.9366949463155884,
+ "last_update_max": 2218288,
+ "t_last_val": 2218288
+}

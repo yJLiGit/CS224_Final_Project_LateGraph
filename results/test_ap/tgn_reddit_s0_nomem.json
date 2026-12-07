@@ -1,0 +1,7 @@
+{
+ "model": "tgn_reddit_s0_nomem",
+ "data": "reddit",
+ "test_ap": 0.9335919366256656,
+ "val_ap_recomputed": 0.9352918134800404,
+ "val_ap": 0.9352918134800404
+}

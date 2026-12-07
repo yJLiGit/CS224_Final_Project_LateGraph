@@ -1,0 +1,15 @@
+# Extended experiments v3 (5): LastFM in the reproducibility study (its carried/rebuilt gap is the largest)
+scripts/train_tgn.py --data lastfm --seed 0 --time_enc fixed --threads 2
+scripts/train_tgn.py --data lastfm --seed 1 --time_enc fixed --threads 2
+scripts/train_tgn.py --data lastfm --seed 2 --time_enc fixed --threads 2
+scripts/recalibrate.py --model tgn_lastfm_s0 --epochs 3 --threads 2
+scripts/recalibrate.py --model tgn_lastfm_s1 --epochs 3 --threads 2
+scripts/recalibrate.py --model tgn_lastfm_s2 --epochs 3 --threads 2
+scripts/eval_test_ap.py --order train --threads 2 --models tgn_lastfm_s0 tgn_lastfm_s1 tgn_lastfm_s2
+scripts/recalibrate.py --model tgn_lastfm_s0_tefixed --epochs 3 --threads 2
+scripts/recalibrate.py --model tgn_lastfm_s1_tefixed --epochs 3 --threads 2
+scripts/recalibrate.py --model tgn_lastfm_s2_tefixed --epochs 3 --threads 2
+scripts/eval_test_ap.py --threads 2 --models tgn_lastfm_s0_recal tgn_lastfm_s0_tefixed tgn_lastfm_s0_tefixed_recal tgn_lastfm_s1_recal tgn_lastfm_s1_tefixed tgn_lastfm_s1_tefixed_recal tgn_lastfm_s2_recal tgn_lastfm_s2_tefixed tgn_lastfm_s2_tefixed_recal  # needs: tgn_lastfm_s0_recal.pt tgn_lastfm_s0_tefixed.pt tgn_lastfm_s0_tefixed_recal.pt tgn_lastfm_s1_recal.pt tgn_lastfm_s1_tefixed.pt tgn_lastfm_s1_tefixed_recal.pt tgn_lastfm_s2_recal.pt tgn_lastfm_s2_tefixed.pt tgn_lastfm_s2_tefixed_recal.pt
+scripts/eval_test_ap.py --carried --threads 2 --models tgn_lastfm_s0_recal tgn_lastfm_s0_tefixed tgn_lastfm_s0_tefixed_recal tgn_lastfm_s1_recal tgn_lastfm_s1_tefixed tgn_lastfm_s1_tefixed_recal tgn_lastfm_s2_recal tgn_lastfm_s2_tefixed tgn_lastfm_s2_tefixed_recal  # needs: tgn_lastfm_s0_recal.pt tgn_lastfm_s0_tefixed.pt tgn_lastfm_s0_tefixed_recal.pt tgn_lastfm_s1_recal.pt tgn_lastfm_s1_tefixed.pt tgn_lastfm_s1_tefixed_recal.pt tgn_lastfm_s2_recal.pt tgn_lastfm_s2_tefixed.pt tgn_lastfm_s2_tefixed_recal.pt
+scripts/eval_test_ap.py --order train --threads 2 --models tgn_lastfm_s0_tefixed tgn_lastfm_s1_tefixed tgn_lastfm_s2_tefixed  # needs: tgn_lastfm_s0_tefixed.pt tgn_lastfm_s1_tefixed.pt tgn_lastfm_s2_tefixed.pt
+scripts/eval_test_ap.py --carried --threads 2 --models tgn_lastfm_s0_ssm0.9c0.8 tgn_lastfm_s0_ssm0.3c0.2

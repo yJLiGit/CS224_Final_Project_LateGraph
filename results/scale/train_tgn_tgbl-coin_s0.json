@@ -1,0 +1,109 @@
+{
+ "experiment": "train",
+ "config": {
+  "data": "tgbl-coin",
+  "seed": 0,
+  "hours": 2.0,
+  "max_epochs": 15,
+  "threads": 4,
+  "force": false
+ },
+ "checkpoint": "$LATEGRAPH_HOME/checkpoints/tgn_tgbl-coin_s0.pt",
+ "data": {
+  "name": "tgbl-coin",
+  "events": 22809486,
+  "nodes": 638486,
+  "src_nodes": 612852,
+  "dst_nodes": 638486,
+  "msg_dim": 1,
+  "train": 15966659,
+  "val": 3421416,
+  "test": 3421411,
+  "span_days": 213.73863425925927
+ },
+ "train_events": 15966659,
+ "val_events": 3421416,
+ "batch_size": 200,
+ "machine_start": {
+  "cpu": "laptop CPU",
+  "cores": 16,
+  "loadavg": [
+   26.38330078125,
+   28.37548828125,
+   19.86279296875
+  ],
+  "time": "2026-11-05 17:35:36"
+ },
+ "machine_end": {
+  "cpu": "laptop CPU",
+  "cores": 16,
+  "loadavg": [
+   18.90771484375,
+   21.77490234375,
+   22.3515625
+  ],
+  "time": "2026-11-05 18:44:52"
+ },
+ "load_log": [
+  {
+   "after_sec": 4154.740818977356,
+   "loadavg": [
+    18.7255859375,
+    21.7880859375,
+    22.35986328125
+   ],
+   "msg": "tgbl-coin seed 0 ep 01 loss 0.3297 val AP 0.9860 (4153s)"
+  },
+  {
+   "after_sec": 4154.834500789642,
+   "loadavg": [
+    18.7255859375,
+    21.7880859375,
+    22.35986328125
+   ],
+   "msg": "time budget 2 h: stop after 1 epochs (69.2 min)"
+  }
+ ],
+ "dataset": "tgbl-coin",
+ "seed": 0,
+ "epochs": 15,
+ "best_epoch": 1,
+ "best_val_ap": 0.9860344717063695,
+ "lam": 0.0,
+ "rho": 0.9,
+ "cfg": {
+  "memory_dim": 100,
+  "time_dim": 100,
+  "emb_dim": 100,
+  "n_neighbors": 10,
+  "emb": "attn",
+  "updater": "gru",
+  "crnn_amin": 0.2,
+  "crnn_c": 0.5,
+  "ssm_lmax": 0.8,
+  "ssm_kind": "tanh",
+  "ssm_heads": 0,
+  "ssm_free": false,
+  "ssm_noise": 0.0,
+  "ssm_clamp": 0.0,
+  "node_emb": false,
+  "node_emb_std": 0.1,
+  "mixer_layers": 1,
+  "mixer_token_expansion": 4.0,
+  "mixer_dropout": 0.0,
+  "proj_mean": 0.0,
+  "proj_std": 1.0
+ },
+ "history": [
+  {
+   "epoch": 1,
+   "loss": 0.3296748854246904,
+   "val_ap": 0.9860344717063695,
+   "sec": 4153.462697982788
+  }
+ ],
+ "tag": "tgn_tgbl-coin_s0",
+ "time_budget_sec": 7200.0,
+ "epochs_run": 1,
+ "wall_sec": 4155.399379014969
+}

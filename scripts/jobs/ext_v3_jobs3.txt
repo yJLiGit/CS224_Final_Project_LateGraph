@@ -1,0 +1,73 @@
+# Extended experiments v3 (3): the canary audit with an interval for the mean, a permutation null and pooled low-FPR TPRs; a dose-response
+# positive control for the weights (canaries repeated 64 and 256 times; with static node embeddings the weights can memorise)
+scripts/run_canaries.py --data wikipedia --attack --threads 2
+scripts/run_canaries.py --data wikipedia --node_emb --attack --threads 2
+scripts/run_canaries.py --data mooc --attack --threads 2
+scripts/run_canaries.py --data wikipedia --suffix _dose --reps 64 256 --per_rep 25 --train -1 --threads 2
+scripts/run_canaries.py --data wikipedia --suffix _dose --reps 64 256 --per_rep 25 --train 0 --threads 2
+scripts/run_canaries.py --data wikipedia --suffix _dose --reps 64 256 --per_rep 25 --train 1 --threads 2
+scripts/run_canaries.py --data wikipedia --suffix _dose --reps 64 256 --per_rep 25 --train 2 --threads 2
+scripts/run_canaries.py --data wikipedia --suffix _dose --reps 64 256 --per_rep 25 --train 3 --threads 2
+scripts/run_canaries.py --data wikipedia --suffix _dose --reps 64 256 --per_rep 25 --train 4 --threads 2
+scripts/run_canaries.py --data wikipedia --suffix _dose --reps 64 256 --per_rep 25 --train 5 --threads 2
+scripts/run_canaries.py --data wikipedia --suffix _dose --reps 64 256 --per_rep 25 --train 6 --threads 2
+scripts/run_canaries.py --data wikipedia --suffix _dose --reps 64 256 --per_rep 25 --train 7 --threads 2
+scripts/run_canaries.py --data wikipedia --suffix _dose --reps 64 256 --per_rep 25 --train 8 --threads 2
+scripts/run_canaries.py --data wikipedia --suffix _dose --reps 64 256 --per_rep 25 --train 9 --threads 2
+scripts/run_canaries.py --data wikipedia --suffix _dose --reps 64 256 --per_rep 25 --train 10 --threads 2
+scripts/run_canaries.py --data wikipedia --suffix _dose --reps 64 256 --per_rep 25 --train 11 --threads 2
+scripts/run_canaries.py --data wikipedia --suffix _dose --reps 64 256 --per_rep 25 --train 12 --threads 2
+scripts/run_canaries.py --data wikipedia --suffix _dose --reps 64 256 --per_rep 25 --train 13 --threads 2
+scripts/run_canaries.py --data wikipedia --suffix _dose --reps 64 256 --per_rep 25 --train 14 --threads 2
+scripts/run_canaries.py --data wikipedia --suffix _dose --reps 64 256 --per_rep 25 --train 15 --threads 2
+scripts/run_canaries.py --data wikipedia --suffix _dose --reps 64 256 --per_rep 25 --train 16 --threads 2
+scripts/run_canaries.py --data wikipedia --suffix _dose --reps 64 256 --per_rep 25 --train 17 --threads 2
+scripts/run_canaries.py --data wikipedia --suffix _dose --reps 64 256 --per_rep 25 --train 18 --threads 2
+scripts/run_canaries.py --data wikipedia --suffix _dose --reps 64 256 --per_rep 25 --train 19 --threads 2
+scripts/run_canaries.py --data wikipedia --suffix _dose --reps 64 256 --per_rep 25 --train 20 --threads 2
+scripts/run_canaries.py --data wikipedia --suffix _dose --reps 64 256 --per_rep 25 --train 21 --threads 2
+scripts/run_canaries.py --data wikipedia --suffix _dose --reps 64 256 --per_rep 25 --train 22 --threads 2
+scripts/run_canaries.py --data wikipedia --suffix _dose --reps 64 256 --per_rep 25 --train 23 --threads 2
+scripts/run_canaries.py --data wikipedia --suffix _dose --reps 64 256 --per_rep 25 --train 24 --threads 2
+scripts/run_canaries.py --data wikipedia --suffix _dose --reps 64 256 --per_rep 25 --train 25 --threads 2
+scripts/run_canaries.py --data wikipedia --suffix _dose --reps 64 256 --per_rep 25 --train 26 --threads 2
+scripts/run_canaries.py --data wikipedia --suffix _dose --reps 64 256 --per_rep 25 --train 27 --threads 2
+scripts/run_canaries.py --data wikipedia --suffix _dose --reps 64 256 --per_rep 25 --train 28 --threads 2
+scripts/run_canaries.py --data wikipedia --suffix _dose --reps 64 256 --per_rep 25 --train 29 --threads 2
+scripts/run_canaries.py --data wikipedia --suffix _dose --reps 64 256 --per_rep 25 --train 30 --threads 2
+scripts/run_canaries.py --data wikipedia --suffix _dose --reps 64 256 --per_rep 25 --train 31 --threads 2
+scripts/run_canaries.py --data wikipedia --suffix _dose --reps 64 256 --per_rep 25 --attack --threads 2  # needs: tgn_wikipedia_s0_canary_dose_target.pt tgn_wikipedia_s0_canary_dose_shadow0.pt tgn_wikipedia_s0_canary_dose_shadow1.pt tgn_wikipedia_s0_canary_dose_shadow2.pt tgn_wikipedia_s0_canary_dose_shadow3.pt tgn_wikipedia_s0_canary_dose_shadow4.pt tgn_wikipedia_s0_canary_dose_shadow5.pt tgn_wikipedia_s0_canary_dose_shadow6.pt tgn_wikipedia_s0_canary_dose_shadow7.pt tgn_wikipedia_s0_canary_dose_shadow8.pt tgn_wikipedia_s0_canary_dose_shadow9.pt tgn_wikipedia_s0_canary_dose_shadow10.pt tgn_wikipedia_s0_canary_dose_shadow11.pt tgn_wikipedia_s0_canary_dose_shadow12.pt tgn_wikipedia_s0_canary_dose_shadow13.pt tgn_wikipedia_s0_canary_dose_shadow14.pt tgn_wikipedia_s0_canary_dose_shadow15.pt tgn_wikipedia_s0_canary_dose_shadow16.pt tgn_wikipedia_s0_canary_dose_shadow17.pt tgn_wikipedia_s0_canary_dose_shadow18.pt tgn_wikipedia_s0_canary_dose_shadow19.pt tgn_wikipedia_s0_canary_dose_shadow20.pt tgn_wikipedia_s0_canary_dose_shadow21.pt tgn_wikipedia_s0_canary_dose_shadow22.pt tgn_wikipedia_s0_canary_dose_shadow23.pt tgn_wikipedia_s0_canary_dose_shadow24.pt tgn_wikipedia_s0_canary_dose_shadow25.pt tgn_wikipedia_s0_canary_dose_shadow26.pt tgn_wikipedia_s0_canary_dose_shadow27.pt tgn_wikipedia_s0_canary_dose_shadow28.pt tgn_wikipedia_s0_canary_dose_shadow29.pt tgn_wikipedia_s0_canary_dose_shadow30.pt tgn_wikipedia_s0_canary_dose_shadow31.pt
+scripts/run_canaries.py --data wikipedia --suffix _dose --reps 64 256 --per_rep 25 --node_emb --train -1 --threads 2
+scripts/run_canaries.py --data wikipedia --suffix _dose --reps 64 256 --per_rep 25 --node_emb --train 0 --threads 2
+scripts/run_canaries.py --data wikipedia --suffix _dose --reps 64 256 --per_rep 25 --node_emb --train 1 --threads 2
+scripts/run_canaries.py --data wikipedia --suffix _dose --reps 64 256 --per_rep 25 --node_emb --train 2 --threads 2
+scripts/run_canaries.py --data wikipedia --suffix _dose --reps 64 256 --per_rep 25 --node_emb --train 3 --threads 2
+scripts/run_canaries.py --data wikipedia --suffix _dose --reps 64 256 --per_rep 25 --node_emb --train 4 --threads 2
+scripts/run_canaries.py --data wikipedia --suffix _dose --reps 64 256 --per_rep 25 --node_emb --train 5 --threads 2
+scripts/run_canaries.py --data wikipedia --suffix _dose --reps 64 256 --per_rep 25 --node_emb --train 6 --threads 2
+scripts/run_canaries.py --data wikipedia --suffix _dose --reps 64 256 --per_rep 25 --node_emb --train 7 --threads 2
+scripts/run_canaries.py --data wikipedia --suffix _dose --reps 64 256 --per_rep 25 --node_emb --train 8 --threads 2
+scripts/run_canaries.py --data wikipedia --suffix _dose --reps 64 256 --per_rep 25 --node_emb --train 9 --threads 2
+scripts/run_canaries.py --data wikipedia --suffix _dose --reps 64 256 --per_rep 25 --node_emb --train 10 --threads 2
+scripts/run_canaries.py --data wikipedia --suffix _dose --reps 64 256 --per_rep 25 --node_emb --train 11 --threads 2
+scripts/run_canaries.py --data wikipedia --suffix _dose --reps 64 256 --per_rep 25 --node_emb --train 12 --threads 2
+scripts/run_canaries.py --data wikipedia --suffix _dose --reps 64 256 --per_rep 25 --node_emb --train 13 --threads 2
+scripts/run_canaries.py --data wikipedia --suffix _dose --reps 64 256 --per_rep 25 --node_emb --train 14 --threads 2
+scripts/run_canaries.py --data wikipedia --suffix _dose --reps 64 256 --per_rep 25 --node_emb --train 15 --threads 2
+scripts/run_canaries.py --data wikipedia --suffix _dose --reps 64 256 --per_rep 25 --node_emb --train 16 --threads 2
+scripts/run_canaries.py --data wikipedia --suffix _dose --reps 64 256 --per_rep 25 --node_emb --train 17 --threads 2
+scripts/run_canaries.py --data wikipedia --suffix _dose --reps 64 256 --per_rep 25 --node_emb --train 18 --threads 2
+scripts/run_canaries.py --data wikipedia --suffix _dose --reps 64 256 --per_rep 25 --node_emb --train 19 --threads 2
+scripts/run_canaries.py --data wikipedia --suffix _dose --reps 64 256 --per_rep 25 --node_emb --train 20 --threads 2
+scripts/run_canaries.py --data wikipedia --suffix _dose --reps 64 256 --per_rep 25 --node_emb --train 21 --threads 2
+scripts/run_canaries.py --data wikipedia --suffix _dose --reps 64 256 --per_rep 25 --node_emb --train 22 --threads 2
+scripts/run_canaries.py --data wikipedia --suffix _dose --reps 64 256 --per_rep 25 --node_emb --train 23 --threads 2
+scripts/run_canaries.py --data wikipedia --suffix _dose --reps 64 256 --per_rep 25 --node_emb --train 24 --threads 2
+scripts/run_canaries.py --data wikipedia --suffix _dose --reps 64 256 --per_rep 25 --node_emb --train 25 --threads 2
+scripts/run_canaries.py --data wikipedia --suffix _dose --reps 64 256 --per_rep 25 --node_emb --train 26 --threads 2
+scripts/run_canaries.py --data wikipedia --suffix _dose --reps 64 256 --per_rep 25 --node_emb --train 27 --threads 2
+scripts/run_canaries.py --data wikipedia --suffix _dose --reps 64 256 --per_rep 25 --node_emb --train 28 --threads 2
+scripts/run_canaries.py --data wikipedia --suffix _dose --reps 64 256 --per_rep 25 --node_emb --train 29 --threads 2
+scripts/run_canaries.py --data wikipedia --suffix _dose --reps 64 256 --per_rep 25 --node_emb --train 30 --threads 2
+scripts/run_canaries.py --data wikipedia --suffix _dose --reps 64 256 --per_rep 25 --node_emb --train 31 --threads 2
+scripts/run_canaries.py --data wikipedia --suffix _dose --reps 64 256 --per_rep 25 --node_emb --attack --threads 2  # needs: tgn_wikipedia_s0_canary_dose_nemb_target.pt tgn_wikipedia_s0_canary_dose_nemb_shadow0.pt tgn_wikipedia_s0_canary_dose_nemb_shadow1.pt tgn_wikipedia_s0_canary_dose_nemb_shadow2.pt tgn_wikipedia_s0_canary_dose_nemb_shadow3.pt tgn_wikipedia_s0_canary_dose_nemb_shadow4.pt tgn_wikipedia_s0_canary_dose_nemb_shadow5.pt tgn_wikipedia_s0_canary_dose_nemb_shadow6.pt tgn_wikipedia_s0_canary_dose_nemb_shadow7.pt tgn_wikipedia_s0_canary_dose_nemb_shadow8.pt tgn_wikipedia_s0_canary_dose_nemb_shadow9.pt tgn_wikipedia_s0_canary_dose_nemb_shadow10.pt tgn_wikipedia_s0_canary_dose_nemb_shadow11.pt tgn_wikipedia_s0_canary_dose_nemb_shadow12.pt tgn_wikipedia_s0_canary_dose_nemb_shadow13.pt tgn_wikipedia_s0_canary_dose_nemb_shadow14.pt tgn_wikipedia_s0_canary_dose_nemb_shadow15.pt tgn_wikipedia_s0_canary_dose_nemb_shadow16.pt tgn_wikipedia_s0_canary_dose_nemb_shadow17.pt tgn_wikipedia_s0_canary_dose_nemb_shadow18.pt tgn_wikipedia_s0_canary_dose_nemb_shadow19.pt tgn_wikipedia_s0_canary_dose_nemb_shadow20.pt tgn_wikipedia_s0_canary_dose_nemb_shadow21.pt tgn_wikipedia_s0_canary_dose_nemb_shadow22.pt tgn_wikipedia_s0_canary_dose_nemb_shadow23.pt tgn_wikipedia_s0_canary_dose_nemb_shadow24.pt tgn_wikipedia_s0_canary_dose_nemb_shadow25.pt tgn_wikipedia_s0_canary_dose_nemb_shadow26.pt tgn_wikipedia_s0_canary_dose_nemb_shadow27.pt tgn_wikipedia_s0_canary_dose_nemb_shadow28.pt tgn_wikipedia_s0_canary_dose_nemb_shadow29.pt tgn_wikipedia_s0_canary_dose_nemb_shadow30.pt tgn_wikipedia_s0_canary_dose_nemb_shadow31.pt

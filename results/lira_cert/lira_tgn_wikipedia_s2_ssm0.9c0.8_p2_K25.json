@@ -1,0 +1,180 @@
+{
+ "config": {
+  "data": "wikipedia",
+  "model": "tgn_wikipedia_s2_ssm0.9c0.8",
+  "bq": 200,
+  "K": 25,
+  "jdel": 0.5,
+  "shadows": 64,
+  "methods": "store,cert:0.005,cert:0.02,cert:0.05,exact,bexact",
+  "seed": 2,
+  "threads": 2,
+  "out": null,
+  "know": 1.0,
+  "after": 0,
+  "save_pairs": false,
+  "outdir": "lira_cert"
+ },
+ "pairs_A": 25,
+ "pairs_B": 25,
+ "tested": 50,
+ "jdel": 59,
+ "J": 119,
+ "repair_cost": {
+  "cert:0.005": {
+   "recomputed": 397,
+   "window_updates": 8849,
+   "sec": 0.06767737492918968
+  },
+  "cert:0.02": {
+   "recomputed": 280,
+   "window_updates": 8849,
+   "sec": 0.06833025068044662
+  },
+  "cert:0.05": {
+   "recomputed": 195,
+   "window_updates": 8849,
+   "sec": 0.07245391793549061
+  },
+  "exact": {
+   "recomputed": 921,
+   "window_updates": 8849,
+   "sec": 0.0699286237359047
+  },
+  "bexact": {
+   "recomputed": 7715,
+   "window_updates": 8849,
+   "sec": 0.08978120796382427
+  }
+ },
+ "unknown_events": 0,
+ "methods": {
+  "store": {
+   "logit": {
+    "auc": 0.9056,
+    "tpr5": 0.76,
+    "tpr1": 0.6,
+    "auc_offline": 0.9008,
+    "in_out_gap": 2.766328366634844,
+    "nA": 25,
+    "nB": 25
+   },
+   "cosine": {
+    "auc": 0.968,
+    "tpr5": 0.92,
+    "tpr1": 0.84,
+    "auc_offline": 0.9392,
+    "in_out_gap": 5.037571344900261,
+    "nA": 25,
+    "nB": 25
+   },
+   "raw_logit_auc": 0.6288
+  },
+  "cert:0.005": {
+   "logit": {
+    "auc": 0.6928,
+    "tpr5": 0.36,
+    "tpr1": 0.28,
+    "auc_offline": 0.616,
+    "in_out_gap": 0.9699381910257242,
+    "nA": 25,
+    "nB": 25
+   },
+   "cosine": {
+    "auc": 0.6896,
+    "tpr5": 0.24,
+    "tpr1": 0.16,
+    "auc_offline": 0.5816,
+    "in_out_gap": 0.24530076964163383,
+    "nA": 25,
+    "nB": 25
+   },
+   "raw_logit_auc": 0.6048
+  },
+  "cert:0.02": {
+   "logit": {
+    "auc": 0.744,
+    "tpr5": 0.32,
+    "tpr1": 0.24,
+    "auc_offline": 0.6464000000000001,
+    "in_out_gap": 0.7782810924538677,
+    "nA": 25,
+    "nB": 25
+   },
+   "cosine": {
+    "auc": 0.6888,
+    "tpr5": 0.32,
+    "tpr1": 0.32,
+    "auc_offline": 0.6104,
+    "in_out_gap": 0.38621606955195076,
+    "nA": 25,
+    "nB": 25
+   },
+   "raw_logit_auc": 0.6080000000000001
+  },
+  "cert:0.05": {
+   "logit": {
+    "auc": 0.7624000000000001,
+    "tpr5": 0.4,
+    "tpr1": 0.16,
+    "auc_offline": 0.6656,
+    "in_out_gap": 1.5675280455572729,
+    "nA": 25,
+    "nB": 25
+   },
+   "cosine": {
+    "auc": 0.7856000000000001,
+    "tpr5": 0.44,
+    "tpr1": 0.04,
+    "auc_offline": 0.6496,
+    "in_out_gap": 0.9585673034507224,
+    "nA": 25,
+    "nB": 25
+   },
+   "raw_logit_auc": 0.6096
+  },
+  "exact": {
+   "logit": {
+    "auc": 0.5664,
+    "tpr5": 0.24,
+    "tpr1": 0.2,
+    "auc_offline": 0.6087999999999999,
+    "in_out_gap": 4.185331235405999e-06,
+    "nA": 25,
+    "nB": 25
+   },
+   "cosine": {
+    "auc": 0.5,
+    "tpr5": 0.0,
+    "tpr1": 0.0,
+    "auc_offline": 0.5,
+    "in_out_gap": 0.0,
+    "nA": 25,
+    "nB": 25
+   },
+   "raw_logit_auc": 0.6032
+  },
+  "bexact": {
+   "logit": {
+    "auc": 0.5,
+    "tpr5": 0.0,
+    "tpr1": 0.0,
+    "auc_offline": 0.5,
+    "in_out_gap": 0.0,
+    "nA": 25,
+    "nB": 25
+   },
+   "cosine": {
+    "auc": 0.5,
+    "tpr5": 0.0,
+    "tpr1": 0.0,
+    "auc_offline": 0.5,
+    "in_out_gap": 0.0,
+    "nA": 25,
+    "nB": 25
+   },
+   "raw_logit_auc": 0.6032
+  }
+ },
+ "wall_sec": 47.14812088012695
+}

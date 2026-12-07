@@ -1,0 +1,17 @@
+# Extended experiments, round 13: a formal guarantee for delta-bounded repair -- the Gaussian release calibrated to coordinate-wise
+# proven bounds, for several delta (cost of the repair vs accuracy at (epsilon, delta') = (1, 1e-5))
+scripts/run_noise_utility.py --data wikipedia --model tgn_wikipedia_s0_ssm0.9c0.8 --trials 50 --threads 2 --bound vector --delta 0.0005
+scripts/run_noise_utility.py --data mooc --model tgn_mooc_s0_ssm0.9c0.8_nemb --trials 50 --threads 2 --bound vector --delta 0.0005
+scripts/run_noise_utility.py --data reddit --model tgn_reddit_s0_ssm0.9c0.8_nemb --trials 50 --threads 2 --bound vector --delta 0.0005
+scripts/run_noise_utility.py --data wikipedia --model tgn_wikipedia_s0_ssm0.9c0.8 --trials 50 --threads 2 --bound vector --delta 0.001
+scripts/run_noise_utility.py --data mooc --model tgn_mooc_s0_ssm0.9c0.8_nemb --trials 50 --threads 2 --bound vector --delta 0.001
+scripts/run_noise_utility.py --data reddit --model tgn_reddit_s0_ssm0.9c0.8_nemb --trials 50 --threads 2 --bound vector --delta 0.001
+scripts/run_noise_utility.py --data wikipedia --model tgn_wikipedia_s0_ssm0.9c0.8 --trials 50 --threads 2 --bound vector --delta 0.002
+scripts/run_noise_utility.py --data mooc --model tgn_mooc_s0_ssm0.9c0.8_nemb --trials 50 --threads 2 --bound vector --delta 0.002
+scripts/run_noise_utility.py --data reddit --model tgn_reddit_s0_ssm0.9c0.8_nemb --trials 50 --threads 2 --bound vector --delta 0.002
+scripts/run_noise_utility.py --data wikipedia --model tgn_wikipedia_s0_ssm0.9c0.8 --trials 50 --threads 2 --bound vector --delta 0.005
+scripts/run_noise_utility.py --data mooc --model tgn_mooc_s0_ssm0.9c0.8_nemb --trials 50 --threads 2 --bound vector --delta 0.005
+scripts/run_noise_utility.py --data reddit --model tgn_reddit_s0_ssm0.9c0.8_nemb --trials 50 --threads 2 --bound vector --delta 0.005
+scripts/run_noise_utility.py --data wikipedia --model tgn_wikipedia_s0_ssm0.9c0.8 --trials 50 --threads 2 --bound vector --delta 0.02
+scripts/run_noise_utility.py --data mooc --model tgn_mooc_s0_ssm0.9c0.8_nemb --trials 50 --threads 2 --bound vector --delta 0.02
+scripts/run_noise_utility.py --data reddit --model tgn_reddit_s0_ssm0.9c0.8_nemb --trials 50 --threads 2 --bound vector --delta 0.02

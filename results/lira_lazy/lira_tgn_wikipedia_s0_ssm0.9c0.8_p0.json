@@ -1,0 +1,103 @@
+{
+ "config": {
+  "data": "wikipedia",
+  "model": "tgn_wikipedia_s0_ssm0.9c0.8",
+  "bq": 200,
+  "K": 1000,
+  "jdel": 0.5,
+  "shadows": 64,
+  "methods": "store,lazy,bexact",
+  "seed": 0,
+  "threads": 2,
+  "out": null,
+  "know": 1.0,
+  "after": 0,
+  "save_pairs": true,
+  "outdir": "lira_lazy"
+ },
+ "pairs_A": 338,
+ "pairs_B": 338,
+ "tested": 670,
+ "jdel": 59,
+ "J": 119,
+ "repair_cost": {
+  "lazy": {
+   "recomputed": 2371,
+   "window_updates": 8334,
+   "sec": 0.09957295842468739
+  },
+  "bexact": {
+   "recomputed": 7686,
+   "window_updates": 8334,
+   "sec": 0.09141862392425537
+  }
+ },
+ "mech_fallback": {},
+ "unknown_events": 0,
+ "methods": {
+  "store": {
+   "logit": {
+    "auc": 0.8007859491539017,
+    "tpr5": 0.4084084084084084,
+    "tpr1": 0.23723723723723725,
+    "auc_offline": 0.7008937721103894,
+    "in_out_gap": 1.2216466156792847,
+    "nA": 333,
+    "nB": 337
+   },
+   "cosine": {
+    "auc": 0.8069077980057208,
+    "tpr5": 0.33633633633633636,
+    "tpr1": 0.09009009009009009,
+    "auc_offline": 0.7246148225376711,
+    "in_out_gap": 1.1217571049674584,
+    "nA": 333,
+    "nB": 337
+   },
+   "raw_logit_auc": 0.5651883337343279
+  },
+  "lazy": {
+   "logit": {
+    "auc": 0.6990892970121455,
+    "tpr5": 0.2042042042042042,
+    "tpr1": 0.08108108108108109,
+    "auc_offline": 0.5758592420313489,
+    "in_out_gap": 0.6649192628306784,
+    "nA": 333,
+    "nB": 337
+   },
+   "cosine": {
+    "auc": 0.68391388421062,
+    "tpr5": 0.15915915915915915,
+    "tpr1": 0.07507507507507508,
+    "auc_offline": 0.5965238235267908,
+    "in_out_gap": 0.5108686056141272,
+    "nA": 333,
+    "nB": 337
+   },
+   "raw_logit_auc": 0.5517193751615117
+  },
+  "bexact": {
+   "logit": {
+    "auc": 0.5,
+    "tpr5": 0.0,
+    "tpr1": 0.0,
+    "auc_offline": 0.5,
+    "in_out_gap": 0.0,
+    "nA": 333,
+    "nB": 337
+   },
+   "cosine": {
+    "auc": 0.5,
+    "tpr5": 0.0,
+    "tpr1": 0.0,
+    "auc_offline": 0.5,
+    "in_out_gap": 0.0,
+    "nA": 333,
+    "nB": 337
+   },
+   "raw_logit_auc": 0.5377647677350942
+  }
+ },
+ "wall_sec": 26.998481273651123
+}

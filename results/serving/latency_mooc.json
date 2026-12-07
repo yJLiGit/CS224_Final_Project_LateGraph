@@ -1,0 +1,21 @@
+{
+ "data": "mooc",
+ "threads": 4,
+ "queries": 200,
+ "candidates": 101,
+ "tgn_score_batch_sec": 0.004148583859205246,
+ "tgn_step_update_sec": 0.0004781261086463928,
+ "tgn_step_journaled_sec": 0.0005131233483552933,
+ "mixer_model": "tgn_mooc_s0_mixer_k20_dyglib",
+ "mixer_score_batch_sec": 0.006946500390768051,
+ "mixer_fast_max_abs_diff": 9.5367431640625e-07,
+ "mixer_score_batch_sec_subgraph": 0.010809207335114479,
+ "nomem_model": "tgn_mooc_s0_nomem",
+ "nomem_score_batch_sec": 0.004321746528148651,
+ "dyg_score_batch_sec": 5.579443663358688,
+ "dyg_L": 256,
+ "dyg_P": 8,
+ "ratio_score": 1344.9031893084489,
+ "ratio_score_mixer": 803.2020945070137,
+ "ratio_score_nomem": 1291.0159415917456
+}

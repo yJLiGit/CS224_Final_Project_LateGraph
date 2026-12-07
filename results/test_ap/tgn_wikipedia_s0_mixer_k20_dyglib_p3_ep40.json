@@ -1,0 +1,8 @@
+{
+ "model": "tgn_wikipedia_s0_mixer_k20_dyglib_p3_ep40",
+ "data": "wikipedia",
+ "test_ap": 0.9365825424473837,
+ "val_ap_recomputed": 0.9451175615173661,
+ "val_ap": 0.9451175615173661,
+ "order": "eval"
+}

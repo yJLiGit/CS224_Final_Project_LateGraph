@@ -1,0 +1,8 @@
+{
+ "model": "tgn_wikipedia_s2_tegeo",
+ "data": "wikipedia",
+ "test_ap": 0.8569781767434174,
+ "val_ap_recomputed": 0.8779267643923012,
+ "val_ap": 0.9621778484517872,
+ "order": "train"
+}

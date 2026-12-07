@@ -1,0 +1,188 @@
+{
+ "data": "wikipedia",
+ "deletions": 300,
+ "wait": 50,
+ "mu_star": 0.2680511232112938,
+ "settings": {
+  "0.3|0.05|10|request": {
+   "L": 7,
+   "w_star": 4.490712790927264e-07,
+   "necessary": 0.6866666666666666,
+   "certified": 0.68,
+   "violations": 0
+  },
+  "0.3|0.05|10|waited": {
+   "L": 7,
+   "w_star": 4.490712790927264e-07,
+   "necessary": 0.85,
+   "certified": 0.7,
+   "violations": 0
+  },
+  "0.3|0.05|25|request": {
+   "L": 7,
+   "w_star": 4.490712790927264e-07,
+   "necessary": 0.6766666666666666,
+   "certified": 0.6233333333333333,
+   "violations": 0
+  },
+  "0.3|0.05|25|waited": {
+   "L": 7,
+   "w_star": 4.490712790927264e-07,
+   "necessary": 0.8066666666666666,
+   "certified": 0.6366666666666667,
+   "violations": 0
+  },
+  "0.3|0.2|10|request": {
+   "L": 5,
+   "w_star": 7.1851404654836225e-06,
+   "necessary": 0.7033333333333334,
+   "certified": 0.68,
+   "violations": 0
+  },
+  "0.3|0.2|10|waited": {
+   "L": 5,
+   "w_star": 7.1851404654836225e-06,
+   "necessary": 0.9066666666666666,
+   "certified": 0.71,
+   "violations": 0
+  },
+  "0.3|0.2|25|request": {
+   "L": 5,
+   "w_star": 7.1851404654836225e-06,
+   "necessary": 0.7166666666666667,
+   "certified": 0.6266666666666667,
+   "violations": 0
+  },
+  "0.3|0.2|25|waited": {
+   "L": 5,
+   "w_star": 7.1851404654836225e-06,
+   "necessary": 0.87,
+   "certified": 0.6433333333333333,
+   "violations": 0
+  },
+  "0.3|grows": {
+   "share": 0.0,
+   "n": 96
+  },
+  "0.5|0.05|10|request": {
+   "L": 11,
+   "w_star": 4.490712790927264e-07,
+   "necessary": 0.68,
+   "certified": 0.68,
+   "violations": 0
+  },
+  "0.5|0.05|10|waited": {
+   "L": 11,
+   "w_star": 4.490712790927264e-07,
+   "necessary": 0.7733333333333333,
+   "certified": 0.6866666666666666,
+   "violations": 0
+  },
+  "0.5|0.05|25|request": {
+   "L": 11,
+   "w_star": 4.490712790927264e-07,
+   "necessary": 0.64,
+   "certified": 0.6133333333333333,
+   "violations": 0
+  },
+  "0.5|0.05|25|waited": {
+   "L": 11,
+   "w_star": 4.490712790927264e-07,
+   "necessary": 0.73,
+   "certified": 0.62,
+   "violations": 0
+  },
+  "0.5|0.2|10|request": {
+   "L": 9,
+   "w_star": 7.1851404654836225e-06,
+   "necessary": 0.6833333333333333,
+   "certified": 0.68,
+   "violations": 0
+  },
+  "0.5|0.2|10|waited": {
+   "L": 9,
+   "w_star": 7.1851404654836225e-06,
+   "necessary": 0.8033333333333333,
+   "certified": 0.6933333333333334,
+   "violations": 0
+  },
+  "0.5|0.2|25|request": {
+   "L": 9,
+   "w_star": 7.1851404654836225e-06,
+   "necessary": 0.6566666666666666,
+   "certified": 0.6166666666666667,
+   "violations": 0
+  },
+  "0.5|0.2|25|waited": {
+   "L": 9,
+   "w_star": 7.1851404654836225e-06,
+   "necessary": 0.7733333333333333,
+   "certified": 0.63,
+   "violations": 0
+  },
+  "0.5|grows": {
+   "share": 0.0,
+   "n": 96
+  },
+  "0.9|0.05|10|request": {
+   "L": 70,
+   "w_star": 4.490712790927264e-07,
+   "necessary": 0.68,
+   "certified": 0.68,
+   "violations": 0
+  },
+  "0.9|0.05|10|waited": {
+   "L": 70,
+   "w_star": 4.490712790927264e-07,
+   "necessary": 0.68,
+   "certified": 0.68,
+   "violations": 0
+  },
+  "0.9|0.05|25|request": {
+   "L": 70,
+   "w_star": 4.490712790927264e-07,
+   "necessary": 0.6133333333333333,
+   "certified": 0.6133333333333333,
+   "violations": 0
+  },
+  "0.9|0.05|25|waited": {
+   "L": 70,
+   "w_star": 4.490712790927264e-07,
+   "necessary": 0.6133333333333333,
+   "certified": 0.6133333333333333,
+   "violations": 0
+  },
+  "0.9|0.2|10|request": {
+   "L": 57,
+   "w_star": 7.1851404654836225e-06,
+   "necessary": 0.68,
+   "certified": 0.68,
+   "violations": 0
+  },
+  "0.9|0.2|10|waited": {
+   "L": 57,
+   "w_star": 7.1851404654836225e-06,
+   "necessary": 0.68,
+   "certified": 0.68,
+   "violations": 0
+  },
+  "0.9|0.2|25|request": {
+   "L": 57,
+   "w_star": 7.1851404654836225e-06,
+   "necessary": 0.6133333333333333,
+   "certified": 0.6133333333333333,
+   "violations": 0
+  },
+  "0.9|0.2|25|waited": {
+   "L": 57,
+   "w_star": 7.1851404654836225e-06,
+   "necessary": 0.6166666666666667,
+   "certified": 0.6133333333333333,
+   "violations": 0
+  },
+  "0.9|grows": {
+   "share": 0.7916666666666666,
+   "n": 96
+  }
+ }
+}

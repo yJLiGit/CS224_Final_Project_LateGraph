@@ -1,0 +1,35 @@
+{
+ "data": "wikipedia",
+ "steps": 119,
+ "window_updates": 18141,
+ "requests": {
+  "user": {
+   "requests": 300,
+   "events_median": 2.0,
+   "expected": 0.04096727037390486,
+   "median": 0.004620828360518057,
+   "effective": 0.7966666666666666
+  },
+  "batch1": {
+   "requests": 300,
+   "events_median": 1.0,
+   "expected": 0.014856312728366978,
+   "median": 0.0,
+   "effective": 0.4066666666666667
+  },
+  "batch10": {
+   "requests": 300,
+   "events_median": 10.0,
+   "expected": 0.09629415513974392,
+   "median": 0.06544801168197052,
+   "effective": 0.9933333333333333
+  },
+  "batch100": {
+   "requests": 300,
+   "events_median": 100.0,
+   "expected": 0.30812739285956703,
+   "median": 0.31442588611432665,
+   "effective": 1.0
+  }
+ }
+}

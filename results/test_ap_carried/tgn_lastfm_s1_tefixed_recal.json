@@ -1,0 +1,8 @@
+{
+ "model": "tgn_lastfm_s1_tefixed_recal",
+ "data": "lastfm",
+ "test_ap": 0.7679900722958057,
+ "val_ap": 0.7268938164066089,
+ "last_update_max": 120235298,
+ "t_last_val": 120235298
+}

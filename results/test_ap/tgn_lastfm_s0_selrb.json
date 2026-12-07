@@ -1,0 +1,8 @@
+{
+ "model": "tgn_lastfm_s0_selrb",
+ "data": "lastfm",
+ "test_ap": 0.5814491489432566,
+ "val_ap_recomputed": 0.5920870128732498,
+ "val_ap": 0.5920870128732498,
+ "order": "eval"
+}

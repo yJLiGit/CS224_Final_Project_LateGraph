@@ -1,0 +1,18 @@
+# Extended experiments v3 (8): the round-6 fixes -- lazy deletion attacked with the analysed rule; the memory-level test and the sensitivity
+# probe with the batches of train.py; longer training on more seeds
+scripts/run_lira.py --data wikipedia --model tgn_wikipedia_s0_ssm0.3c0.2n0.2 --seed 0 --shadows 64 --threads 2 --methods store,lazy,bexact --save_pairs --outdir lira_lazy
+scripts/run_lira.py --data wikipedia --model tgn_wikipedia_s0_ssm0.9c0.8n0.2 --seed 0 --shadows 64 --threads 2 --methods store,lazy,bexact --save_pairs --outdir lira_lazy
+scripts/run_lira.py --data wikipedia --model tgn_wikipedia_s0_ssm0.3c0.2 --seed 0 --shadows 64 --threads 2 --methods store,lazy,bexact --save_pairs --outdir lira_lazy
+scripts/run_lira.py --data wikipedia --model tgn_wikipedia_s0_ssm0.9c0.8 --seed 0 --shadows 64 --threads 2 --methods store,lazy,bexact --save_pairs --outdir lira_lazy
+scripts/memory_distance.py --threads 2 --models tgn_mooc_s0 tgn_mooc_s0_ssm0.9c0.8 tgn_mooc_s0_ssmfree tgn_wikipedia_s0 tgn_wikipedia_s0_ssm0.9c0.8 tgn_wikipedia_s0_ssmfree tgn_mooc_s0_tefixed tgn_mooc_s1_ssm0.9c0.8 tgn_mooc_s2_ssm0.9c0.8 tgn_mooc_s1_ssmfree tgn_mooc_s2_ssmfree
+scripts/sensitivity_probe.py --threads 2 --models tgn_mooc_s1 tgn_mooc_s1_tefixed tgn_wikipedia_s0 tgn_wikipedia_s0_tefixed tgn_reddit_s0 tgn_reddit_s0_tefixed tgn_mooc_s1_ssm0.9c0.8
+scripts/train_tgn.py --data mooc --seed 1 --epochs 60 --patience 5 --threads 2
+scripts/train_tgn.py --data mooc --seed 1 --time_enc fixed --epochs 60 --patience 5 --threads 2
+scripts/train_tgn.py --data mooc --seed 2 --epochs 60 --patience 5 --threads 2
+scripts/train_tgn.py --data mooc --seed 2 --time_enc fixed --epochs 60 --patience 5 --threads 2
+scripts/train_tgn.py --data wikipedia --seed 1 --epochs 60 --patience 5 --threads 2
+scripts/train_tgn.py --data wikipedia --seed 1 --time_enc fixed --epochs 60 --patience 5 --threads 2
+scripts/train_tgn.py --data wikipedia --seed 2 --epochs 60 --patience 5 --threads 2
+scripts/train_tgn.py --data wikipedia --seed 2 --time_enc fixed --epochs 60 --patience 5 --threads 2
+scripts/eval_test_ap.py --threads 2 --models tgn_mooc_s1_p5_ep60 tgn_mooc_s1_tefixed_p5_ep60 tgn_mooc_s2_p5_ep60 tgn_mooc_s2_tefixed_p5_ep60 tgn_wikipedia_s1_p5_ep60 tgn_wikipedia_s1_tefixed_p5_ep60 tgn_wikipedia_s2_p5_ep60 tgn_wikipedia_s2_tefixed_p5_ep60  # needs: tgn_mooc_s1_p5_ep60.pt tgn_mooc_s1_tefixed_p5_ep60.pt tgn_mooc_s2_p5_ep60.pt tgn_mooc_s2_tefixed_p5_ep60.pt tgn_wikipedia_s1_p5_ep60.pt tgn_wikipedia_s1_tefixed_p5_ep60.pt tgn_wikipedia_s2_p5_ep60.pt tgn_wikipedia_s2_tefixed_p5_ep60.pt
+scripts/eval_test_ap.py --carried --threads 2 --models tgn_mooc_s1_p5_ep60 tgn_mooc_s1_tefixed_p5_ep60 tgn_mooc_s2_p5_ep60 tgn_mooc_s2_tefixed_p5_ep60 tgn_wikipedia_s1_p5_ep60 tgn_wikipedia_s1_tefixed_p5_ep60 tgn_wikipedia_s2_p5_ep60 tgn_wikipedia_s2_tefixed_p5_ep60  # needs: tgn_mooc_s1_p5_ep60.pt tgn_mooc_s1_tefixed_p5_ep60.pt tgn_mooc_s2_p5_ep60.pt tgn_mooc_s2_tefixed_p5_ep60.pt tgn_wikipedia_s1_p5_ep60.pt tgn_wikipedia_s1_tefixed_p5_ep60.pt tgn_wikipedia_s2_p5_ep60.pt tgn_wikipedia_s2_tefixed_p5_ep60.pt

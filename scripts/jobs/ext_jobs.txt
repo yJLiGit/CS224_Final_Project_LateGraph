@@ -1,0 +1,57 @@
+# Extended experiments (Nov 2026): the contractive state-space memory, the memory-free GraphMixer, shadow models on the
+# weights. Every evaluation waits for its checkpoint. Timing benchmarks (bench_auto.py) run afterwards on an idle machine.
+scripts/train_tgn.py --data wikipedia --seed 0 --updater ssm --crho 0.9 --c 0.8 --threads 2
+scripts/train_tgn.py --data wikipedia --seed 0 --emb mixer --threads 2
+scripts/train_tgn.py --data wikipedia --seed 1 --updater ssm --crho 0.9 --c 0.8 --threads 2
+scripts/train_tgn.py --data wikipedia --seed 1 --emb mixer --threads 2
+scripts/train_tgn.py --data wikipedia --seed 2 --updater ssm --crho 0.9 --c 0.8 --threads 2
+scripts/train_tgn.py --data wikipedia --seed 2 --emb mixer --threads 2
+scripts/train_tgn.py --data mooc --seed 0 --updater ssm --crho 0.9 --c 0.8 --threads 2
+scripts/train_tgn.py --data mooc --seed 0 --emb mixer --threads 2
+scripts/train_tgn.py --data mooc --seed 1 --updater ssm --crho 0.9 --c 0.8 --threads 2
+scripts/train_tgn.py --data mooc --seed 1 --emb mixer --threads 2
+scripts/train_tgn.py --data mooc --seed 2 --updater ssm --crho 0.9 --c 0.8 --threads 2
+scripts/train_tgn.py --data mooc --seed 2 --emb mixer --threads 2
+scripts/train_tgn.py --data reddit --seed 0 --updater ssm --crho 0.9 --c 0.8 --threads 2
+scripts/train_tgn.py --data reddit --seed 0 --emb mixer --threads 2
+scripts/run_shadow_weights.py --data wikipedia --seed 0 --shadows 16 --train 0 --threads 2
+scripts/run_shadow_weights.py --data wikipedia --seed 0 --shadows 16 --train 1 --threads 2
+scripts/run_shadow_weights.py --data wikipedia --seed 0 --shadows 16 --train 2 --threads 2
+scripts/run_shadow_weights.py --data wikipedia --seed 0 --shadows 16 --train 3 --threads 2
+scripts/run_shadow_weights.py --data wikipedia --seed 0 --shadows 16 --train 4 --threads 2
+scripts/run_shadow_weights.py --data wikipedia --seed 0 --shadows 16 --train 5 --threads 2
+scripts/run_shadow_weights.py --data wikipedia --seed 0 --shadows 16 --train 6 --threads 2
+scripts/run_shadow_weights.py --data wikipedia --seed 0 --shadows 16 --train 7 --threads 2
+scripts/run_shadow_weights.py --data wikipedia --seed 0 --shadows 16 --train 8 --threads 2
+scripts/run_shadow_weights.py --data wikipedia --seed 0 --shadows 16 --train 9 --threads 2
+scripts/run_shadow_weights.py --data wikipedia --seed 0 --shadows 16 --train 10 --threads 2
+scripts/run_shadow_weights.py --data wikipedia --seed 0 --shadows 16 --train 11 --threads 2
+scripts/run_shadow_weights.py --data wikipedia --seed 0 --shadows 16 --train 12 --threads 2
+scripts/run_shadow_weights.py --data wikipedia --seed 0 --shadows 16 --train 13 --threads 2
+scripts/run_shadow_weights.py --data wikipedia --seed 0 --shadows 16 --train 14 --threads 2
+scripts/run_shadow_weights.py --data wikipedia --seed 0 --shadows 16 --train 15 --threads 2
+scripts/run_shadow_weights.py --data wikipedia --seed 0 --shadows 16 --attack --threads 2   # needs: tgn_wikipedia_s0_trdel_shadow0.pt tgn_wikipedia_s0_trdel_shadow1.pt tgn_wikipedia_s0_trdel_shadow2.pt tgn_wikipedia_s0_trdel_shadow3.pt tgn_wikipedia_s0_trdel_shadow4.pt tgn_wikipedia_s0_trdel_shadow5.pt tgn_wikipedia_s0_trdel_shadow6.pt tgn_wikipedia_s0_trdel_shadow7.pt tgn_wikipedia_s0_trdel_shadow8.pt tgn_wikipedia_s0_trdel_shadow9.pt tgn_wikipedia_s0_trdel_shadow10.pt tgn_wikipedia_s0_trdel_shadow11.pt tgn_wikipedia_s0_trdel_shadow12.pt tgn_wikipedia_s0_trdel_shadow13.pt tgn_wikipedia_s0_trdel_shadow14.pt tgn_wikipedia_s0_trdel_shadow15.pt
+scripts/run_stream.py --data wikipedia --model tgn_wikipedia_s0_ssm0.9c0.8 --delay rand --seed 0 --threads 2 --methods oracle,exact,eps:0.01,eps:0.05,eps:0.2,arrival,drop,buffer:1
+scripts/run_stream.py --data wikipedia --model tgn_wikipedia_s0_mixer --delay rand --seed 0 --threads 2 --methods oracle,exact,arrival,drop,buffer:1,buffer:4
+scripts/run_stream.py --data wikipedia --model tgn_wikipedia_s1_ssm0.9c0.8 --delay rand --seed 1 --threads 2 --methods oracle,exact,eps:0.01,eps:0.05,eps:0.2,arrival,drop,buffer:1
+scripts/run_stream.py --data wikipedia --model tgn_wikipedia_s1_mixer --delay rand --seed 1 --threads 2 --methods oracle,exact,arrival,drop,buffer:1,buffer:4
+scripts/run_stream.py --data wikipedia --model tgn_wikipedia_s2_ssm0.9c0.8 --delay rand --seed 2 --threads 2 --methods oracle,exact,eps:0.01,eps:0.05,eps:0.2,arrival,drop,buffer:1
+scripts/run_stream.py --data wikipedia --model tgn_wikipedia_s2_mixer --delay rand --seed 2 --threads 2 --methods oracle,exact,arrival,drop,buffer:1,buffer:4
+scripts/run_stream.py --data mooc --model tgn_mooc_s0_ssm0.9c0.8 --delay rand --seed 0 --threads 2 --methods oracle,exact,eps:0.01,eps:0.05,eps:0.2,arrival,drop,buffer:1
+scripts/run_stream.py --data mooc --model tgn_mooc_s0_mixer --delay rand --seed 0 --threads 2 --methods oracle,exact,arrival,drop,buffer:1,buffer:4
+scripts/run_stream.py --data mooc --model tgn_mooc_s1_ssm0.9c0.8 --delay rand --seed 1 --threads 2 --methods oracle,exact,eps:0.01,eps:0.05,eps:0.2,arrival,drop,buffer:1
+scripts/run_stream.py --data mooc --model tgn_mooc_s1_mixer --delay rand --seed 1 --threads 2 --methods oracle,exact,arrival,drop,buffer:1,buffer:4
+scripts/run_stream.py --data mooc --model tgn_mooc_s2_ssm0.9c0.8 --delay rand --seed 2 --threads 2 --methods oracle,exact,eps:0.01,eps:0.05,eps:0.2,arrival,drop,buffer:1
+scripts/run_stream.py --data mooc --model tgn_mooc_s2_mixer --delay rand --seed 2 --threads 2 --methods oracle,exact,arrival,drop,buffer:1,buffer:4
+scripts/run_stream.py --data reddit --model tgn_reddit_s0_ssm0.9c0.8 --delay rand --seed 0 --threads 2 --methods oracle,exact,eps:0.01,eps:0.05,eps:0.2,arrival,drop,buffer:1
+scripts/run_stream.py --data reddit --model tgn_reddit_s0_mixer --delay rand --seed 0 --threads 2 --methods oracle,exact,arrival,drop,buffer:1,buffer:4
+scripts/run_lira.py --data wikipedia --model tgn_wikipedia_s0_ssm0.9c0.8 --seed 0 --shadows 64 --threads 2 --methods store,reset,khop:1,eps:0.05,exact
+scripts/run_lira.py --data wikipedia --model tgn_wikipedia_s1_ssm0.9c0.8 --seed 1 --shadows 64 --threads 2 --methods store,reset,khop:1,eps:0.05,exact
+scripts/run_lira.py --data wikipedia --model tgn_wikipedia_s2_ssm0.9c0.8 --seed 2 --shadows 64 --threads 2 --methods store,reset,khop:1,eps:0.05,exact
+scripts/run_lira.py --data mooc --model tgn_mooc_s0_ssm0.9c0.8 --seed 0 --shadows 64 --threads 2 --methods store,reset,khop:1,eps:0.05,exact
+scripts/run_lira.py --data wikipedia --model tgn_wikipedia_s0_mixer --seed 0 --shadows 64 --threads 2 --methods store,exact
+scripts/run_contraction.py --data wikipedia --model tgn_wikipedia_s0_ssm0.9c0.8 --trials 100 --threads 2
+scripts/run_contraction.py --data wikipedia --model tgn_wikipedia_s1_ssm0.9c0.8 --trials 100 --threads 2
+scripts/run_contraction.py --data wikipedia --model tgn_wikipedia_s2_ssm0.9c0.8 --trials 100 --threads 2
+scripts/run_exactness.py --data wikipedia --model tgn_wikipedia_s0_ssm0.9c0.8 --trials 1000 --threads 2
+scripts/run_exactness.py --data wikipedia --model tgn_wikipedia_s0_ssm0.9c0.8 --trials 300 --double --threads 2

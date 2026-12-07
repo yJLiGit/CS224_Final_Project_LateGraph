@@ -1,0 +1,7 @@
+{
+ "model": "tgn_mooc_s3_recaltr",
+ "data": "mooc",
+ "test_ap": 0.8272686222831374,
+ "val_ap_recomputed": 0.840847322476173,
+ "val_ap": 0.8486355185151533
+}

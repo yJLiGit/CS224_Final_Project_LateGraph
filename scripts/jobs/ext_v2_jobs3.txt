@@ -1,0 +1,35 @@
+# Extended experiments v2: canaries on a second dataset (MOOC): the target and 32 shadows, then the attack (every model as the target too)
+scripts/run_canaries.py --data mooc --train -1 --threads 2
+scripts/run_canaries.py --data mooc --train 0 --threads 2
+scripts/run_canaries.py --data mooc --train 1 --threads 2
+scripts/run_canaries.py --data mooc --train 2 --threads 2
+scripts/run_canaries.py --data mooc --train 3 --threads 2
+scripts/run_canaries.py --data mooc --train 4 --threads 2
+scripts/run_canaries.py --data mooc --train 5 --threads 2
+scripts/run_canaries.py --data mooc --train 6 --threads 2
+scripts/run_canaries.py --data mooc --train 7 --threads 2
+scripts/run_canaries.py --data mooc --train 8 --threads 2
+scripts/run_canaries.py --data mooc --train 9 --threads 2
+scripts/run_canaries.py --data mooc --train 10 --threads 2
+scripts/run_canaries.py --data mooc --train 11 --threads 2
+scripts/run_canaries.py --data mooc --train 12 --threads 2
+scripts/run_canaries.py --data mooc --train 13 --threads 2
+scripts/run_canaries.py --data mooc --train 14 --threads 2
+scripts/run_canaries.py --data mooc --train 15 --threads 2
+scripts/run_canaries.py --data mooc --train 16 --threads 2
+scripts/run_canaries.py --data mooc --train 17 --threads 2
+scripts/run_canaries.py --data mooc --train 18 --threads 2
+scripts/run_canaries.py --data mooc --train 19 --threads 2
+scripts/run_canaries.py --data mooc --train 20 --threads 2
+scripts/run_canaries.py --data mooc --train 21 --threads 2
+scripts/run_canaries.py --data mooc --train 22 --threads 2
+scripts/run_canaries.py --data mooc --train 23 --threads 2
+scripts/run_canaries.py --data mooc --train 24 --threads 2
+scripts/run_canaries.py --data mooc --train 25 --threads 2
+scripts/run_canaries.py --data mooc --train 26 --threads 2
+scripts/run_canaries.py --data mooc --train 27 --threads 2
+scripts/run_canaries.py --data mooc --train 28 --threads 2
+scripts/run_canaries.py --data mooc --train 29 --threads 2
+scripts/run_canaries.py --data mooc --train 30 --threads 2
+scripts/run_canaries.py --data mooc --train 31 --threads 2
+scripts/run_canaries.py --data mooc --attack --shadows 32 --threads 2  # needs: tgn_mooc_s0_canary_target.pt tgn_mooc_s0_canary_shadow0.pt tgn_mooc_s0_canary_shadow1.pt tgn_mooc_s0_canary_shadow2.pt tgn_mooc_s0_canary_shadow3.pt tgn_mooc_s0_canary_shadow4.pt tgn_mooc_s0_canary_shadow5.pt tgn_mooc_s0_canary_shadow6.pt tgn_mooc_s0_canary_shadow7.pt tgn_mooc_s0_canary_shadow8.pt tgn_mooc_s0_canary_shadow9.pt tgn_mooc_s0_canary_shadow10.pt tgn_mooc_s0_canary_shadow11.pt tgn_mooc_s0_canary_shadow12.pt tgn_mooc_s0_canary_shadow13.pt tgn_mooc_s0_canary_shadow14.pt tgn_mooc_s0_canary_shadow15.pt tgn_mooc_s0_canary_shadow16.pt tgn_mooc_s0_canary_shadow17.pt tgn_mooc_s0_canary_shadow18.pt tgn_mooc_s0_canary_shadow19.pt tgn_mooc_s0_canary_shadow20.pt tgn_mooc_s0_canary_shadow21.pt tgn_mooc_s0_canary_shadow22.pt tgn_mooc_s0_canary_shadow23.pt tgn_mooc_s0_canary_shadow24.pt tgn_mooc_s0_canary_shadow25.pt tgn_mooc_s0_canary_shadow26.pt tgn_mooc_s0_canary_shadow27.pt tgn_mooc_s0_canary_shadow28.pt tgn_mooc_s0_canary_shadow29.pt tgn_mooc_s0_canary_shadow30.pt tgn_mooc_s0_canary_shadow31.pt

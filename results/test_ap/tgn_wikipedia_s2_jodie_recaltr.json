@@ -1,0 +1,7 @@
+{
+ "model": "tgn_wikipedia_s2_jodie_recaltr",
+ "data": "wikipedia",
+ "test_ap": 0.9212768695758046,
+ "val_ap_recomputed": 0.9339130762271626,
+ "val_ap": 0.9422055000760962
+}

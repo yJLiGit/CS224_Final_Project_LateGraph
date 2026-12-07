@@ -1,0 +1,8 @@
+{
+ "model": "tgn_reddit_s1_tegeo",
+ "data": "reddit",
+ "test_ap": 0.9613653286226874,
+ "val_ap_recomputed": 0.9642465489342957,
+ "val_ap": 0.9862962862406395,
+ "order": "train"
+}

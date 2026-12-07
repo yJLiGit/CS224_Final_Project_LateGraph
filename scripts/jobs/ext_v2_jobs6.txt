@@ -1,0 +1,15 @@
+# Extended experiments v2: recalibrate TGN + static embeddings and JODIE on Wikipedia and Reddit as well
+scripts/recalibrate.py --model tgn_wikipedia_s0_nemb --epochs 3 --threads 2
+scripts/recalibrate.py --model tgn_wikipedia_s0_jodie --epochs 3 --threads 2
+scripts/recalibrate.py --model tgn_wikipedia_s1_nemb --epochs 3 --threads 2
+scripts/recalibrate.py --model tgn_wikipedia_s1_jodie --epochs 3 --threads 2
+scripts/recalibrate.py --model tgn_wikipedia_s2_nemb --epochs 3 --threads 2
+scripts/recalibrate.py --model tgn_wikipedia_s2_jodie --epochs 3 --threads 2
+scripts/recalibrate.py --model tgn_reddit_s0_nemb --epochs 3 --threads 2
+scripts/recalibrate.py --model tgn_reddit_s0_jodie --epochs 3 --threads 2
+scripts/recalibrate.py --model tgn_reddit_s1_nemb --epochs 3 --threads 2
+scripts/recalibrate.py --model tgn_reddit_s1_jodie --epochs 3 --threads 2
+scripts/recalibrate.py --model tgn_reddit_s2_nemb --epochs 3 --threads 2
+scripts/recalibrate.py --model tgn_reddit_s2_jodie --epochs 3 --threads 2
+scripts/eval_test_ap.py --threads 2 --models tgn_wikipedia_s0_nemb_recal tgn_wikipedia_s0_jodie_recal tgn_wikipedia_s1_nemb_recal tgn_wikipedia_s1_jodie_recal tgn_wikipedia_s2_nemb_recal tgn_wikipedia_s2_jodie_recal tgn_reddit_s0_nemb_recal tgn_reddit_s0_jodie_recal tgn_reddit_s1_nemb_recal tgn_reddit_s1_jodie_recal tgn_reddit_s2_nemb_recal tgn_reddit_s2_jodie_recal  # needs: tgn_wikipedia_s0_nemb_recal.pt tgn_wikipedia_s0_jodie_recal.pt tgn_wikipedia_s1_nemb_recal.pt tgn_wikipedia_s1_jodie_recal.pt tgn_wikipedia_s2_nemb_recal.pt tgn_wikipedia_s2_jodie_recal.pt tgn_reddit_s0_nemb_recal.pt tgn_reddit_s0_jodie_recal.pt tgn_reddit_s1_nemb_recal.pt tgn_reddit_s1_jodie_recal.pt tgn_reddit_s2_nemb_recal.pt tgn_reddit_s2_jodie_recal.pt
+scripts/eval_test_ap.py --carried --threads 2 --models tgn_wikipedia_s0_nemb_recal tgn_wikipedia_s0_jodie_recal tgn_wikipedia_s1_nemb_recal tgn_wikipedia_s1_jodie_recal tgn_wikipedia_s2_nemb_recal tgn_wikipedia_s2_jodie_recal tgn_reddit_s0_nemb_recal tgn_reddit_s0_jodie_recal tgn_reddit_s1_nemb_recal tgn_reddit_s1_jodie_recal tgn_reddit_s2_nemb_recal tgn_reddit_s2_jodie_recal  # needs: tgn_wikipedia_s0_nemb_recal.pt tgn_wikipedia_s0_jodie_recal.pt tgn_wikipedia_s1_nemb_recal.pt tgn_wikipedia_s1_jodie_recal.pt tgn_wikipedia_s2_nemb_recal.pt tgn_wikipedia_s2_jodie_recal.pt tgn_reddit_s0_nemb_recal.pt tgn_reddit_s0_jodie_recal.pt tgn_reddit_s1_nemb_recal.pt tgn_reddit_s1_jodie_recal.pt tgn_reddit_s2_nemb_recal.pt tgn_reddit_s2_jodie_recal.pt

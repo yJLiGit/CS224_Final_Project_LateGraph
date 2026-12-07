@@ -1,0 +1,45 @@
+{
+ "dataset": "wikipedia",
+ "seed": 0,
+ "epochs": 3,
+ "best_epoch": 3,
+ "best_val_ap": 0.9018071360661323,
+ "lam": 0.0,
+ "rho": 0.9,
+ "cfg": {
+  "memory_dim": 100,
+  "time_dim": 100,
+  "emb_dim": 100,
+  "n_neighbors": 10,
+  "emb": "attn",
+  "updater": "ssm",
+  "crnn_amin": 0.19999999999999996,
+  "crnn_c": 0.5,
+  "ssm_lmax": 0.8,
+  "ssm_kind": "tanh",
+  "proj_mean": 0.0,
+  "proj_std": 1.0
+ },
+ "history": [
+  {
+   "epoch": 1,
+   "loss": 1.2654105035216536,
+   "val_ap": 0.771512022134429,
+   "sec": 8.689640045166016
+  },
+  {
+   "epoch": 2,
+   "loss": 0.9993377980935712,
+   "val_ap": 0.8822095536281056,
+   "sec": 8.132154703140259
+  },
+  {
+   "epoch": 3,
+   "loss": 0.8632561465947944,
+   "val_ap": 0.9018071360661323,
+   "sec": 7.904836893081665
+  }
+ ],
+ "tag": "tgn_wikipedia_s0_ssm0.9_q3",
+ "wall_sec": 24.75776720046997
+}

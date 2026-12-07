@@ -1,0 +1,8 @@
+{
+ "model": "tgn_mooc_s0_tefixed_p5_ep60",
+ "data": "mooc",
+ "test_ap": 0.6839406918971954,
+ "val_ap_recomputed": 0.6909982046966335,
+ "val_ap": 0.8484065820669788,
+ "order": "eval"
+}

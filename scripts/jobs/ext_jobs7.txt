@@ -1,0 +1,11 @@
+# Extended experiments, round 7: three seeds for Reddit with static node embeddings (GRU and contractive SSM), streaming MRR
+scripts/train_tgn.py --data reddit --seed 1 --node_emb --threads 2
+scripts/train_tgn.py --data reddit --seed 2 --node_emb --threads 2
+scripts/train_tgn.py --data reddit --seed 1 --updater ssm --crho 0.9 --c 0.8 --node_emb --threads 2
+scripts/train_tgn.py --data reddit --seed 2 --updater ssm --crho 0.9 --c 0.8 --node_emb --threads 2
+scripts/run_stream.py --data reddit --model tgn_reddit_s1_nemb --delay rand --seed 1 --threads 2 --methods oracle,exact,arrival,drop,buffer:1
+scripts/run_stream.py --data reddit --model tgn_reddit_s2_nemb --delay rand --seed 2 --threads 2 --methods oracle,exact,arrival,drop,buffer:1
+scripts/run_stream.py --data reddit --model tgn_reddit_s1_ssm0.9c0.8_nemb --delay rand --seed 1 --threads 2 --methods oracle,exact,eps:0.05,arrival,drop,buffer:1
+scripts/run_stream.py --data reddit --model tgn_reddit_s2_ssm0.9c0.8_nemb --delay rand --seed 2 --threads 2 --methods oracle,exact,eps:0.05,arrival,drop,buffer:1
+scripts/run_stream.py --data reddit --model tgn_reddit_s1_ssm0.9c0.8 --delay rand --seed 1 --threads 2 --methods oracle,exact,eps:0.05,arrival,drop,buffer:1
+scripts/run_stream.py --data reddit --model tgn_reddit_s2_ssm0.9c0.8 --delay rand --seed 2 --threads 2 --methods oracle,exact,eps:0.05,arrival,drop,buffer:1

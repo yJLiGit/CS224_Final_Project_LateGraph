@@ -1,0 +1,45 @@
+# Extended experiments v3 (7): attacks on lazy deletion in noisy memories, and on the noise mechanism for small requests (its bounded path)
+scripts/run_lira.py --data wikipedia --model tgn_wikipedia_s0_ssm0.9c0.8n0.2 --seed 0 --shadows 64 --threads 2 --methods store,lazy,bexact --save_pairs --outdir lira_lazy
+scripts/run_lira.py --data wikipedia --model tgn_wikipedia_s0_ssm0.3c0.2n0.2 --seed 0 --shadows 64 --threads 2 --methods store,lazy,bexact --save_pairs --outdir lira_lazy
+scripts/run_lira.py --data wikipedia --model tgn_wikipedia_s0_ssm0.9c0.8 --seed 0 --shadows 64 --threads 2 --methods store,lazy,bexact --save_pairs --outdir lira_lazy
+scripts/run_lira.py --data wikipedia --model tgn_wikipedia_s0_ssm0.3c0.2 --seed 0 --shadows 64 --threads 2 --methods store,lazy,bexact --save_pairs --outdir lira_lazy
+scripts/run_lira.py --data wikipedia --model tgn_wikipedia_s0_ssm0.9c0.8 --seed 0 --shadows 64 --threads 2 --K 4 --methods store,mech:0.0005:0.01,bexact --save_pairs --outdir lira_mech_small
+scripts/run_lira.py --data wikipedia --model tgn_wikipedia_s0_ssm0.9c0.8 --seed 1 --shadows 64 --threads 2 --K 4 --methods store,mech:0.0005:0.01,bexact --save_pairs --outdir lira_mech_small
+scripts/run_lira.py --data wikipedia --model tgn_wikipedia_s0_ssm0.9c0.8 --seed 2 --shadows 64 --threads 2 --K 4 --methods store,mech:0.0005:0.01,bexact --save_pairs --outdir lira_mech_small
+scripts/run_lira.py --data wikipedia --model tgn_wikipedia_s0_ssm0.9c0.8 --seed 3 --shadows 64 --threads 2 --K 4 --methods store,mech:0.0005:0.01,bexact --save_pairs --outdir lira_mech_small
+scripts/run_lira.py --data wikipedia --model tgn_wikipedia_s0_ssm0.9c0.8 --seed 4 --shadows 64 --threads 2 --K 4 --methods store,mech:0.0005:0.01,bexact --save_pairs --outdir lira_mech_small
+scripts/run_lira.py --data wikipedia --model tgn_wikipedia_s0_ssm0.9c0.8 --seed 5 --shadows 64 --threads 2 --K 4 --methods store,mech:0.0005:0.01,bexact --save_pairs --outdir lira_mech_small
+scripts/run_lira.py --data wikipedia --model tgn_wikipedia_s0_ssm0.9c0.8 --seed 6 --shadows 64 --threads 2 --K 4 --methods store,mech:0.0005:0.01,bexact --save_pairs --outdir lira_mech_small
+scripts/run_lira.py --data wikipedia --model tgn_wikipedia_s0_ssm0.9c0.8 --seed 7 --shadows 64 --threads 2 --K 4 --methods store,mech:0.0005:0.01,bexact --save_pairs --outdir lira_mech_small
+scripts/run_lira.py --data wikipedia --model tgn_wikipedia_s0_ssm0.9c0.8 --seed 8 --shadows 64 --threads 2 --K 4 --methods store,mech:0.0005:0.01,bexact --save_pairs --outdir lira_mech_small
+scripts/run_lira.py --data wikipedia --model tgn_wikipedia_s0_ssm0.9c0.8 --seed 9 --shadows 64 --threads 2 --K 4 --methods store,mech:0.0005:0.01,bexact --save_pairs --outdir lira_mech_small
+scripts/run_lira.py --data wikipedia --model tgn_wikipedia_s0_ssm0.9c0.8 --seed 10 --shadows 64 --threads 2 --K 4 --methods store,mech:0.0005:0.01,bexact --save_pairs --outdir lira_mech_small
+scripts/run_lira.py --data wikipedia --model tgn_wikipedia_s0_ssm0.9c0.8 --seed 11 --shadows 64 --threads 2 --K 4 --methods store,mech:0.0005:0.01,bexact --save_pairs --outdir lira_mech_small
+scripts/run_lira.py --data wikipedia --model tgn_wikipedia_s0_ssm0.9c0.8 --seed 12 --shadows 64 --threads 2 --K 4 --methods store,mech:0.0005:0.01,bexact --save_pairs --outdir lira_mech_small
+scripts/run_lira.py --data wikipedia --model tgn_wikipedia_s0_ssm0.9c0.8 --seed 13 --shadows 64 --threads 2 --K 4 --methods store,mech:0.0005:0.01,bexact --save_pairs --outdir lira_mech_small
+scripts/run_lira.py --data wikipedia --model tgn_wikipedia_s0_ssm0.9c0.8 --seed 14 --shadows 64 --threads 2 --K 4 --methods store,mech:0.0005:0.01,bexact --save_pairs --outdir lira_mech_small
+scripts/run_lira.py --data wikipedia --model tgn_wikipedia_s0_ssm0.9c0.8 --seed 15 --shadows 64 --threads 2 --K 4 --methods store,mech:0.0005:0.01,bexact --save_pairs --outdir lira_mech_small
+scripts/run_lira.py --data wikipedia --model tgn_wikipedia_s0_ssm0.9c0.8 --seed 16 --shadows 64 --threads 2 --K 4 --methods store,mech:0.0005:0.01,bexact --save_pairs --outdir lira_mech_small
+scripts/run_lira.py --data wikipedia --model tgn_wikipedia_s0_ssm0.9c0.8 --seed 17 --shadows 64 --threads 2 --K 4 --methods store,mech:0.0005:0.01,bexact --save_pairs --outdir lira_mech_small
+scripts/run_lira.py --data wikipedia --model tgn_wikipedia_s0_ssm0.9c0.8 --seed 18 --shadows 64 --threads 2 --K 4 --methods store,mech:0.0005:0.01,bexact --save_pairs --outdir lira_mech_small
+scripts/run_lira.py --data wikipedia --model tgn_wikipedia_s0_ssm0.9c0.8 --seed 19 --shadows 64 --threads 2 --K 4 --methods store,mech:0.0005:0.01,bexact --save_pairs --outdir lira_mech_small
+scripts/run_lira.py --data wikipedia --model tgn_wikipedia_s0_ssm0.9c0.8 --seed 20 --shadows 64 --threads 2 --K 4 --methods store,mech:0.0005:0.01,bexact --save_pairs --outdir lira_mech_small
+scripts/run_lira.py --data wikipedia --model tgn_wikipedia_s0_ssm0.9c0.8 --seed 21 --shadows 64 --threads 2 --K 4 --methods store,mech:0.0005:0.01,bexact --save_pairs --outdir lira_mech_small
+scripts/run_lira.py --data wikipedia --model tgn_wikipedia_s0_ssm0.9c0.8 --seed 22 --shadows 64 --threads 2 --K 4 --methods store,mech:0.0005:0.01,bexact --save_pairs --outdir lira_mech_small
+scripts/run_lira.py --data wikipedia --model tgn_wikipedia_s0_ssm0.9c0.8 --seed 23 --shadows 64 --threads 2 --K 4 --methods store,mech:0.0005:0.01,bexact --save_pairs --outdir lira_mech_small
+scripts/run_lira.py --data wikipedia --model tgn_wikipedia_s0_ssm0.9c0.8 --seed 24 --shadows 64 --threads 2 --K 4 --methods store,mech:0.0005:0.01,bexact --save_pairs --outdir lira_mech_small
+scripts/run_lira.py --data wikipedia --model tgn_wikipedia_s0_ssm0.9c0.8 --seed 25 --shadows 64 --threads 2 --K 4 --methods store,mech:0.0005:0.01,bexact --save_pairs --outdir lira_mech_small
+scripts/run_lira.py --data wikipedia --model tgn_wikipedia_s0_ssm0.9c0.8 --seed 26 --shadows 64 --threads 2 --K 4 --methods store,mech:0.0005:0.01,bexact --save_pairs --outdir lira_mech_small
+scripts/run_lira.py --data wikipedia --model tgn_wikipedia_s0_ssm0.9c0.8 --seed 27 --shadows 64 --threads 2 --K 4 --methods store,mech:0.0005:0.01,bexact --save_pairs --outdir lira_mech_small
+scripts/run_lira.py --data wikipedia --model tgn_wikipedia_s0_ssm0.9c0.8 --seed 28 --shadows 64 --threads 2 --K 4 --methods store,mech:0.0005:0.01,bexact --save_pairs --outdir lira_mech_small
+scripts/run_lira.py --data wikipedia --model tgn_wikipedia_s0_ssm0.9c0.8 --seed 29 --shadows 64 --threads 2 --K 4 --methods store,mech:0.0005:0.01,bexact --save_pairs --outdir lira_mech_small
+scripts/run_lira.py --data wikipedia --model tgn_wikipedia_s0_ssm0.9c0.8 --seed 30 --shadows 64 --threads 2 --K 4 --methods store,mech:0.0005:0.01,bexact --save_pairs --outdir lira_mech_small
+scripts/run_lira.py --data wikipedia --model tgn_wikipedia_s0_ssm0.9c0.8 --seed 31 --shadows 64 --threads 2 --K 4 --methods store,mech:0.0005:0.01,bexact --save_pairs --outdir lira_mech_small
+scripts/run_lira.py --data wikipedia --model tgn_wikipedia_s0_ssm0.9c0.8 --seed 32 --shadows 64 --threads 2 --K 4 --methods store,mech:0.0005:0.01,bexact --save_pairs --outdir lira_mech_small
+scripts/run_lira.py --data wikipedia --model tgn_wikipedia_s0_ssm0.9c0.8 --seed 33 --shadows 64 --threads 2 --K 4 --methods store,mech:0.0005:0.01,bexact --save_pairs --outdir lira_mech_small
+scripts/run_lira.py --data wikipedia --model tgn_wikipedia_s0_ssm0.9c0.8 --seed 34 --shadows 64 --threads 2 --K 4 --methods store,mech:0.0005:0.01,bexact --save_pairs --outdir lira_mech_small
+scripts/run_lira.py --data wikipedia --model tgn_wikipedia_s0_ssm0.9c0.8 --seed 35 --shadows 64 --threads 2 --K 4 --methods store,mech:0.0005:0.01,bexact --save_pairs --outdir lira_mech_small
+scripts/run_lira.py --data wikipedia --model tgn_wikipedia_s0_ssm0.9c0.8 --seed 36 --shadows 64 --threads 2 --K 4 --methods store,mech:0.0005:0.01,bexact --save_pairs --outdir lira_mech_small
+scripts/run_lira.py --data wikipedia --model tgn_wikipedia_s0_ssm0.9c0.8 --seed 37 --shadows 64 --threads 2 --K 4 --methods store,mech:0.0005:0.01,bexact --save_pairs --outdir lira_mech_small
+scripts/run_lira.py --data wikipedia --model tgn_wikipedia_s0_ssm0.9c0.8 --seed 38 --shadows 64 --threads 2 --K 4 --methods store,mech:0.0005:0.01,bexact --save_pairs --outdir lira_mech_small
+scripts/run_lira.py --data wikipedia --model tgn_wikipedia_s0_ssm0.9c0.8 --seed 39 --shadows 64 --threads 2 --K 4 --methods store,mech:0.0005:0.01,bexact --save_pairs --outdir lira_mech_small

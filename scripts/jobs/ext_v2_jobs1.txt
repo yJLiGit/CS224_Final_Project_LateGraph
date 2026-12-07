@@ -1,0 +1,44 @@
+# Extended experiments v2, round 1: noisy contractive memories (rho in {0.5, 0.7, 0.9}, noise std in {0, 0.02, 0.05}; seed 0) and
+# seeds 3-4 of the main models, so that every main model has five seeds under both protocols
+scripts/train_tgn.py --data reddit --seed 0 --updater ssm --crho 0.5 --c 0.4 --threads 2
+scripts/train_tgn.py --data reddit --seed 0 --updater ssm --crho 0.5 --c 0.4 --ssm_noise 0.02 --threads 2
+scripts/train_tgn.py --data reddit --seed 0 --updater ssm --crho 0.5 --c 0.4 --ssm_noise 0.05 --threads 2
+scripts/train_tgn.py --data reddit --seed 0 --updater ssm --crho 0.7 --c 0.5 --threads 2
+scripts/train_tgn.py --data reddit --seed 0 --updater ssm --crho 0.7 --c 0.5 --ssm_noise 0.02 --threads 2
+scripts/train_tgn.py --data reddit --seed 0 --updater ssm --crho 0.7 --c 0.5 --ssm_noise 0.05 --threads 2
+scripts/train_tgn.py --data reddit --seed 0 --updater ssm --crho 0.9 --c 0.8 --ssm_noise 0.02 --threads 2
+scripts/train_tgn.py --data reddit --seed 0 --updater ssm --crho 0.9 --c 0.8 --ssm_noise 0.05 --threads 2
+scripts/train_tgn.py --data wikipedia --seed 0 --updater ssm --crho 0.5 --c 0.4 --threads 2
+scripts/train_tgn.py --data wikipedia --seed 0 --updater ssm --crho 0.5 --c 0.4 --ssm_noise 0.02 --threads 2
+scripts/train_tgn.py --data wikipedia --seed 0 --updater ssm --crho 0.5 --c 0.4 --ssm_noise 0.05 --threads 2
+scripts/train_tgn.py --data wikipedia --seed 0 --updater ssm --crho 0.7 --c 0.5 --threads 2
+scripts/train_tgn.py --data wikipedia --seed 0 --updater ssm --crho 0.7 --c 0.5 --ssm_noise 0.02 --threads 2
+scripts/train_tgn.py --data wikipedia --seed 0 --updater ssm --crho 0.7 --c 0.5 --ssm_noise 0.05 --threads 2
+scripts/train_tgn.py --data wikipedia --seed 0 --updater ssm --crho 0.9 --c 0.8 --ssm_noise 0.02 --threads 2
+scripts/train_tgn.py --data wikipedia --seed 0 --updater ssm --crho 0.9 --c 0.8 --ssm_noise 0.05 --threads 2
+scripts/train_tgn.py --data mooc --seed 0 --updater ssm --crho 0.5 --c 0.4 --threads 2
+scripts/train_tgn.py --data mooc --seed 0 --updater ssm --crho 0.5 --c 0.4 --ssm_noise 0.02 --threads 2
+scripts/train_tgn.py --data mooc --seed 0 --updater ssm --crho 0.5 --c 0.4 --ssm_noise 0.05 --threads 2
+scripts/train_tgn.py --data mooc --seed 0 --updater ssm --crho 0.7 --c 0.5 --threads 2
+scripts/train_tgn.py --data mooc --seed 0 --updater ssm --crho 0.7 --c 0.5 --ssm_noise 0.02 --threads 2
+scripts/train_tgn.py --data mooc --seed 0 --updater ssm --crho 0.7 --c 0.5 --ssm_noise 0.05 --threads 2
+scripts/train_tgn.py --data mooc --seed 0 --updater ssm --crho 0.9 --c 0.8 --ssm_noise 0.02 --threads 2
+scripts/train_tgn.py --data mooc --seed 0 --updater ssm --crho 0.9 --c 0.8 --ssm_noise 0.05 --threads 2
+scripts/train_tgn.py --data reddit --seed 3 --updater ssm --crho 0.9 --c 0.8 --threads 2
+scripts/train_tgn.py --data reddit --seed 3 --updater ssm --crho 0.9 --c 0.8 --node_emb --threads 2
+scripts/train_tgn.py --data reddit --seed 3 --node_emb --threads 2
+scripts/train_tgn.py --data reddit --seed 4 --updater ssm --crho 0.9 --c 0.8 --threads 2
+scripts/train_tgn.py --data reddit --seed 4 --updater ssm --crho 0.9 --c 0.8 --node_emb --threads 2
+scripts/train_tgn.py --data reddit --seed 4 --node_emb --threads 2
+scripts/train_tgn.py --data wikipedia --seed 3 --updater ssm --crho 0.9 --c 0.8 --threads 2
+scripts/train_tgn.py --data wikipedia --seed 3 --updater ssm --crho 0.9 --c 0.8 --node_emb --threads 2
+scripts/train_tgn.py --data wikipedia --seed 3 --node_emb --threads 2
+scripts/train_tgn.py --data wikipedia --seed 4 --updater ssm --crho 0.9 --c 0.8 --threads 2
+scripts/train_tgn.py --data wikipedia --seed 4 --updater ssm --crho 0.9 --c 0.8 --node_emb --threads 2
+scripts/train_tgn.py --data wikipedia --seed 4 --node_emb --threads 2
+scripts/train_tgn.py --data mooc --seed 3 --updater ssm --crho 0.9 --c 0.8 --threads 2
+scripts/train_tgn.py --data mooc --seed 3 --updater ssm --crho 0.9 --c 0.8 --node_emb --threads 2
+scripts/train_tgn.py --data mooc --seed 3 --node_emb --threads 2
+scripts/train_tgn.py --data mooc --seed 4 --updater ssm --crho 0.9 --c 0.8 --threads 2
+scripts/train_tgn.py --data mooc --seed 4 --updater ssm --crho 0.9 --c 0.8 --node_emb --threads 2
+scripts/train_tgn.py --data mooc --seed 4 --node_emb --threads 2

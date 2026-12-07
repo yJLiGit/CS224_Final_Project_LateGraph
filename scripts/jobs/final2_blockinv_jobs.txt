@@ -1,0 +1,5 @@
+# Final project: block-invariant updates make ordinary exact repair bit-exact
+scripts/run_blockinv.py --data wikipedia --seed 0 --threads 2
+scripts/run_blockinv.py --data mooc --seed 0 --threads 2
+scripts/run_blockinv.py --data reddit --seed 0 --threads 2
+scripts/run_blockinv.py --data lastfm --seed 0 --threads 2

@@ -1,0 +1,8 @@
+{
+ "model": "tgn_wikipedia_s2_tegeo",
+ "data": "wikipedia",
+ "test_ap": 0.9546934146540302,
+ "val_ap": 0.9621778484517872,
+ "last_update_max": 2218288,
+ "t_last_val": 2218288
+}

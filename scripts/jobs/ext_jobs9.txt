@@ -1,0 +1,7 @@
+# Extended experiments, round 9: GraphMixer in DyGLib's configuration (20 links, 2 blocks, token expansion 0.5, dropout 0.1);
+# delta-bounded repair against an attacker who knows half of the other events
+scripts/train_tgn.py --data wikipedia --seed 0 --emb mixer --n_neighbors 20 --mixer_dyglib --threads 3
+scripts/train_tgn.py --data mooc --seed 0 --emb mixer --n_neighbors 20 --mixer_dyglib --threads 3
+scripts/run_lira.py --data wikipedia --model tgn_wikipedia_s0_ssm0.9c0.8 --seed 0 --shadows 64 --threads 2 --methods store,cert:0.005,cert:0.02,cert:0.05,exact --know 0.5 --outdir lira_cert
+scripts/run_lira.py --data wikipedia --model tgn_wikipedia_s1_ssm0.9c0.8 --seed 1 --shadows 64 --threads 2 --methods store,cert:0.005,cert:0.02,cert:0.05,exact --know 0.5 --outdir lira_cert
+scripts/run_lira.py --data wikipedia --model tgn_wikipedia_s2_ssm0.9c0.8 --seed 2 --shadows 64 --threads 2 --methods store,cert:0.005,cert:0.02,cert:0.05,exact --know 0.5 --outdir lira_cert

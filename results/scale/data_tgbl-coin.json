@@ -1,0 +1,76 @@
+{
+ "experiment": "data",
+ "config": {
+  "data": "tgbl-coin",
+  "model": "tgn_tgbl-coin_s0",
+  "threads": 4,
+  "window": 17107,
+  "ages": [
+   1,
+   10,
+   100,
+   1000,
+   10000
+  ],
+  "n_cone": 200,
+  "n_uniform": 200,
+  "n_time": 20,
+  "n_users": 20,
+  "hub": 0.5,
+  "fractions": [
+   0.01,
+   0.1
+  ],
+  "seed": 0,
+  "outdir": "results/scale",
+  "only_rates": false,
+  "only_apcheck": false,
+  "only_overheads": false,
+  "only_datainfo": true
+ },
+ "data": "tgbl-coin",
+ "mirror": {
+  "repo": "stanford-star/tgb",
+  "revision": "af2aaea1b75bf58dcc9d01521d0347c89afec878",
+  "file": "tgbl-coin/db/events.parquet"
+ },
+ "sha256": "2cb55669b70c80745b5bef406780431994c1077f87467e5f57836934f0312fca",
+ "bytes": 331065521,
+ "rows": 22809486,
+ "summary": {
+  "name": "tgbl-coin",
+  "events": 22809486,
+  "nodes": 638486,
+  "src_nodes": 612852,
+  "dst_nodes": 638486,
+  "msg_dim": 1,
+  "train": 15966659,
+  "val": 3421416,
+  "test": 3421411,
+  "span_days": 213.73863425925927
+ },
+ "val0": 15966659,
+ "test0": 19388075,
+ "split_dates_utc": [
+  "2022-09-02T05:24:09",
+  "2022-09-29T20:11:59"
+ ],
+ "q70_utc": "2022-09-02T05:23:37",
+ "q85_utc": "2022-09-29T20:11:47",
+ "first_ts_utc": "2022-04-01T11:10:21",
+ "last_ts_utc": "2022-11-01T04:53:59",
+ "unique_timestamps": 1295720,
+ "events_at_last_timestamp": 17,
+ "default_grid": {
+  "steps": 17108,
+  "events": 3421411,
+  "last_step_events": 17,
+  "median_step_events": 200.0
+ },
+ "window_grid": {
+  "steps": 17107,
+  "events": 3421411,
+  "last_step_events": 237,
+  "median_step_events": 200.0
+ }
+}

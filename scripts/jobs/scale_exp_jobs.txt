@@ -1,0 +1,9 @@
+# Scale study on tgbl-coin (after scale_train_jobs.txt), 4 threads, one job at a time (results/scale/):
+# validation AP under the window pass's protocol; then cones by age, exact / bit-exact / count-then-decide repair vs replay,
+# user-level requests and the request-rate model on the whole test period in 17,107 steps (the default grid has 17,108, whose
+# last step holds only the 17 events of the final timestamp; with 17,107 they join the last step, so that age 1 is a full step);
+# then the provenance / split record and the fixed per-request costs
+scripts/scale_study.py --data tgbl-coin --model tgn_tgbl-coin_s0 --threads 4 --only_apcheck
+scripts/scale_study.py --data tgbl-coin --model tgn_tgbl-coin_s0 --threads 4 --window 17107 --n_cone 200 --n_uniform 100 --n_time 20 --n_users 20
+scripts/scale_study.py --data tgbl-coin --model tgn_tgbl-coin_s0 --threads 4 --window 17107 --only_datainfo
+scripts/scale_study.py --data tgbl-coin --model tgn_tgbl-coin_s0 --threads 4 --window 17107 --only_overheads

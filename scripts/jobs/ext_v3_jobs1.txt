@@ -1,0 +1,100 @@
+# Extended experiments v3 (1): time-encoder ablation -- is the rebuilt GRU memory's loss the learned encoding of long gaps? -- and the
+# recalibration redone on eval-order memories (the train-mode ones are kept as *_recaltr)
+scripts/train_tgn.py --data mooc --seed 0 --time_enc fixed --threads 2
+scripts/train_tgn.py --data mooc --seed 1 --time_enc fixed --threads 2
+scripts/train_tgn.py --data mooc --seed 2 --time_enc fixed --threads 2
+scripts/train_tgn.py --data mooc --seed 3 --time_enc fixed --threads 2
+scripts/train_tgn.py --data mooc --seed 4 --time_enc fixed --threads 2
+scripts/train_tgn.py --data mooc --seed 0 --time_enc geo --threads 2
+scripts/train_tgn.py --data mooc --seed 1 --time_enc geo --threads 2
+scripts/train_tgn.py --data mooc --seed 2 --time_enc geo --threads 2
+scripts/train_tgn.py --data mooc --seed 3 --time_enc geo --threads 2
+scripts/train_tgn.py --data mooc --seed 4 --time_enc geo --threads 2
+scripts/train_tgn.py --data wikipedia --seed 0 --time_enc fixed --threads 2
+scripts/train_tgn.py --data wikipedia --seed 1 --time_enc fixed --threads 2
+scripts/train_tgn.py --data wikipedia --seed 2 --time_enc fixed --threads 2
+scripts/train_tgn.py --data wikipedia --seed 0 --time_enc geo --threads 2
+scripts/train_tgn.py --data wikipedia --seed 1 --time_enc geo --threads 2
+scripts/train_tgn.py --data wikipedia --seed 2 --time_enc geo --threads 2
+scripts/train_tgn.py --data reddit --seed 0 --time_enc fixed --threads 2
+scripts/train_tgn.py --data reddit --seed 1 --time_enc fixed --threads 2
+scripts/train_tgn.py --data reddit --seed 2 --time_enc fixed --threads 2
+scripts/train_tgn.py --data reddit --seed 0 --time_enc geo --threads 2
+scripts/train_tgn.py --data reddit --seed 1 --time_enc geo --threads 2
+scripts/train_tgn.py --data reddit --seed 2 --time_enc geo --threads 2
+scripts/train_tgn.py --data mooc --seed 0 --emb proj --updater rnn --time_enc fixed --threads 2
+scripts/train_tgn.py --data mooc --seed 1 --emb proj --updater rnn --time_enc fixed --threads 2
+scripts/train_tgn.py --data mooc --seed 2 --emb proj --updater rnn --time_enc fixed --threads 2
+scripts/recalibrate.py --model tgn_mooc_s0 --epochs 3 --threads 2
+scripts/recalibrate.py --model tgn_mooc_s1 --epochs 3 --threads 2
+scripts/recalibrate.py --model tgn_mooc_s2 --epochs 3 --threads 2
+scripts/recalibrate.py --model tgn_mooc_s3 --epochs 3 --threads 2
+scripts/recalibrate.py --model tgn_mooc_s4 --epochs 3 --threads 2
+scripts/recalibrate.py --model tgn_wikipedia_s0 --epochs 3 --threads 2
+scripts/recalibrate.py --model tgn_wikipedia_s1 --epochs 3 --threads 2
+scripts/recalibrate.py --model tgn_wikipedia_s2 --epochs 3 --threads 2
+scripts/recalibrate.py --model tgn_wikipedia_s3 --epochs 3 --threads 2
+scripts/recalibrate.py --model tgn_wikipedia_s4 --epochs 3 --threads 2
+scripts/recalibrate.py --model tgn_reddit_s0 --epochs 3 --threads 2
+scripts/recalibrate.py --model tgn_reddit_s1 --epochs 3 --threads 2
+scripts/recalibrate.py --model tgn_reddit_s2 --epochs 3 --threads 2
+scripts/recalibrate.py --model tgn_mooc_s0_nemb --epochs 3 --threads 2
+scripts/recalibrate.py --model tgn_mooc_s0_jodie --epochs 3 --threads 2
+scripts/recalibrate.py --model tgn_mooc_s0_ssm0.9c0.8 --epochs 3 --threads 2
+scripts/recalibrate.py --model tgn_mooc_s0_ssm0.9c0.8_nemb --epochs 3 --threads 2
+scripts/recalibrate.py --model tgn_mooc_s1_nemb --epochs 3 --threads 2
+scripts/recalibrate.py --model tgn_mooc_s1_jodie --epochs 3 --threads 2
+scripts/recalibrate.py --model tgn_mooc_s1_ssm0.9c0.8 --epochs 3 --threads 2
+scripts/recalibrate.py --model tgn_mooc_s1_ssm0.9c0.8_nemb --epochs 3 --threads 2
+scripts/recalibrate.py --model tgn_mooc_s2_nemb --epochs 3 --threads 2
+scripts/recalibrate.py --model tgn_mooc_s2_jodie --epochs 3 --threads 2
+scripts/recalibrate.py --model tgn_mooc_s2_ssm0.9c0.8 --epochs 3 --threads 2
+scripts/recalibrate.py --model tgn_mooc_s2_ssm0.9c0.8_nemb --epochs 3 --threads 2
+scripts/recalibrate.py --model tgn_wikipedia_s0_nemb --epochs 3 --threads 2
+scripts/recalibrate.py --model tgn_wikipedia_s0_jodie --epochs 3 --threads 2
+scripts/recalibrate.py --model tgn_wikipedia_s0_ssm0.9c0.8 --epochs 3 --threads 2
+scripts/recalibrate.py --model tgn_wikipedia_s0_ssm0.9c0.8_nemb --epochs 3 --threads 2
+scripts/recalibrate.py --model tgn_wikipedia_s1_nemb --epochs 3 --threads 2
+scripts/recalibrate.py --model tgn_wikipedia_s1_jodie --epochs 3 --threads 2
+scripts/recalibrate.py --model tgn_wikipedia_s1_ssm0.9c0.8 --epochs 3 --threads 2
+scripts/recalibrate.py --model tgn_wikipedia_s1_ssm0.9c0.8_nemb --epochs 3 --threads 2
+scripts/recalibrate.py --model tgn_wikipedia_s2_nemb --epochs 3 --threads 2
+scripts/recalibrate.py --model tgn_wikipedia_s2_jodie --epochs 3 --threads 2
+scripts/recalibrate.py --model tgn_wikipedia_s2_ssm0.9c0.8 --epochs 3 --threads 2
+scripts/recalibrate.py --model tgn_wikipedia_s2_ssm0.9c0.8_nemb --epochs 3 --threads 2
+scripts/recalibrate.py --model tgn_reddit_s0_nemb --epochs 3 --threads 2
+scripts/recalibrate.py --model tgn_reddit_s0_jodie --epochs 3 --threads 2
+scripts/recalibrate.py --model tgn_reddit_s0_ssm0.9c0.8 --epochs 3 --threads 2
+scripts/recalibrate.py --model tgn_reddit_s0_ssm0.9c0.8_nemb --epochs 3 --threads 2
+scripts/recalibrate.py --model tgn_reddit_s1_nemb --epochs 3 --threads 2
+scripts/recalibrate.py --model tgn_reddit_s1_jodie --epochs 3 --threads 2
+scripts/recalibrate.py --model tgn_reddit_s1_ssm0.9c0.8 --epochs 3 --threads 2
+scripts/recalibrate.py --model tgn_reddit_s1_ssm0.9c0.8_nemb --epochs 3 --threads 2
+scripts/recalibrate.py --model tgn_reddit_s2_nemb --epochs 3 --threads 2
+scripts/recalibrate.py --model tgn_reddit_s2_jodie --epochs 3 --threads 2
+scripts/recalibrate.py --model tgn_reddit_s2_ssm0.9c0.8 --epochs 3 --threads 2
+scripts/recalibrate.py --model tgn_reddit_s2_ssm0.9c0.8_nemb --epochs 3 --threads 2
+scripts/eval_test_ap.py --threads 2 --models tgn_mooc_s0_tefixed tgn_mooc_s1_tefixed tgn_mooc_s2_tefixed tgn_mooc_s3_tefixed tgn_mooc_s4_tefixed tgn_mooc_s0_tegeo tgn_mooc_s1_tegeo tgn_mooc_s2_tegeo tgn_mooc_s3_tegeo tgn_mooc_s4_tegeo tgn_wikipedia_s0_tefixed tgn_wikipedia_s1_tefixed  # needs: tgn_mooc_s0_tefixed.pt tgn_mooc_s1_tefixed.pt tgn_mooc_s2_tefixed.pt tgn_mooc_s3_tefixed.pt tgn_mooc_s4_tefixed.pt tgn_mooc_s0_tegeo.pt tgn_mooc_s1_tegeo.pt tgn_mooc_s2_tegeo.pt tgn_mooc_s3_tegeo.pt tgn_mooc_s4_tegeo.pt tgn_wikipedia_s0_tefixed.pt tgn_wikipedia_s1_tefixed.pt
+scripts/eval_test_ap.py --threads 2 --models tgn_wikipedia_s2_tefixed tgn_wikipedia_s0_tegeo tgn_wikipedia_s1_tegeo tgn_wikipedia_s2_tegeo tgn_reddit_s0_tefixed tgn_reddit_s1_tefixed tgn_reddit_s2_tefixed tgn_reddit_s0_tegeo tgn_reddit_s1_tegeo tgn_reddit_s2_tegeo tgn_mooc_s0_jodie_tefixed tgn_mooc_s1_jodie_tefixed  # needs: tgn_wikipedia_s2_tefixed.pt tgn_wikipedia_s0_tegeo.pt tgn_wikipedia_s1_tegeo.pt tgn_wikipedia_s2_tegeo.pt tgn_reddit_s0_tefixed.pt tgn_reddit_s1_tefixed.pt tgn_reddit_s2_tefixed.pt tgn_reddit_s0_tegeo.pt tgn_reddit_s1_tegeo.pt tgn_reddit_s2_tegeo.pt tgn_mooc_s0_jodie_tefixed.pt tgn_mooc_s1_jodie_tefixed.pt
+scripts/eval_test_ap.py --threads 2 --models tgn_mooc_s2_jodie_tefixed  # needs: tgn_mooc_s2_jodie_tefixed.pt
+scripts/eval_test_ap.py --carried --threads 2 --models tgn_mooc_s0_tefixed tgn_mooc_s1_tefixed tgn_mooc_s2_tefixed tgn_mooc_s3_tefixed tgn_mooc_s4_tefixed tgn_mooc_s0_tegeo tgn_mooc_s1_tegeo tgn_mooc_s2_tegeo tgn_mooc_s3_tegeo tgn_mooc_s4_tegeo tgn_wikipedia_s0_tefixed tgn_wikipedia_s1_tefixed  # needs: tgn_mooc_s0_tefixed.pt tgn_mooc_s1_tefixed.pt tgn_mooc_s2_tefixed.pt tgn_mooc_s3_tefixed.pt tgn_mooc_s4_tefixed.pt tgn_mooc_s0_tegeo.pt tgn_mooc_s1_tegeo.pt tgn_mooc_s2_tegeo.pt tgn_mooc_s3_tegeo.pt tgn_mooc_s4_tegeo.pt tgn_wikipedia_s0_tefixed.pt tgn_wikipedia_s1_tefixed.pt
+scripts/eval_test_ap.py --carried --threads 2 --models tgn_wikipedia_s2_tefixed tgn_wikipedia_s0_tegeo tgn_wikipedia_s1_tegeo tgn_wikipedia_s2_tegeo tgn_reddit_s0_tefixed tgn_reddit_s1_tefixed tgn_reddit_s2_tefixed tgn_reddit_s0_tegeo tgn_reddit_s1_tegeo tgn_reddit_s2_tegeo tgn_mooc_s0_jodie_tefixed tgn_mooc_s1_jodie_tefixed  # needs: tgn_wikipedia_s2_tefixed.pt tgn_wikipedia_s0_tegeo.pt tgn_wikipedia_s1_tegeo.pt tgn_wikipedia_s2_tegeo.pt tgn_reddit_s0_tefixed.pt tgn_reddit_s1_tefixed.pt tgn_reddit_s2_tefixed.pt tgn_reddit_s0_tegeo.pt tgn_reddit_s1_tegeo.pt tgn_reddit_s2_tegeo.pt tgn_mooc_s0_jodie_tefixed.pt tgn_mooc_s1_jodie_tefixed.pt
+scripts/eval_test_ap.py --carried --threads 2 --models tgn_mooc_s2_jodie_tefixed  # needs: tgn_mooc_s2_jodie_tefixed.pt
+scripts/eval_test_ap.py --order train --threads 2 --models tgn_mooc_s0_tefixed tgn_mooc_s1_tefixed tgn_mooc_s2_tefixed tgn_mooc_s3_tefixed tgn_mooc_s4_tefixed tgn_mooc_s0_tegeo tgn_mooc_s1_tegeo tgn_mooc_s2_tegeo tgn_mooc_s3_tegeo tgn_mooc_s4_tegeo tgn_wikipedia_s0_tefixed tgn_wikipedia_s1_tefixed  # needs: tgn_mooc_s0_tefixed.pt tgn_mooc_s1_tefixed.pt tgn_mooc_s2_tefixed.pt tgn_mooc_s3_tefixed.pt tgn_mooc_s4_tefixed.pt tgn_mooc_s0_tegeo.pt tgn_mooc_s1_tegeo.pt tgn_mooc_s2_tegeo.pt tgn_mooc_s3_tegeo.pt tgn_mooc_s4_tegeo.pt tgn_wikipedia_s0_tefixed.pt tgn_wikipedia_s1_tefixed.pt
+scripts/eval_test_ap.py --order train --threads 2 --models tgn_wikipedia_s2_tefixed tgn_wikipedia_s0_tegeo tgn_wikipedia_s1_tegeo tgn_wikipedia_s2_tegeo tgn_reddit_s0_tefixed tgn_reddit_s1_tefixed tgn_reddit_s2_tefixed tgn_reddit_s0_tegeo tgn_reddit_s1_tegeo tgn_reddit_s2_tegeo tgn_mooc_s0_jodie_tefixed tgn_mooc_s1_jodie_tefixed  # needs: tgn_wikipedia_s2_tefixed.pt tgn_wikipedia_s0_tegeo.pt tgn_wikipedia_s1_tegeo.pt tgn_wikipedia_s2_tegeo.pt tgn_reddit_s0_tefixed.pt tgn_reddit_s1_tefixed.pt tgn_reddit_s2_tefixed.pt tgn_reddit_s0_tegeo.pt tgn_reddit_s1_tegeo.pt tgn_reddit_s2_tegeo.pt tgn_mooc_s0_jodie_tefixed.pt tgn_mooc_s1_jodie_tefixed.pt
+scripts/eval_test_ap.py --order train --threads 2 --models tgn_mooc_s2_jodie_tefixed  # needs: tgn_mooc_s2_jodie_tefixed.pt
+scripts/eval_test_ap.py --order train --threads 2 --models tgn_mooc_s0 tgn_mooc_s1 tgn_mooc_s2 tgn_mooc_s3 tgn_mooc_s4 tgn_wikipedia_s0 tgn_wikipedia_s1 tgn_wikipedia_s2 tgn_wikipedia_s3 tgn_wikipedia_s4 tgn_reddit_s0 tgn_reddit_s1  # needs: tgn_mooc_s0.pt tgn_mooc_s1.pt tgn_mooc_s2.pt tgn_mooc_s3.pt tgn_mooc_s4.pt tgn_wikipedia_s0.pt tgn_wikipedia_s1.pt tgn_wikipedia_s2.pt tgn_wikipedia_s3.pt tgn_wikipedia_s4.pt tgn_reddit_s0.pt tgn_reddit_s1.pt
+scripts/eval_test_ap.py --order train --threads 2 --models tgn_reddit_s2 tgn_mooc_s0_nemb tgn_mooc_s0_jodie tgn_mooc_s0_ssm0.9c0.8 tgn_mooc_s0_ssm0.9c0.8_nemb tgn_mooc_s1_nemb tgn_mooc_s1_jodie tgn_mooc_s1_ssm0.9c0.8 tgn_mooc_s1_ssm0.9c0.8_nemb tgn_mooc_s2_nemb tgn_mooc_s2_jodie tgn_mooc_s2_ssm0.9c0.8  # needs: tgn_reddit_s2.pt tgn_mooc_s0_nemb.pt tgn_mooc_s0_jodie.pt tgn_mooc_s0_ssm0.9c0.8.pt tgn_mooc_s0_ssm0.9c0.8_nemb.pt tgn_mooc_s1_nemb.pt tgn_mooc_s1_jodie.pt tgn_mooc_s1_ssm0.9c0.8.pt tgn_mooc_s1_ssm0.9c0.8_nemb.pt tgn_mooc_s2_nemb.pt tgn_mooc_s2_jodie.pt tgn_mooc_s2_ssm0.9c0.8.pt
+scripts/eval_test_ap.py --order train --threads 2 --models tgn_mooc_s2_ssm0.9c0.8_nemb tgn_wikipedia_s0_nemb tgn_wikipedia_s0_jodie tgn_wikipedia_s0_ssm0.9c0.8 tgn_wikipedia_s0_ssm0.9c0.8_nemb tgn_wikipedia_s1_nemb tgn_wikipedia_s1_jodie tgn_wikipedia_s1_ssm0.9c0.8 tgn_wikipedia_s1_ssm0.9c0.8_nemb tgn_wikipedia_s2_nemb tgn_wikipedia_s2_jodie tgn_wikipedia_s2_ssm0.9c0.8  # needs: tgn_mooc_s2_ssm0.9c0.8_nemb.pt tgn_wikipedia_s0_nemb.pt tgn_wikipedia_s0_jodie.pt tgn_wikipedia_s0_ssm0.9c0.8.pt tgn_wikipedia_s0_ssm0.9c0.8_nemb.pt tgn_wikipedia_s1_nemb.pt tgn_wikipedia_s1_jodie.pt tgn_wikipedia_s1_ssm0.9c0.8.pt tgn_wikipedia_s1_ssm0.9c0.8_nemb.pt tgn_wikipedia_s2_nemb.pt tgn_wikipedia_s2_jodie.pt tgn_wikipedia_s2_ssm0.9c0.8.pt
+scripts/eval_test_ap.py --order train --threads 2 --models tgn_wikipedia_s2_ssm0.9c0.8_nemb tgn_reddit_s0_nemb tgn_reddit_s0_jodie tgn_reddit_s0_ssm0.9c0.8 tgn_reddit_s0_ssm0.9c0.8_nemb tgn_reddit_s1_nemb tgn_reddit_s1_jodie tgn_reddit_s1_ssm0.9c0.8 tgn_reddit_s1_ssm0.9c0.8_nemb tgn_reddit_s2_nemb tgn_reddit_s2_jodie tgn_reddit_s2_ssm0.9c0.8  # needs: tgn_wikipedia_s2_ssm0.9c0.8_nemb.pt tgn_reddit_s0_nemb.pt tgn_reddit_s0_jodie.pt tgn_reddit_s0_ssm0.9c0.8.pt tgn_reddit_s0_ssm0.9c0.8_nemb.pt tgn_reddit_s1_nemb.pt tgn_reddit_s1_jodie.pt tgn_reddit_s1_ssm0.9c0.8.pt tgn_reddit_s1_ssm0.9c0.8_nemb.pt tgn_reddit_s2_nemb.pt tgn_reddit_s2_jodie.pt tgn_reddit_s2_ssm0.9c0.8.pt
+scripts/eval_test_ap.py --order train --threads 2 --models tgn_reddit_s2_ssm0.9c0.8_nemb  # needs: tgn_reddit_s2_ssm0.9c0.8_nemb.pt
+scripts/eval_test_ap.py --threads 2 --models tgn_mooc_s0_recal tgn_mooc_s1_recal tgn_mooc_s2_recal tgn_mooc_s3_recal tgn_mooc_s4_recal tgn_wikipedia_s0_recal tgn_wikipedia_s1_recal tgn_wikipedia_s2_recal tgn_wikipedia_s3_recal tgn_wikipedia_s4_recal tgn_reddit_s0_recal tgn_reddit_s1_recal  # needs: tgn_mooc_s0_recal.pt tgn_mooc_s1_recal.pt tgn_mooc_s2_recal.pt tgn_mooc_s3_recal.pt tgn_mooc_s4_recal.pt tgn_wikipedia_s0_recal.pt tgn_wikipedia_s1_recal.pt tgn_wikipedia_s2_recal.pt tgn_wikipedia_s3_recal.pt tgn_wikipedia_s4_recal.pt tgn_reddit_s0_recal.pt tgn_reddit_s1_recal.pt
+scripts/eval_test_ap.py --threads 2 --models tgn_reddit_s2_recal tgn_mooc_s0_nemb_recal tgn_mooc_s0_jodie_recal tgn_mooc_s0_ssm0.9c0.8_recal tgn_mooc_s0_ssm0.9c0.8_nemb_recal tgn_mooc_s1_nemb_recal tgn_mooc_s1_jodie_recal tgn_mooc_s1_ssm0.9c0.8_recal tgn_mooc_s1_ssm0.9c0.8_nemb_recal tgn_mooc_s2_nemb_recal tgn_mooc_s2_jodie_recal tgn_mooc_s2_ssm0.9c0.8_recal  # needs: tgn_reddit_s2_recal.pt tgn_mooc_s0_nemb_recal.pt tgn_mooc_s0_jodie_recal.pt tgn_mooc_s0_ssm0.9c0.8_recal.pt tgn_mooc_s0_ssm0.9c0.8_nemb_recal.pt tgn_mooc_s1_nemb_recal.pt tgn_mooc_s1_jodie_recal.pt tgn_mooc_s1_ssm0.9c0.8_recal.pt tgn_mooc_s1_ssm0.9c0.8_nemb_recal.pt tgn_mooc_s2_nemb_recal.pt tgn_mooc_s2_jodie_recal.pt tgn_mooc_s2_ssm0.9c0.8_recal.pt
+scripts/eval_test_ap.py --threads 2 --models tgn_mooc_s2_ssm0.9c0.8_nemb_recal tgn_wikipedia_s0_nemb_recal tgn_wikipedia_s0_jodie_recal tgn_wikipedia_s0_ssm0.9c0.8_recal tgn_wikipedia_s0_ssm0.9c0.8_nemb_recal tgn_wikipedia_s1_nemb_recal tgn_wikipedia_s1_jodie_recal tgn_wikipedia_s1_ssm0.9c0.8_recal tgn_wikipedia_s1_ssm0.9c0.8_nemb_recal tgn_wikipedia_s2_nemb_recal tgn_wikipedia_s2_jodie_recal tgn_wikipedia_s2_ssm0.9c0.8_recal  # needs: tgn_mooc_s2_ssm0.9c0.8_nemb_recal.pt tgn_wikipedia_s0_nemb_recal.pt tgn_wikipedia_s0_jodie_recal.pt tgn_wikipedia_s0_ssm0.9c0.8_recal.pt tgn_wikipedia_s0_ssm0.9c0.8_nemb_recal.pt tgn_wikipedia_s1_nemb_recal.pt tgn_wikipedia_s1_jodie_recal.pt tgn_wikipedia_s1_ssm0.9c0.8_recal.pt tgn_wikipedia_s1_ssm0.9c0.8_nemb_recal.pt tgn_wikipedia_s2_nemb_recal.pt tgn_wikipedia_s2_jodie_recal.pt tgn_wikipedia_s2_ssm0.9c0.8_recal.pt
+scripts/eval_test_ap.py --threads 2 --models tgn_wikipedia_s2_ssm0.9c0.8_nemb_recal tgn_reddit_s0_nemb_recal tgn_reddit_s0_jodie_recal tgn_reddit_s0_ssm0.9c0.8_recal tgn_reddit_s0_ssm0.9c0.8_nemb_recal tgn_reddit_s1_nemb_recal tgn_reddit_s1_jodie_recal tgn_reddit_s1_ssm0.9c0.8_recal tgn_reddit_s1_ssm0.9c0.8_nemb_recal tgn_reddit_s2_nemb_recal tgn_reddit_s2_jodie_recal tgn_reddit_s2_ssm0.9c0.8_recal  # needs: tgn_wikipedia_s2_ssm0.9c0.8_nemb_recal.pt tgn_reddit_s0_nemb_recal.pt tgn_reddit_s0_jodie_recal.pt tgn_reddit_s0_ssm0.9c0.8_recal.pt tgn_reddit_s0_ssm0.9c0.8_nemb_recal.pt tgn_reddit_s1_nemb_recal.pt tgn_reddit_s1_jodie_recal.pt tgn_reddit_s1_ssm0.9c0.8_recal.pt tgn_reddit_s1_ssm0.9c0.8_nemb_recal.pt tgn_reddit_s2_nemb_recal.pt tgn_reddit_s2_jodie_recal.pt tgn_reddit_s2_ssm0.9c0.8_recal.pt
+scripts/eval_test_ap.py --threads 2 --models tgn_reddit_s2_ssm0.9c0.8_nemb_recal  # needs: tgn_reddit_s2_ssm0.9c0.8_nemb_recal.pt
+scripts/eval_test_ap.py --carried --threads 2 --models tgn_mooc_s0_recal tgn_mooc_s1_recal tgn_mooc_s2_recal tgn_mooc_s3_recal tgn_mooc_s4_recal tgn_wikipedia_s0_recal tgn_wikipedia_s1_recal tgn_wikipedia_s2_recal tgn_wikipedia_s3_recal tgn_wikipedia_s4_recal tgn_reddit_s0_recal tgn_reddit_s1_recal  # needs: tgn_mooc_s0_recal.pt tgn_mooc_s1_recal.pt tgn_mooc_s2_recal.pt tgn_mooc_s3_recal.pt tgn_mooc_s4_recal.pt tgn_wikipedia_s0_recal.pt tgn_wikipedia_s1_recal.pt tgn_wikipedia_s2_recal.pt tgn_wikipedia_s3_recal.pt tgn_wikipedia_s4_recal.pt tgn_reddit_s0_recal.pt tgn_reddit_s1_recal.pt
+scripts/eval_test_ap.py --carried --threads 2 --models tgn_reddit_s2_recal tgn_mooc_s0_nemb_recal tgn_mooc_s0_jodie_recal tgn_mooc_s0_ssm0.9c0.8_recal tgn_mooc_s0_ssm0.9c0.8_nemb_recal tgn_mooc_s1_nemb_recal tgn_mooc_s1_jodie_recal tgn_mooc_s1_ssm0.9c0.8_recal tgn_mooc_s1_ssm0.9c0.8_nemb_recal tgn_mooc_s2_nemb_recal tgn_mooc_s2_jodie_recal tgn_mooc_s2_ssm0.9c0.8_recal  # needs: tgn_reddit_s2_recal.pt tgn_mooc_s0_nemb_recal.pt tgn_mooc_s0_jodie_recal.pt tgn_mooc_s0_ssm0.9c0.8_recal.pt tgn_mooc_s0_ssm0.9c0.8_nemb_recal.pt tgn_mooc_s1_nemb_recal.pt tgn_mooc_s1_jodie_recal.pt tgn_mooc_s1_ssm0.9c0.8_recal.pt tgn_mooc_s1_ssm0.9c0.8_nemb_recal.pt tgn_mooc_s2_nemb_recal.pt tgn_mooc_s2_jodie_recal.pt tgn_mooc_s2_ssm0.9c0.8_recal.pt
+scripts/eval_test_ap.py --carried --threads 2 --models tgn_mooc_s2_ssm0.9c0.8_nemb_recal tgn_wikipedia_s0_nemb_recal tgn_wikipedia_s0_jodie_recal tgn_wikipedia_s0_ssm0.9c0.8_recal tgn_wikipedia_s0_ssm0.9c0.8_nemb_recal tgn_wikipedia_s1_nemb_recal tgn_wikipedia_s1_jodie_recal tgn_wikipedia_s1_ssm0.9c0.8_recal tgn_wikipedia_s1_ssm0.9c0.8_nemb_recal tgn_wikipedia_s2_nemb_recal tgn_wikipedia_s2_jodie_recal tgn_wikipedia_s2_ssm0.9c0.8_recal  # needs: tgn_mooc_s2_ssm0.9c0.8_nemb_recal.pt tgn_wikipedia_s0_nemb_recal.pt tgn_wikipedia_s0_jodie_recal.pt tgn_wikipedia_s0_ssm0.9c0.8_recal.pt tgn_wikipedia_s0_ssm0.9c0.8_nemb_recal.pt tgn_wikipedia_s1_nemb_recal.pt tgn_wikipedia_s1_jodie_recal.pt tgn_wikipedia_s1_ssm0.9c0.8_recal.pt tgn_wikipedia_s1_ssm0.9c0.8_nemb_recal.pt tgn_wikipedia_s2_nemb_recal.pt tgn_wikipedia_s2_jodie_recal.pt tgn_wikipedia_s2_ssm0.9c0.8_recal.pt
+scripts/eval_test_ap.py --carried --threads 2 --models tgn_wikipedia_s2_ssm0.9c0.8_nemb_recal tgn_reddit_s0_nemb_recal tgn_reddit_s0_jodie_recal tgn_reddit_s0_ssm0.9c0.8_recal tgn_reddit_s0_ssm0.9c0.8_nemb_recal tgn_reddit_s1_nemb_recal tgn_reddit_s1_jodie_recal tgn_reddit_s1_ssm0.9c0.8_recal tgn_reddit_s1_ssm0.9c0.8_nemb_recal tgn_reddit_s2_nemb_recal tgn_reddit_s2_jodie_recal tgn_reddit_s2_ssm0.9c0.8_recal  # needs: tgn_wikipedia_s2_ssm0.9c0.8_nemb_recal.pt tgn_reddit_s0_nemb_recal.pt tgn_reddit_s0_jodie_recal.pt tgn_reddit_s0_ssm0.9c0.8_recal.pt tgn_reddit_s0_ssm0.9c0.8_nemb_recal.pt tgn_reddit_s1_nemb_recal.pt tgn_reddit_s1_jodie_recal.pt tgn_reddit_s1_ssm0.9c0.8_recal.pt tgn_reddit_s1_ssm0.9c0.8_nemb_recal.pt tgn_reddit_s2_nemb_recal.pt tgn_reddit_s2_jodie_recal.pt tgn_reddit_s2_ssm0.9c0.8_recal.pt
+scripts/eval_test_ap.py --carried --threads 2 --models tgn_reddit_s2_ssm0.9c0.8_nemb_recal  # needs: tgn_reddit_s2_ssm0.9c0.8_nemb_recal.pt

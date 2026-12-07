@@ -1,0 +1,8 @@
+{
+ "model": "tgn_wikipedia_s4_ssm0.9c0.8_nemb",
+ "data": "wikipedia",
+ "test_ap": 0.8936524672965024,
+ "val_ap": 0.9185209298931047,
+ "last_update_max": 2218288,
+ "t_last_val": 2218288
+}

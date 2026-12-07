@@ -1,0 +1,8 @@
+{
+ "model": "tgn_mooc_s4_tefixed",
+ "data": "mooc",
+ "test_ap": 0.7157482071606016,
+ "val_ap_recomputed": 0.7392426263392919,
+ "val_ap": 0.8695031813246864,
+ "order": "train"
+}

@@ -1,0 +1,8 @@
+{
+ "model": "tgn_mooc_s0_tegeo",
+ "data": "mooc",
+ "test_ap": 0.636018826447098,
+ "val_ap_recomputed": 0.6420729182847673,
+ "val_ap": 0.8588655895698796,
+ "order": "eval"
+}

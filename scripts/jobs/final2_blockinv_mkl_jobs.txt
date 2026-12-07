@@ -1,0 +1,12 @@
+# Final project: the block-invariance experiment again, with Intel MKL instead of the laptop's default library (bit identity
+# is a property of the kernel library). On the laptop these ran in x86-64 emulation, with PyTorch 2.2.2:
+#   /path/to/x86_64/python3.12 -m venv /tmp/lg_x86/venv
+#   /tmp/lg_x86/venv/bin/pip install "torch==2.2.2" "numpy<2" "torch_geometric==2.8.1" scikit-learn pytest pandas
+#   python -c "import torch; print(torch.__config__.show())"     # must show BLAS_INFO=mkl
+# then, with that interpreter (any x86-64 Linux machine with PyTorch's default MKL build works the same way):
+scripts/run_blockinv.py --data wikipedia --seed 0 --threads 2 --outdir results/blockinv_mkl
+scripts/run_blockinv.py --data reddit --seed 0 --threads 2 --outdir results/blockinv_mkl
+scripts/run_blockinv.py --data mooc --seed 0 --threads 2 --outdir results/blockinv_mkl
+scripts/run_blockinv.py --data lastfm --seed 0 --threads 2 --outdir results/blockinv_mkl
+# float64 on the synthetic test stream (plain vs block-invariant repair), once per library -> results/blockinv_mkl/float64_<blas>.json
+scripts/float64_check.py

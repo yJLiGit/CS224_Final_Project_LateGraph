@@ -1,0 +1,7 @@
+{
+ "model": "tgn_wikipedia_s0_ssmfree",
+ "data": "wikipedia",
+ "test_ap": 0.9134064297075988,
+ "val_ap_recomputed": 0.9249170311452143,
+ "val_ap": 0.961539630514908
+}

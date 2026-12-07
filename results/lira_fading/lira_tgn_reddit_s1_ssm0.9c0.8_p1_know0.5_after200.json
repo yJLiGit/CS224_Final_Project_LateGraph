@@ -1,0 +1,70 @@
+{
+ "config": {
+  "data": "reddit",
+  "model": "tgn_reddit_s1_ssm0.9c0.8",
+  "bq": 200,
+  "K": 1000,
+  "jdel": 0.5,
+  "shadows": 64,
+  "methods": "store,reset",
+  "seed": 1,
+  "threads": 2,
+  "out": null,
+  "know": 0.5,
+  "after": 200,
+  "save_pairs": true,
+  "outdir": "lira_fading"
+ },
+ "pairs_A": 1000,
+ "pairs_B": 1000,
+ "tested": 2000,
+ "jdel": 252,
+ "J": 505,
+ "repair_cost": {},
+ "unknown_events": 23864,
+ "methods": {
+  "store": {
+   "logit": {
+    "auc": 0.604172,
+    "tpr5": 0.11,
+    "tpr1": 0.043,
+    "auc_offline": 0.525462,
+    "in_out_gap": 1.3013303850368805,
+    "nA": 1000,
+    "nB": 1000
+   },
+   "cosine": {
+    "auc": 0.669587,
+    "tpr5": 0.154,
+    "tpr1": 0.046,
+    "auc_offline": 0.572521,
+    "in_out_gap": 1.1619963777881361,
+    "nA": 1000,
+    "nB": 1000
+   },
+   "raw_logit_auc": 0.53567
+  },
+  "reset": {
+   "logit": {
+    "auc": 0.669794,
+    "tpr5": 0.226,
+    "tpr1": 0.078,
+    "auc_offline": 0.564573,
+    "in_out_gap": 1.1459370643329565,
+    "nA": 1000,
+    "nB": 1000
+   },
+   "cosine": {
+    "auc": 0.7964819999999999,
+    "tpr5": 0.264,
+    "tpr1": 0.112,
+    "auc_offline": 0.589935,
+    "in_out_gap": 1.1267341802193216,
+    "nA": 1000,
+    "nB": 1000
+   },
+   "raw_logit_auc": 0.547662
+  }
+ },
+ "wall_sec": 64.99102592468262
+}

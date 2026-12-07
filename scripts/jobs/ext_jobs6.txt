@@ -1,0 +1,6 @@
+# Extended experiments, round 6: Reddit with static node embeddings (accuracy, leak, certificate)
+scripts/run_stream.py --data reddit --model tgn_reddit_s0_ssm0.9c0.8_nemb --delay rand --seed 0 --threads 2 --methods oracle,exact,eps:0.05,arrival,drop,buffer:1
+scripts/run_stream.py --data reddit --model tgn_reddit_s0_nemb --delay rand --seed 0 --threads 2 --methods oracle,exact,arrival,drop,buffer:1
+scripts/run_lira.py --data reddit --model tgn_reddit_s0_ssm0.9c0.8_nemb --seed 0 --shadows 64 --threads 2 --methods store,reset,khop:1,eps:0.05,exact --save_pairs
+scripts/run_contraction.py --data reddit --model tgn_reddit_s0_ssm0.9c0.8_nemb --trials 100 --threads 2
+scripts/run_cert_predictions.py --data reddit --model tgn_reddit_s0_ssm0.9c0.8_nemb --trials 100

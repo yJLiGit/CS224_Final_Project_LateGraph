@@ -1,0 +1,8 @@
+{
+ "model": "tgn_lastfm_s1_recal",
+ "data": "lastfm",
+ "test_ap": 0.6510410676387813,
+ "val_ap_recomputed": 0.6322057021880012,
+ "val_ap": 0.6322057021880012,
+ "order": "eval"
+}

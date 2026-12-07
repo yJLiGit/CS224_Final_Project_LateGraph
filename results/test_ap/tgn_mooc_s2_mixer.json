@@ -1,0 +1,7 @@
+{
+ "model": "tgn_mooc_s2_mixer",
+ "data": "mooc",
+ "test_ap": 0.7145924590651669,
+ "val_ap_recomputed": 0.7149530857958966,
+ "val_ap": 0.7149530857958966
+}

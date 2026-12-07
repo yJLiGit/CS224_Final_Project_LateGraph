@@ -1,0 +1,82 @@
+{
+ "config": {
+  "data": "lastfm",
+  "model": "tgn_lastfm_s2",
+  "bq": 200,
+  "K": 1000,
+  "jdel": 0.5,
+  "shadows": 64,
+  "methods": "exact,bexact",
+  "seed": 2,
+  "threads": 2,
+  "out": null,
+  "know": 1.0,
+  "after": 0,
+  "save_pairs": true,
+  "outdir": "lira_bexact_pp"
+ },
+ "pairs_A": 1000,
+ "pairs_B": 1000,
+ "tested": 1993,
+ "jdel": 485,
+ "J": 970,
+ "repair_cost": {
+  "exact": {
+   "recomputed": 78902,
+   "window_updates": 84630,
+   "sec": 1.9373323321342468
+  },
+  "bexact": {
+   "recomputed": 82374,
+   "window_updates": 84630,
+   "sec": 1.8510681241750717
+  }
+ },
+ "mech_fallback": {},
+ "unknown_events": 0,
+ "methods": {
+  "exact": {
+   "logit": {
+    "auc": 0.5,
+    "tpr5": 0.0,
+    "tpr1": 0.0,
+    "auc_offline": 0.5,
+    "in_out_gap": 0.0,
+    "nA": 996,
+    "nB": 997
+   },
+   "cosine": {
+    "auc": 0.5,
+    "tpr5": 0.0,
+    "tpr1": 0.0,
+    "auc_offline": 0.5,
+    "in_out_gap": 0.0,
+    "nA": 996,
+    "nB": 997
+   },
+   "raw_logit_auc": 0.5079419986868234
+  },
+  "bexact": {
+   "logit": {
+    "auc": 0.5,
+    "tpr5": 0.0,
+    "tpr1": 0.0,
+    "auc_offline": 0.5,
+    "in_out_gap": 0.0,
+    "nA": 996,
+    "nB": 997
+   },
+   "cosine": {
+    "auc": 0.5,
+    "tpr5": 0.0,
+    "tpr1": 0.0,
+    "auc_offline": 0.5,
+    "in_out_gap": 0.0,
+    "nA": 996,
+    "nB": 997
+   },
+   "raw_logit_auc": 0.5079419986868234
+  }
+ },
+ "wall_sec": 319.4806990623474
+}

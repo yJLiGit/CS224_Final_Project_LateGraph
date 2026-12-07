@@ -1,0 +1,8 @@
+{
+ "model": "tgn_lastfm_s0",
+ "data": "lastfm",
+ "test_ap": 0.7089214869295662,
+ "val_ap": 0.7431888727046988,
+ "last_update_max": 120235298,
+ "t_last_val": 120235298
+}

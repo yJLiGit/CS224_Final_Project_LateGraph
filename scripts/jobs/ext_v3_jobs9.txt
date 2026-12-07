@@ -1,0 +1,11 @@
+# Extended experiments v3 (9): the lazy-deletion attack with the analysed rule for multi-event requests, over five noise draws
+scripts/run_lira.py --data wikipedia --model tgn_wikipedia_s0_ssm0.3c0.2n0.2 --seed 0 --shadows 64 --threads 2 --methods store,lazy,bexact --save_pairs --outdir lira_lazy --noise_seed 0
+scripts/run_lira.py --data wikipedia --model tgn_wikipedia_s0_ssm0.3c0.2n0.2 --seed 0 --shadows 64 --threads 2 --methods store,lazy,bexact --save_pairs --outdir lira_lazy --noise_seed 1
+scripts/run_lira.py --data wikipedia --model tgn_wikipedia_s0_ssm0.3c0.2n0.2 --seed 0 --shadows 64 --threads 2 --methods store,lazy,bexact --save_pairs --outdir lira_lazy --noise_seed 2
+scripts/run_lira.py --data wikipedia --model tgn_wikipedia_s0_ssm0.3c0.2n0.2 --seed 0 --shadows 64 --threads 2 --methods store,lazy,bexact --save_pairs --outdir lira_lazy --noise_seed 3
+scripts/run_lira.py --data wikipedia --model tgn_wikipedia_s0_ssm0.3c0.2n0.2 --seed 0 --shadows 64 --threads 2 --methods store,lazy,bexact --save_pairs --outdir lira_lazy --noise_seed 4
+scripts/run_lira.py --data wikipedia --model tgn_wikipedia_s0_ssm0.9c0.8n0.2 --seed 0 --shadows 64 --threads 2 --methods store,lazy,bexact --save_pairs --outdir lira_lazy --noise_seed 0
+scripts/run_lira.py --data wikipedia --model tgn_wikipedia_s0_ssm0.9c0.8n0.2 --seed 0 --shadows 64 --threads 2 --methods store,lazy,bexact --save_pairs --outdir lira_lazy --noise_seed 1
+scripts/run_lira.py --data wikipedia --model tgn_wikipedia_s0_ssm0.9c0.8n0.2 --seed 0 --shadows 64 --threads 2 --methods store,lazy,bexact --save_pairs --outdir lira_lazy --noise_seed 2
+scripts/run_lira.py --data wikipedia --model tgn_wikipedia_s0_ssm0.9c0.8n0.2 --seed 0 --shadows 64 --threads 2 --methods store,lazy,bexact --save_pairs --outdir lira_lazy --noise_seed 3
+scripts/run_lira.py --data wikipedia --model tgn_wikipedia_s0_ssm0.9c0.8n0.2 --seed 0 --shadows 64 --threads 2 --methods store,lazy,bexact --save_pairs --outdir lira_lazy --noise_seed 4

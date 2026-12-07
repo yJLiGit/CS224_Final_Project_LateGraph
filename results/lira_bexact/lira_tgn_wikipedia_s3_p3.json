@@ -1,0 +1,81 @@
+{
+ "config": {
+  "data": "wikipedia",
+  "model": "tgn_wikipedia_s3",
+  "bq": 200,
+  "K": 1000,
+  "jdel": 0.5,
+  "shadows": 64,
+  "methods": "exact,bexact",
+  "seed": 3,
+  "threads": 2,
+  "out": null,
+  "know": 1.0,
+  "after": 0,
+  "save_pairs": false,
+  "outdir": "lira_bexact"
+ },
+ "pairs_A": 338,
+ "pairs_B": 338,
+ "tested": 670,
+ "jdel": 59,
+ "J": 119,
+ "repair_cost": {
+  "exact": {
+   "recomputed": 2572,
+   "window_updates": 8374,
+   "sec": 0.14163349941372871
+  },
+  "bexact": {
+   "recomputed": 7686,
+   "window_updates": 8374,
+   "sec": 0.2510822918266058
+  }
+ },
+ "unknown_events": 0,
+ "methods": {
+  "exact": {
+   "logit": {
+    "auc": 0.5014880952380952,
+    "tpr5": 0.0,
+    "tpr1": 0.0,
+    "auc_offline": 0.49851190476190477,
+    "in_out_gap": 2.2003563382523705e-08,
+    "nA": 334,
+    "nB": 336
+   },
+   "cosine": {
+    "auc": 0.5,
+    "tpr5": 0.0,
+    "tpr1": 0.0,
+    "auc_offline": 0.5,
+    "in_out_gap": 0.0,
+    "nA": 334,
+    "nB": 336
+   },
+   "raw_logit_auc": 0.49987079412603364
+  },
+  "bexact": {
+   "logit": {
+    "auc": 0.5,
+    "tpr5": 0.0,
+    "tpr1": 0.0,
+    "auc_offline": 0.5,
+    "in_out_gap": 0.0,
+    "nA": 334,
+    "nB": 336
+   },
+   "cosine": {
+    "auc": 0.5,
+    "tpr5": 0.0,
+    "tpr1": 0.0,
+    "auc_offline": 0.5,
+    "in_out_gap": 0.0,
+    "nA": 334,
+    "nB": 336
+   },
+   "raw_logit_auc": 0.49987079412603364
+  }
+ },
+ "wall_sec": 46.35538721084595
+}

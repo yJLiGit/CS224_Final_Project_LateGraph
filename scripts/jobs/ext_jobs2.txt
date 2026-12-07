@@ -1,0 +1,106 @@
+# Extended experiments, round 2 (Nov 2026): static node embeddings (identity outside the memory), fading memory (the leak after
+# the request for GRU vs contractive memories), training-period deletion with embeddings. Timing (bench_auto.py) runs later.
+# (a stream job for tgn_wikipedia_s0_mixer_nemb was removed: that model was never trained, only the MOOC one)
+scripts/train_tgn.py --data wikipedia --seed 0 --node_emb --threads 2
+scripts/train_tgn.py --data wikipedia --seed 0 --updater ssm --crho 0.9 --c 0.8 --node_emb --threads 2
+scripts/train_tgn.py --data wikipedia --seed 1 --node_emb --threads 2
+scripts/train_tgn.py --data wikipedia --seed 1 --updater ssm --crho 0.9 --c 0.8 --node_emb --threads 2
+scripts/train_tgn.py --data wikipedia --seed 2 --node_emb --threads 2
+scripts/train_tgn.py --data wikipedia --seed 2 --updater ssm --crho 0.9 --c 0.8 --node_emb --threads 2
+scripts/train_tgn.py --data mooc --seed 1 --node_emb --threads 2
+scripts/train_tgn.py --data mooc --seed 1 --updater ssm --crho 0.9 --c 0.8 --node_emb --threads 2
+scripts/train_tgn.py --data mooc --seed 1 --emb mixer --node_emb --threads 2
+scripts/train_tgn.py --data mooc --seed 2 --node_emb --threads 2
+scripts/train_tgn.py --data mooc --seed 2 --updater ssm --crho 0.9 --c 0.8 --node_emb --threads 2
+scripts/train_tgn.py --data mooc --seed 2 --emb mixer --node_emb --threads 2
+scripts/train_tgn.py --data mooc --seed 0 --updater crnn --crho 0.9 --threads 2
+scripts/train_tgn.py --data mooc --seed 0 --updater crnn --crho 0.9 --node_emb --threads 2
+scripts/train_tgn.py --data reddit --seed 0 --node_emb --threads 2
+scripts/train_tgn.py --data reddit --seed 0 --updater ssm --crho 0.9 --c 0.8 --node_emb --threads 2
+scripts/run_train_deletion.py --data wikipedia --seed 0 --node_emb --threads 2
+scripts/run_shadow_weights.py --data wikipedia --seed 0 --shadows 16 --train 0 --node_emb --threads 2   # needs: tgn_wikipedia_s0_trdel_nemb_full.pt
+scripts/run_shadow_weights.py --data wikipedia --seed 0 --shadows 16 --train 1 --node_emb --threads 2   # needs: tgn_wikipedia_s0_trdel_nemb_full.pt
+scripts/run_shadow_weights.py --data wikipedia --seed 0 --shadows 16 --train 2 --node_emb --threads 2   # needs: tgn_wikipedia_s0_trdel_nemb_full.pt
+scripts/run_shadow_weights.py --data wikipedia --seed 0 --shadows 16 --train 3 --node_emb --threads 2   # needs: tgn_wikipedia_s0_trdel_nemb_full.pt
+scripts/run_shadow_weights.py --data wikipedia --seed 0 --shadows 16 --train 4 --node_emb --threads 2   # needs: tgn_wikipedia_s0_trdel_nemb_full.pt
+scripts/run_shadow_weights.py --data wikipedia --seed 0 --shadows 16 --train 5 --node_emb --threads 2   # needs: tgn_wikipedia_s0_trdel_nemb_full.pt
+scripts/run_shadow_weights.py --data wikipedia --seed 0 --shadows 16 --train 6 --node_emb --threads 2   # needs: tgn_wikipedia_s0_trdel_nemb_full.pt
+scripts/run_shadow_weights.py --data wikipedia --seed 0 --shadows 16 --train 7 --node_emb --threads 2   # needs: tgn_wikipedia_s0_trdel_nemb_full.pt
+scripts/run_shadow_weights.py --data wikipedia --seed 0 --shadows 16 --train 8 --node_emb --threads 2   # needs: tgn_wikipedia_s0_trdel_nemb_full.pt
+scripts/run_shadow_weights.py --data wikipedia --seed 0 --shadows 16 --train 9 --node_emb --threads 2   # needs: tgn_wikipedia_s0_trdel_nemb_full.pt
+scripts/run_shadow_weights.py --data wikipedia --seed 0 --shadows 16 --train 10 --node_emb --threads 2   # needs: tgn_wikipedia_s0_trdel_nemb_full.pt
+scripts/run_shadow_weights.py --data wikipedia --seed 0 --shadows 16 --train 11 --node_emb --threads 2   # needs: tgn_wikipedia_s0_trdel_nemb_full.pt
+scripts/run_shadow_weights.py --data wikipedia --seed 0 --shadows 16 --train 12 --node_emb --threads 2   # needs: tgn_wikipedia_s0_trdel_nemb_full.pt
+scripts/run_shadow_weights.py --data wikipedia --seed 0 --shadows 16 --train 13 --node_emb --threads 2   # needs: tgn_wikipedia_s0_trdel_nemb_full.pt
+scripts/run_shadow_weights.py --data wikipedia --seed 0 --shadows 16 --train 14 --node_emb --threads 2   # needs: tgn_wikipedia_s0_trdel_nemb_full.pt
+scripts/run_shadow_weights.py --data wikipedia --seed 0 --shadows 16 --train 15 --node_emb --threads 2   # needs: tgn_wikipedia_s0_trdel_nemb_full.pt
+scripts/run_shadow_weights.py --data wikipedia --seed 0 --shadows 16 --attack --node_emb --threads 2   # needs: tgn_wikipedia_s0_trdel_nemb_shadow0.pt tgn_wikipedia_s0_trdel_nemb_shadow1.pt tgn_wikipedia_s0_trdel_nemb_shadow2.pt tgn_wikipedia_s0_trdel_nemb_shadow3.pt tgn_wikipedia_s0_trdel_nemb_shadow4.pt tgn_wikipedia_s0_trdel_nemb_shadow5.pt tgn_wikipedia_s0_trdel_nemb_shadow6.pt tgn_wikipedia_s0_trdel_nemb_shadow7.pt tgn_wikipedia_s0_trdel_nemb_shadow8.pt tgn_wikipedia_s0_trdel_nemb_shadow9.pt tgn_wikipedia_s0_trdel_nemb_shadow10.pt tgn_wikipedia_s0_trdel_nemb_shadow11.pt tgn_wikipedia_s0_trdel_nemb_shadow12.pt tgn_wikipedia_s0_trdel_nemb_shadow13.pt tgn_wikipedia_s0_trdel_nemb_shadow14.pt tgn_wikipedia_s0_trdel_nemb_shadow15.pt tgn_wikipedia_s0_trdel_nemb_retrain.pt
+scripts/run_lira.py --data wikipedia --model tgn_wikipedia_s0_ssm0.9c0.8_nemb --seed 0 --shadows 64 --threads 2 --methods store,reset,khop:1,eps:0.05,exact --save_pairs
+scripts/run_lira.py --data wikipedia --model tgn_wikipedia_s1_ssm0.9c0.8_nemb --seed 1 --shadows 64 --threads 2 --methods store,reset,khop:1,eps:0.05,exact --save_pairs
+scripts/run_lira.py --data wikipedia --model tgn_wikipedia_s2_ssm0.9c0.8_nemb --seed 2 --shadows 64 --threads 2 --methods store,reset,khop:1,eps:0.05,exact --save_pairs
+scripts/run_lira.py --data wikipedia --model tgn_wikipedia_s0_nemb --seed 0 --shadows 64 --threads 2 --methods store,reset,khop:1,eps:0.05,exact --save_pairs
+scripts/run_lira.py --data mooc --model tgn_mooc_s0_ssm0.9c0.8_nemb --seed 0 --shadows 64 --threads 2 --methods store,reset,khop:1,eps:0.05,exact --save_pairs
+scripts/run_lira.py --data mooc --model tgn_mooc_s1_ssm0.9c0.8_nemb --seed 1 --shadows 64 --threads 2 --methods store,reset,khop:1,eps:0.05,exact --save_pairs
+scripts/run_lira.py --data mooc --model tgn_mooc_s2_ssm0.9c0.8_nemb --seed 2 --shadows 64 --threads 2 --methods store,reset,khop:1,eps:0.05,exact --save_pairs
+scripts/run_lira.py --data mooc --model tgn_mooc_s0_nemb --seed 0 --shadows 64 --threads 2 --methods store,reset,khop:1,eps:0.05,exact --save_pairs
+scripts/run_lira.py --data wikipedia --model tgn_wikipedia_s0 --seed 0 --shadows 64 --threads 2 --methods store,reset --save_pairs --outdir lira_fading
+scripts/run_lira.py --data wikipedia --model tgn_wikipedia_s0_ssm0.9c0.8 --seed 0 --shadows 64 --threads 2 --methods store,reset --save_pairs --outdir lira_fading
+scripts/run_lira.py --data wikipedia --model tgn_wikipedia_s0_crnn0.9 --seed 0 --shadows 64 --threads 2 --methods store,reset --save_pairs --outdir lira_fading
+scripts/run_lira.py --data wikipedia --model tgn_wikipedia_s0 --seed 0 --shadows 64 --threads 2 --methods store,reset --after 20 --save_pairs --outdir lira_fading
+scripts/run_lira.py --data wikipedia --model tgn_wikipedia_s0_ssm0.9c0.8 --seed 0 --shadows 64 --threads 2 --methods store,reset --after 20 --save_pairs --outdir lira_fading
+scripts/run_lira.py --data wikipedia --model tgn_wikipedia_s0_crnn0.9 --seed 0 --shadows 64 --threads 2 --methods store,reset --after 20 --save_pairs --outdir lira_fading
+scripts/run_lira.py --data wikipedia --model tgn_wikipedia_s0 --seed 0 --shadows 64 --threads 2 --methods store,reset --after 50 --save_pairs --outdir lira_fading
+scripts/run_lira.py --data wikipedia --model tgn_wikipedia_s0_ssm0.9c0.8 --seed 0 --shadows 64 --threads 2 --methods store,reset --after 50 --save_pairs --outdir lira_fading
+scripts/run_lira.py --data wikipedia --model tgn_wikipedia_s0_crnn0.9 --seed 0 --shadows 64 --threads 2 --methods store,reset --after 50 --save_pairs --outdir lira_fading
+scripts/run_lira.py --data wikipedia --model tgn_wikipedia_s1 --seed 1 --shadows 64 --threads 2 --methods store,reset --save_pairs --outdir lira_fading
+scripts/run_lira.py --data wikipedia --model tgn_wikipedia_s1_ssm0.9c0.8 --seed 1 --shadows 64 --threads 2 --methods store,reset --save_pairs --outdir lira_fading
+scripts/run_lira.py --data wikipedia --model tgn_wikipedia_s1_crnn0.9 --seed 1 --shadows 64 --threads 2 --methods store,reset --save_pairs --outdir lira_fading
+scripts/run_lira.py --data wikipedia --model tgn_wikipedia_s1 --seed 1 --shadows 64 --threads 2 --methods store,reset --after 20 --save_pairs --outdir lira_fading
+scripts/run_lira.py --data wikipedia --model tgn_wikipedia_s1_ssm0.9c0.8 --seed 1 --shadows 64 --threads 2 --methods store,reset --after 20 --save_pairs --outdir lira_fading
+scripts/run_lira.py --data wikipedia --model tgn_wikipedia_s1_crnn0.9 --seed 1 --shadows 64 --threads 2 --methods store,reset --after 20 --save_pairs --outdir lira_fading
+scripts/run_lira.py --data wikipedia --model tgn_wikipedia_s1 --seed 1 --shadows 64 --threads 2 --methods store,reset --after 50 --save_pairs --outdir lira_fading
+scripts/run_lira.py --data wikipedia --model tgn_wikipedia_s1_ssm0.9c0.8 --seed 1 --shadows 64 --threads 2 --methods store,reset --after 50 --save_pairs --outdir lira_fading
+scripts/run_lira.py --data wikipedia --model tgn_wikipedia_s1_crnn0.9 --seed 1 --shadows 64 --threads 2 --methods store,reset --after 50 --save_pairs --outdir lira_fading
+scripts/run_lira.py --data wikipedia --model tgn_wikipedia_s2 --seed 2 --shadows 64 --threads 2 --methods store,reset --save_pairs --outdir lira_fading
+scripts/run_lira.py --data wikipedia --model tgn_wikipedia_s2_ssm0.9c0.8 --seed 2 --shadows 64 --threads 2 --methods store,reset --save_pairs --outdir lira_fading
+scripts/run_lira.py --data wikipedia --model tgn_wikipedia_s2_crnn0.9 --seed 2 --shadows 64 --threads 2 --methods store,reset --save_pairs --outdir lira_fading
+scripts/run_lira.py --data wikipedia --model tgn_wikipedia_s2 --seed 2 --shadows 64 --threads 2 --methods store,reset --after 20 --save_pairs --outdir lira_fading
+scripts/run_lira.py --data wikipedia --model tgn_wikipedia_s2_ssm0.9c0.8 --seed 2 --shadows 64 --threads 2 --methods store,reset --after 20 --save_pairs --outdir lira_fading
+scripts/run_lira.py --data wikipedia --model tgn_wikipedia_s2_crnn0.9 --seed 2 --shadows 64 --threads 2 --methods store,reset --after 20 --save_pairs --outdir lira_fading
+scripts/run_lira.py --data wikipedia --model tgn_wikipedia_s2 --seed 2 --shadows 64 --threads 2 --methods store,reset --after 50 --save_pairs --outdir lira_fading
+scripts/run_lira.py --data wikipedia --model tgn_wikipedia_s2_ssm0.9c0.8 --seed 2 --shadows 64 --threads 2 --methods store,reset --after 50 --save_pairs --outdir lira_fading
+scripts/run_lira.py --data wikipedia --model tgn_wikipedia_s2_crnn0.9 --seed 2 --shadows 64 --threads 2 --methods store,reset --after 50 --save_pairs --outdir lira_fading
+scripts/run_lira.py --data mooc --model tgn_mooc_s0 --seed 0 --shadows 64 --threads 2 --methods store,reset --save_pairs --outdir lira_fading
+scripts/run_lira.py --data mooc --model tgn_mooc_s0_ssm0.9c0.8 --seed 0 --shadows 64 --threads 2 --methods store,reset --save_pairs --outdir lira_fading
+scripts/run_lira.py --data mooc --model tgn_mooc_s0_ssm0.9c0.8_nemb --seed 0 --shadows 64 --threads 2 --methods store,reset --save_pairs --outdir lira_fading
+scripts/run_lira.py --data mooc --model tgn_mooc_s0 --seed 0 --shadows 64 --threads 2 --methods store,reset --after 50 --save_pairs --outdir lira_fading
+scripts/run_lira.py --data mooc --model tgn_mooc_s0_ssm0.9c0.8 --seed 0 --shadows 64 --threads 2 --methods store,reset --after 50 --save_pairs --outdir lira_fading
+scripts/run_lira.py --data mooc --model tgn_mooc_s0_ssm0.9c0.8_nemb --seed 0 --shadows 64 --threads 2 --methods store,reset --after 50 --save_pairs --outdir lira_fading
+scripts/run_lira.py --data mooc --model tgn_mooc_s0 --seed 0 --shadows 64 --threads 2 --methods store,reset --after 100 --save_pairs --outdir lira_fading
+scripts/run_lira.py --data mooc --model tgn_mooc_s0_ssm0.9c0.8 --seed 0 --shadows 64 --threads 2 --methods store,reset --after 100 --save_pairs --outdir lira_fading
+scripts/run_lira.py --data mooc --model tgn_mooc_s0_ssm0.9c0.8_nemb --seed 0 --shadows 64 --threads 2 --methods store,reset --after 100 --save_pairs --outdir lira_fading
+scripts/run_lira.py --data reddit --model tgn_reddit_s0 --seed 0 --shadows 64 --threads 2 --methods store,reset --save_pairs --outdir lira_fading
+scripts/run_lira.py --data reddit --model tgn_reddit_s0_ssm0.9c0.8 --seed 0 --shadows 64 --threads 2 --methods store,reset --save_pairs --outdir lira_fading
+scripts/run_lira.py --data reddit --model tgn_reddit_s0_crnn0.9 --seed 0 --shadows 64 --threads 2 --methods store,reset --save_pairs --outdir lira_fading
+scripts/run_lira.py --data reddit --model tgn_reddit_s0 --seed 0 --shadows 64 --threads 2 --methods store,reset --after 100 --save_pairs --outdir lira_fading
+scripts/run_lira.py --data reddit --model tgn_reddit_s0_ssm0.9c0.8 --seed 0 --shadows 64 --threads 2 --methods store,reset --after 100 --save_pairs --outdir lira_fading
+scripts/run_lira.py --data reddit --model tgn_reddit_s0_crnn0.9 --seed 0 --shadows 64 --threads 2 --methods store,reset --after 100 --save_pairs --outdir lira_fading
+scripts/run_lira.py --data reddit --model tgn_reddit_s0 --seed 0 --shadows 64 --threads 2 --methods store,reset --after 200 --save_pairs --outdir lira_fading
+scripts/run_lira.py --data reddit --model tgn_reddit_s0_ssm0.9c0.8 --seed 0 --shadows 64 --threads 2 --methods store,reset --after 200 --save_pairs --outdir lira_fading
+scripts/run_lira.py --data reddit --model tgn_reddit_s0_crnn0.9 --seed 0 --shadows 64 --threads 2 --methods store,reset --after 200 --save_pairs --outdir lira_fading
+scripts/run_contraction.py --data wikipedia --model tgn_wikipedia_s0_ssm0.9c0.8_nemb --trials 100 --threads 2
+scripts/run_contraction.py --data mooc --model tgn_mooc_s0_ssm0.9c0.8_nemb --trials 100 --threads 2
+scripts/run_contraction.py --data mooc --model tgn_mooc_s0_ssm0.9c0.8 --trials 100 --threads 2
+scripts/run_stream.py --data wikipedia --model tgn_wikipedia_s0_ssm0.9c0.8_nemb --delay rand --seed 0 --threads 2 --methods oracle,exact,eps:0.05,arrival,drop,buffer:1
+scripts/run_stream.py --data wikipedia --model tgn_wikipedia_s0_nemb --delay rand --seed 0 --threads 2 --methods oracle,exact,arrival,drop,buffer:1
+scripts/run_stream.py --data wikipedia --model tgn_wikipedia_s1_ssm0.9c0.8_nemb --delay rand --seed 1 --threads 2 --methods oracle,exact,eps:0.05,arrival,drop,buffer:1
+scripts/run_stream.py --data wikipedia --model tgn_wikipedia_s1_nemb --delay rand --seed 1 --threads 2 --methods oracle,exact,arrival,drop,buffer:1
+scripts/run_stream.py --data wikipedia --model tgn_wikipedia_s2_ssm0.9c0.8_nemb --delay rand --seed 2 --threads 2 --methods oracle,exact,eps:0.05,arrival,drop,buffer:1
+scripts/run_stream.py --data wikipedia --model tgn_wikipedia_s2_nemb --delay rand --seed 2 --threads 2 --methods oracle,exact,arrival,drop,buffer:1
+scripts/run_stream.py --data mooc --model tgn_mooc_s0_ssm0.9c0.8_nemb --delay rand --seed 0 --threads 2 --methods oracle,exact,eps:0.05,arrival,drop,buffer:1
+scripts/run_stream.py --data mooc --model tgn_mooc_s0_nemb --delay rand --seed 0 --threads 2 --methods oracle,exact,arrival,drop,buffer:1
+scripts/run_stream.py --data mooc --model tgn_mooc_s1_ssm0.9c0.8_nemb --delay rand --seed 1 --threads 2 --methods oracle,exact,eps:0.05,arrival,drop,buffer:1
+scripts/run_stream.py --data mooc --model tgn_mooc_s1_nemb --delay rand --seed 1 --threads 2 --methods oracle,exact,arrival,drop,buffer:1
+scripts/run_stream.py --data mooc --model tgn_mooc_s2_ssm0.9c0.8_nemb --delay rand --seed 2 --threads 2 --methods oracle,exact,eps:0.05,arrival,drop,buffer:1
+scripts/run_stream.py --data mooc --model tgn_mooc_s2_nemb --delay rand --seed 2 --threads 2 --methods oracle,exact,arrival,drop,buffer:1
+scripts/run_stream.py --data mooc --model tgn_mooc_s0_mixer_nemb --delay rand --seed 0 --threads 2 --methods oracle,exact,arrival,drop,buffer:1

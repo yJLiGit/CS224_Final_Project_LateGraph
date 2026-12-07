@@ -1,0 +1,8 @@
+{
+ "model": "tgn_wikipedia_s2_crnn0.9",
+ "data": "wikipedia",
+ "test_ap": 0.9323239920325963,
+ "val_ap": 0.9415509354740027,
+ "last_update_max": 2218288,
+ "t_last_val": 2218288
+}

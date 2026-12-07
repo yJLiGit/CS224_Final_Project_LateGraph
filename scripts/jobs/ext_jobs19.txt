@@ -1,0 +1,19 @@
+# the delta-bounded attack runs again with bit-exact repair added (plain exact repair in float32 differs from replay in the
+# last bits, and the attack ranks those differences); every other method is unchanged
+scripts/run_lira.py --data mooc --model tgn_mooc_s0_ssm0.9c0.8_nemb --seed 0 --shadows 64 --threads 2 --methods store,cert:0.005,cert:0.02,cert:0.05,exact,bexact --outdir lira_cert
+scripts/run_lira.py --data mooc --model tgn_mooc_s0_ssm0.9c0.8_nemb --seed 0 --shadows 64 --threads 2 --methods store,cert:0.005,cert:0.02,cert:0.05,exact,bexact --K 25 --outdir lira_cert
+scripts/run_lira.py --data mooc --model tgn_mooc_s0_ssm0.9c0.8 --seed 0 --shadows 64 --threads 2 --methods store,cert:0.005,cert:0.02,cert:0.05,exact,bexact --outdir lira_cert
+scripts/run_lira.py --data reddit --model tgn_reddit_s0_crnn0.9 --seed 0 --shadows 64 --threads 2 --methods store,cert:0.005,cert:0.02,cert:0.05,exact,bexact --outdir lira_cert
+scripts/run_lira.py --data reddit --model tgn_reddit_s0_ssm0.9c0.8 --seed 0 --shadows 64 --threads 2 --methods store,cert:0.005,cert:0.02,cert:0.05,exact,bexact --outdir lira_cert
+scripts/run_lira.py --data wikipedia --model tgn_wikipedia_s0_crnn0.9 --seed 0 --shadows 64 --threads 2 --methods store,cert:0.005,cert:0.02,cert:0.05,exact,bexact --outdir lira_cert
+scripts/run_lira.py --data wikipedia --model tgn_wikipedia_s0_ssm0.9c0.8 --seed 0 --shadows 64 --threads 2 --methods store,cert:0.005,cert:0.02,cert:0.05,exact,bexact --outdir lira_cert
+scripts/run_lira.py --data wikipedia --model tgn_wikipedia_s0_ssm0.9c0.8 --seed 0 --shadows 64 --threads 2 --methods store,cert:0.005,cert:0.02,cert:0.05,exact,bexact --K 25 --outdir lira_cert
+scripts/run_lira.py --data wikipedia --model tgn_wikipedia_s0_ssm0.9c0.8 --seed 0 --shadows 64 --threads 2 --methods store,cert:0.005,cert:0.02,cert:0.05,exact,bexact --know 0.5 --outdir lira_cert
+scripts/run_lira.py --data wikipedia --model tgn_wikipedia_s1_crnn0.9 --seed 1 --shadows 64 --threads 2 --methods store,cert:0.005,cert:0.02,cert:0.05,exact,bexact --outdir lira_cert
+scripts/run_lira.py --data wikipedia --model tgn_wikipedia_s1_ssm0.9c0.8 --seed 1 --shadows 64 --threads 2 --methods store,cert:0.005,cert:0.02,cert:0.05,exact,bexact --outdir lira_cert
+scripts/run_lira.py --data wikipedia --model tgn_wikipedia_s1_ssm0.9c0.8 --seed 1 --shadows 64 --threads 2 --methods store,cert:0.005,cert:0.02,cert:0.05,exact,bexact --K 25 --outdir lira_cert
+scripts/run_lira.py --data wikipedia --model tgn_wikipedia_s1_ssm0.9c0.8 --seed 1 --shadows 64 --threads 2 --methods store,cert:0.005,cert:0.02,cert:0.05,exact,bexact --know 0.5 --outdir lira_cert
+scripts/run_lira.py --data wikipedia --model tgn_wikipedia_s2_crnn0.9 --seed 2 --shadows 64 --threads 2 --methods store,cert:0.005,cert:0.02,cert:0.05,exact,bexact --outdir lira_cert
+scripts/run_lira.py --data wikipedia --model tgn_wikipedia_s2_ssm0.9c0.8 --seed 2 --shadows 64 --threads 2 --methods store,cert:0.005,cert:0.02,cert:0.05,exact,bexact --outdir lira_cert
+scripts/run_lira.py --data wikipedia --model tgn_wikipedia_s2_ssm0.9c0.8 --seed 2 --shadows 64 --threads 2 --methods store,cert:0.005,cert:0.02,cert:0.05,exact,bexact --K 25 --outdir lira_cert
+scripts/run_lira.py --data wikipedia --model tgn_wikipedia_s2_ssm0.9c0.8 --seed 2 --shadows 64 --threads 2 --methods store,cert:0.005,cert:0.02,cert:0.05,exact,bexact --know 0.5 --outdir lira_cert

@@ -1,0 +1,7 @@
+{
+ "model": "tgn_wikipedia_s2_ssm0.9c0.8_nemb_recaltr",
+ "data": "wikipedia",
+ "test_ap": 0.8958396811024708,
+ "val_ap_recomputed": 0.9205887000953756,
+ "val_ap": 0.9207233899263626
+}

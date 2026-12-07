@@ -1,0 +1,85 @@
+{
+ "config": {
+  "data": "wikipedia",
+  "model": "tgn_wikipedia_s0_ssm0.9c0.8",
+  "bq": 200,
+  "K": 25,
+  "jdel": 0.5,
+  "shadows": 64,
+  "methods": "mech:0.0005:0.01,mech:0.0005:0.005",
+  "seed": 0,
+  "threads": 2,
+  "out": null,
+  "know": 1.0,
+  "after": 0,
+  "save_pairs": true,
+  "outdir": "lira_mech_pp"
+ },
+ "pairs_A": 25,
+ "pairs_B": 25,
+ "tested": 49,
+ "jdel": 59,
+ "J": 119,
+ "repair_cost": {
+  "mech:0.0005:0.01": {
+   "recomputed": 1078,
+   "window_updates": 8831,
+   "sec": 0.3447057083249092
+  },
+  "mech:0.0005:0.005": {
+   "recomputed": 1078,
+   "window_updates": 8831,
+   "sec": 0.17973104119300842
+  }
+ },
+ "mech_fallback": {
+  "mech:0.0005:0.01": 0.9538461538461539,
+  "mech:0.0005:0.005": 1.0
+ },
+ "unknown_events": 0,
+ "methods": {
+  "mech:0.0005:0.01": {
+   "logit": {
+    "auc": 0.515,
+    "tpr5": 0.08333333333333333,
+    "tpr1": 0.041666666666666664,
+    "auc_offline": 0.4499999999999999,
+    "in_out_gap": 0.16397076051626444,
+    "nA": 24,
+    "nB": 25
+   },
+   "cosine": {
+    "auc": 0.4716666666666667,
+    "tpr5": 0.0,
+    "tpr1": 0.0,
+    "auc_offline": 0.44333333333333336,
+    "in_out_gap": 0.17134213494740902,
+    "nA": 24,
+    "nB": 25
+   },
+   "raw_logit_auc": 0.4883333333333333
+  },
+  "mech:0.0005:0.005": {
+   "logit": {
+    "auc": 0.5616666666666666,
+    "tpr5": 0.08333333333333333,
+    "tpr1": 0.0,
+    "auc_offline": 0.31499999999999995,
+    "in_out_gap": 0.17837186422828943,
+    "nA": 24,
+    "nB": 25
+   },
+   "cosine": {
+    "auc": 0.5283333333333333,
+    "tpr5": 0.08333333333333333,
+    "tpr1": 0.0,
+    "auc_offline": 0.45666666666666667,
+    "in_out_gap": 0.1403378769921,
+    "nA": 24,
+    "nB": 25
+   },
+   "raw_logit_auc": 0.5066666666666666
+  }
+ },
+ "wall_sec": 52.885618925094604
+}

@@ -1,0 +1,8 @@
+{
+ "model": "tgn_reddit_s0_mixer",
+ "data": "reddit",
+ "test_ap": 0.969182318796118,
+ "val_ap": 0.9694079492267952,
+ "last_update_max": 2261811,
+ "t_last_val": 2261811
+}

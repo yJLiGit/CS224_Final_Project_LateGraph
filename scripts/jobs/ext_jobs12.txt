@@ -1,0 +1,70 @@
+# Extended experiments, round 12: the weight audit with canaries repeated 1, 4 and 16 times in training
+# (target + 32 shadows; plain TGN and TGN with static node embeddings), then the attacks
+scripts/run_canaries.py --data wikipedia --train -1 --threads 2
+scripts/run_canaries.py --data wikipedia --train 0 --threads 2
+scripts/run_canaries.py --data wikipedia --train 1 --threads 2
+scripts/run_canaries.py --data wikipedia --train 2 --threads 2
+scripts/run_canaries.py --data wikipedia --train 3 --threads 2
+scripts/run_canaries.py --data wikipedia --train 4 --threads 2
+scripts/run_canaries.py --data wikipedia --train 5 --threads 2
+scripts/run_canaries.py --data wikipedia --train 6 --threads 2
+scripts/run_canaries.py --data wikipedia --train 7 --threads 2
+scripts/run_canaries.py --data wikipedia --train 8 --threads 2
+scripts/run_canaries.py --data wikipedia --train 9 --threads 2
+scripts/run_canaries.py --data wikipedia --train 10 --threads 2
+scripts/run_canaries.py --data wikipedia --train 11 --threads 2
+scripts/run_canaries.py --data wikipedia --train 12 --threads 2
+scripts/run_canaries.py --data wikipedia --train 13 --threads 2
+scripts/run_canaries.py --data wikipedia --train 14 --threads 2
+scripts/run_canaries.py --data wikipedia --train 15 --threads 2
+scripts/run_canaries.py --data wikipedia --train 16 --threads 2
+scripts/run_canaries.py --data wikipedia --train 17 --threads 2
+scripts/run_canaries.py --data wikipedia --train 18 --threads 2
+scripts/run_canaries.py --data wikipedia --train 19 --threads 2
+scripts/run_canaries.py --data wikipedia --train 20 --threads 2
+scripts/run_canaries.py --data wikipedia --train 21 --threads 2
+scripts/run_canaries.py --data wikipedia --train 22 --threads 2
+scripts/run_canaries.py --data wikipedia --train 23 --threads 2
+scripts/run_canaries.py --data wikipedia --train 24 --threads 2
+scripts/run_canaries.py --data wikipedia --train 25 --threads 2
+scripts/run_canaries.py --data wikipedia --train 26 --threads 2
+scripts/run_canaries.py --data wikipedia --train 27 --threads 2
+scripts/run_canaries.py --data wikipedia --train 28 --threads 2
+scripts/run_canaries.py --data wikipedia --train 29 --threads 2
+scripts/run_canaries.py --data wikipedia --train 30 --threads 2
+scripts/run_canaries.py --data wikipedia --train 31 --threads 2
+scripts/run_canaries.py --data wikipedia --train -1 --node_emb --threads 2
+scripts/run_canaries.py --data wikipedia --train 0 --node_emb --threads 2
+scripts/run_canaries.py --data wikipedia --train 1 --node_emb --threads 2
+scripts/run_canaries.py --data wikipedia --train 2 --node_emb --threads 2
+scripts/run_canaries.py --data wikipedia --train 3 --node_emb --threads 2
+scripts/run_canaries.py --data wikipedia --train 4 --node_emb --threads 2
+scripts/run_canaries.py --data wikipedia --train 5 --node_emb --threads 2
+scripts/run_canaries.py --data wikipedia --train 6 --node_emb --threads 2
+scripts/run_canaries.py --data wikipedia --train 7 --node_emb --threads 2
+scripts/run_canaries.py --data wikipedia --train 8 --node_emb --threads 2
+scripts/run_canaries.py --data wikipedia --train 9 --node_emb --threads 2
+scripts/run_canaries.py --data wikipedia --train 10 --node_emb --threads 2
+scripts/run_canaries.py --data wikipedia --train 11 --node_emb --threads 2
+scripts/run_canaries.py --data wikipedia --train 12 --node_emb --threads 2
+scripts/run_canaries.py --data wikipedia --train 13 --node_emb --threads 2
+scripts/run_canaries.py --data wikipedia --train 14 --node_emb --threads 2
+scripts/run_canaries.py --data wikipedia --train 15 --node_emb --threads 2
+scripts/run_canaries.py --data wikipedia --train 16 --node_emb --threads 2
+scripts/run_canaries.py --data wikipedia --train 17 --node_emb --threads 2
+scripts/run_canaries.py --data wikipedia --train 18 --node_emb --threads 2
+scripts/run_canaries.py --data wikipedia --train 19 --node_emb --threads 2
+scripts/run_canaries.py --data wikipedia --train 20 --node_emb --threads 2
+scripts/run_canaries.py --data wikipedia --train 21 --node_emb --threads 2
+scripts/run_canaries.py --data wikipedia --train 22 --node_emb --threads 2
+scripts/run_canaries.py --data wikipedia --train 23 --node_emb --threads 2
+scripts/run_canaries.py --data wikipedia --train 24 --node_emb --threads 2
+scripts/run_canaries.py --data wikipedia --train 25 --node_emb --threads 2
+scripts/run_canaries.py --data wikipedia --train 26 --node_emb --threads 2
+scripts/run_canaries.py --data wikipedia --train 27 --node_emb --threads 2
+scripts/run_canaries.py --data wikipedia --train 28 --node_emb --threads 2
+scripts/run_canaries.py --data wikipedia --train 29 --node_emb --threads 2
+scripts/run_canaries.py --data wikipedia --train 30 --node_emb --threads 2
+scripts/run_canaries.py --data wikipedia --train 31 --node_emb --threads 2
+scripts/run_canaries.py --data wikipedia --attack --threads 4   # needs: tgn_wikipedia_s0_canary_target.pt tgn_wikipedia_s0_canary_shadow0.pt tgn_wikipedia_s0_canary_shadow1.pt tgn_wikipedia_s0_canary_shadow2.pt tgn_wikipedia_s0_canary_shadow3.pt tgn_wikipedia_s0_canary_shadow4.pt tgn_wikipedia_s0_canary_shadow5.pt tgn_wikipedia_s0_canary_shadow6.pt tgn_wikipedia_s0_canary_shadow7.pt tgn_wikipedia_s0_canary_shadow8.pt tgn_wikipedia_s0_canary_shadow9.pt tgn_wikipedia_s0_canary_shadow10.pt tgn_wikipedia_s0_canary_shadow11.pt tgn_wikipedia_s0_canary_shadow12.pt tgn_wikipedia_s0_canary_shadow13.pt tgn_wikipedia_s0_canary_shadow14.pt tgn_wikipedia_s0_canary_shadow15.pt tgn_wikipedia_s0_canary_shadow16.pt tgn_wikipedia_s0_canary_shadow17.pt tgn_wikipedia_s0_canary_shadow18.pt tgn_wikipedia_s0_canary_shadow19.pt tgn_wikipedia_s0_canary_shadow20.pt tgn_wikipedia_s0_canary_shadow21.pt tgn_wikipedia_s0_canary_shadow22.pt tgn_wikipedia_s0_canary_shadow23.pt tgn_wikipedia_s0_canary_shadow24.pt tgn_wikipedia_s0_canary_shadow25.pt tgn_wikipedia_s0_canary_shadow26.pt tgn_wikipedia_s0_canary_shadow27.pt tgn_wikipedia_s0_canary_shadow28.pt tgn_wikipedia_s0_canary_shadow29.pt tgn_wikipedia_s0_canary_shadow30.pt tgn_wikipedia_s0_canary_shadow31.pt
+scripts/run_canaries.py --data wikipedia --attack --node_emb --threads 4   # needs: tgn_wikipedia_s0_canary_nemb_target.pt tgn_wikipedia_s0_canary_nemb_shadow0.pt tgn_wikipedia_s0_canary_nemb_shadow1.pt tgn_wikipedia_s0_canary_nemb_shadow2.pt tgn_wikipedia_s0_canary_nemb_shadow3.pt tgn_wikipedia_s0_canary_nemb_shadow4.pt tgn_wikipedia_s0_canary_nemb_shadow5.pt tgn_wikipedia_s0_canary_nemb_shadow6.pt tgn_wikipedia_s0_canary_nemb_shadow7.pt tgn_wikipedia_s0_canary_nemb_shadow8.pt tgn_wikipedia_s0_canary_nemb_shadow9.pt tgn_wikipedia_s0_canary_nemb_shadow10.pt tgn_wikipedia_s0_canary_nemb_shadow11.pt tgn_wikipedia_s0_canary_nemb_shadow12.pt tgn_wikipedia_s0_canary_nemb_shadow13.pt tgn_wikipedia_s0_canary_nemb_shadow14.pt tgn_wikipedia_s0_canary_nemb_shadow15.pt tgn_wikipedia_s0_canary_nemb_shadow16.pt tgn_wikipedia_s0_canary_nemb_shadow17.pt tgn_wikipedia_s0_canary_nemb_shadow18.pt tgn_wikipedia_s0_canary_nemb_shadow19.pt tgn_wikipedia_s0_canary_nemb_shadow20.pt tgn_wikipedia_s0_canary_nemb_shadow21.pt tgn_wikipedia_s0_canary_nemb_shadow22.pt tgn_wikipedia_s0_canary_nemb_shadow23.pt tgn_wikipedia_s0_canary_nemb_shadow24.pt tgn_wikipedia_s0_canary_nemb_shadow25.pt tgn_wikipedia_s0_canary_nemb_shadow26.pt tgn_wikipedia_s0_canary_nemb_shadow27.pt tgn_wikipedia_s0_canary_nemb_shadow28.pt tgn_wikipedia_s0_canary_nemb_shadow29.pt tgn_wikipedia_s0_canary_nemb_shadow30.pt tgn_wikipedia_s0_canary_nemb_shadow31.pt

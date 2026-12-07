@@ -1,0 +1,16 @@
+{
+ "env": {
+  "torch": "2.14.1",
+  "blas": "default",
+  "machine": "laptop CPU"
+ },
+ "trials": 10,
+ "RetroactiveTGNMemory": {
+  "bit_identical": 10,
+  "max_abs_diff": 0.0
+ },
+ "BlockInvariantTGNMemory": {
+  "bit_identical": 10,
+  "max_abs_diff": 0.0
+ }
+}

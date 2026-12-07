@@ -1,0 +1,209 @@
+{
+ "tgbl-review": {
+  "events": 4873540,
+  "nodes": 352637,
+  "steps": 3645,
+  "nonempty_steps": 560,
+  "events_per_nonempty_step_median": 1332.0,
+  "window100_days": 9,
+  "window100_events": 20017,
+  "after20_days": 3,
+  "after50_days": 7,
+  "timestamp_unit_seconds": 86400,
+  "test_days": 577
+ },
+ "jodie": {
+  "wikipedia": {
+   "events": 157474,
+   "nodes": 9227
+  },
+  "reddit": {
+   "events": 672447,
+   "nodes": 10984
+  },
+  "mooc": {
+   "events": 411749,
+   "nodes": 7144
+  },
+  "lastfm": {
+   "events": 1293103,
+   "nodes": 1980
+  }
+ },
+ "sec": {
+  "events": 1048386,
+  "train_frac": 0.7208928772417793,
+  "val_frac": 0.1294074892262964,
+  "test_frac": 0.1496996335319243
+ },
+ "pairs": {
+  "wikipedia": {
+   "seeds": [
+    0,
+    1,
+    2,
+    3,
+    4
+   ],
+   "never_seen_shares_item": 0.5822485207100592,
+   "per_seed": [
+    0.5591715976331361,
+    0.591715976331361,
+    0.5680473372781065,
+    0.621301775147929,
+    0.5710059171597633
+   ],
+   "deleted_written": 0.9751479289940829,
+   "deleted_written_per_seed": [
+    0.9704142011834319,
+    0.9763313609467456,
+    0.9792899408284024,
+    0.9704142011834319,
+    0.9792899408284024
+   ],
+   "events_per_pair": 2.780177514792899,
+   "events_per_pair_per_seed": [
+    2.7840236686390534,
+    2.782544378698225,
+    2.7662721893491122,
+    2.7840236686390534,
+    2.7840236686390534
+   ]
+  },
+  "reddit": {
+   "seeds": [
+    0,
+    1,
+    2,
+    3,
+    4
+   ],
+   "never_seen_shares_item": 0.7516,
+   "per_seed": [
+    0.755,
+    0.758,
+    0.724,
+    0.758,
+    0.763
+   ],
+   "deleted_written": 0.982,
+   "deleted_written_per_seed": [
+    0.986,
+    0.985,
+    0.979,
+    0.98,
+    0.98
+   ],
+   "events_per_pair": 1.3608,
+   "events_per_pair_per_seed": [
+    1.3705,
+    1.3365,
+    1.352,
+    1.3845,
+    1.3605
+   ]
+  },
+  "mooc": {
+   "seeds": [
+    0,
+    1,
+    2
+   ],
+   "never_seen_shares_item": 1.0,
+   "per_seed": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "deleted_written": 0.7216666666666667,
+   "deleted_written_per_seed": [
+    0.738,
+    0.699,
+    0.728
+   ],
+   "events_per_pair": 1.907333333333333,
+   "events_per_pair_per_seed": [
+    1.9075,
+    1.894,
+    1.9205
+   ]
+  },
+  "lastfm": {
+   "seeds": [
+    0,
+    1,
+    2
+   ],
+   "never_seen_shares_item": 0.6680000000000001,
+   "per_seed": [
+    0.663,
+    0.682,
+    0.659
+   ],
+   "deleted_written": 0.96,
+   "deleted_written_per_seed": [
+    0.957,
+    0.96,
+    0.963
+   ],
+   "events_per_pair": 4.729333333333334,
+   "events_per_pair_per_seed": [
+    4.0305,
+    5.5895,
+    4.568
+   ]
+  },
+  "tgbl-review": {
+   "seeds": [
+    0,
+    1,
+    2
+   ],
+   "never_seen_shares_item": 0.10233333333333333,
+   "per_seed": [
+    0.094,
+    0.107,
+    0.106
+   ],
+   "deleted_written": 0.9536666666666666,
+   "deleted_written_per_seed": [
+    0.96,
+    0.953,
+    0.948
+   ],
+   "events_per_pair": 1.015,
+   "events_per_pair_per_seed": [
+    1.014,
+    1.0145,
+    1.0165
+   ]
+  }
+ },
+ "bench": {
+  "wikipedia": {
+   "trials": 200,
+   "effective": 93,
+   "effective_no_recompute": 8
+  },
+  "reddit": {
+   "trials": 200,
+   "effective": 181,
+   "effective_no_recompute": 11
+  },
+  "mooc": {
+   "trials": 200,
+   "effective": 89,
+   "effective_no_recompute": 1
+  },
+  "lastfm": {
+   "trials": 200,
+   "effective": 154,
+   "effective_no_recompute": 4
+  },
+  "tgbl-review": {
+   "trials": 200,
+   "effective": 183,
+   "effective_no_recompute": 47
+  }
+ }
+}

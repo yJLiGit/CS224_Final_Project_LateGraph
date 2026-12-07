@@ -1,0 +1,162 @@
+{
+ "data": "mooc",
+ "max_events": 100000,
+ "configs": {
+  "last|50": {
+   "steps": 1236,
+   "step_events": 50,
+   "edits": 1000,
+   "effective": 0.685,
+   "recent": {
+    "n": 42,
+    "expected": 0.06821177070232758,
+    "median_effective": 0.08535165310741852
+   },
+   "mid": {
+    "n": 129,
+    "expected": 0.478626786342976,
+    "median_effective": 0.7460789976875284
+   },
+   "old": {
+    "n": 344,
+    "expected": 0.6559529035278995,
+    "median_effective": 0.9753269316785683
+   },
+   "all": {
+    "n": 1000,
+    "expected": 0.5968225027940514,
+    "median_effective": 0.9551146952780729
+   }
+  },
+  "mean|50": {
+   "steps": 1236,
+   "step_events": 50,
+   "edits": 1000,
+   "effective": 1.0,
+   "recent": {
+    "n": 31,
+    "expected": 0.5306333511292344,
+    "median_effective": 0.48398576512455516
+   },
+   "mid": {
+    "n": 147,
+    "expected": 0.816290884177584,
+    "median_effective": 0.8495159059474412
+   },
+   "old": {
+    "n": 338,
+    "expected": 0.9871927789867581,
+    "median_effective": 0.9884824088469991
+   },
+   "all": {
+    "n": 1000,
+    "expected": 0.9351447539581625,
+    "median_effective": 0.9784114608591747
+   }
+  },
+  "last|200": {
+   "steps": 309,
+   "step_events": 200,
+   "edits": 1000,
+   "effective": 0.453,
+   "recent": {
+    "n": 32,
+    "expected": 0.022334532009464947,
+    "median_effective": 0.021291410332312286
+   },
+   "mid": {
+    "n": 125,
+    "expected": 0.150560871947694,
+    "median_effective": 0.2894094680331869
+   },
+   "old": {
+    "n": 368,
+    "expected": 0.40728627480798013,
+    "median_effective": 0.931849571840101
+   },
+   "all": {
+    "n": 1000,
+    "expected": 0.30940241204786945,
+    "median_effective": 0.8504861071161479
+   }
+  },
+  "mean|200": {
+   "steps": 309,
+   "step_events": 200,
+   "edits": 1000,
+   "effective": 1.0,
+   "recent": {
+    "n": 32,
+    "expected": 0.24702559340274985,
+    "median_effective": 0.2160377358490566
+   },
+   "mid": {
+    "n": 120,
+    "expected": 0.7246887224745852,
+    "median_effective": 0.7512699569398463
+   },
+   "old": {
+    "n": 360,
+    "expected": 0.9760906491715827,
+    "median_effective": 0.9766989185539143
+   },
+   "all": {
+    "n": 1000,
+    "expected": 0.9014816411035228,
+    "median_effective": 0.9629637396812969
+   }
+  },
+  "last|1000": {
+   "steps": 62,
+   "step_events": 1000,
+   "edits": 1000,
+   "effective": 0.199,
+   "recent": {
+    "n": 38,
+    "expected": 0.00037356833618072,
+    "median_effective": 0.002531645569620253
+   },
+   "mid": {
+    "n": 139,
+    "expected": 0.00599881685612156,
+    "median_effective": 0.008550662676357419
+   },
+   "old": {
+    "n": 349,
+    "expected": 0.04948714875357025,
+    "median_effective": 0.14117859725234996
+   },
+   "all": {
+    "n": 1000,
+    "expected": 0.03356497245553416,
+    "median_effective": 0.024480712166172106
+   }
+  },
+  "mean|1000": {
+   "steps": 62,
+   "step_events": 1000,
+   "edits": 1000,
+   "effective": 1.0,
+   "recent": {
+    "n": 25,
+    "expected": 0.05556134853991729,
+    "median_effective": 0.0379746835443038
+   },
+   "mid": {
+    "n": 119,
+    "expected": 0.42843815985545053,
+    "median_effective": 0.4247871333964049
+   },
+   "old": {
+    "n": 325,
+    "expected": 0.9304422997091989,
+    "median_effective": 0.9316275613122412
+   },
+   "all": {
+    "n": 1000,
+    "expected": 0.7779556406746175,
+    "median_effective": 0.890894172399527
+   }
+  }
+ }
+}

@@ -1,0 +1,8 @@
+{
+ "model": "tgn_mooc_s2_jodie_recaltr",
+ "data": "mooc",
+ "test_ap": 0.6773073408476019,
+ "val_ap": 0.6968771123764318,
+ "last_update_max": 2250150,
+ "t_last_val": 2250150
+}

@@ -1,0 +1,8 @@
+{
+ "model": "tgn_reddit_s0_tefixed_recal",
+ "data": "reddit",
+ "test_ap": 0.986968120566704,
+ "val_ap_recomputed": 0.9870871886639753,
+ "val_ap": 0.9870871886639753,
+ "order": "eval"
+}

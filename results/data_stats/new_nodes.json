@@ -1,0 +1,26 @@
+{
+ "wikipedia": {
+  "val_events": 23621,
+  "val_events_new_node": 0.22467296050124888,
+  "new_nodes": 836,
+  "items": 1000
+ },
+ "reddit": {
+  "val_events": 100867,
+  "val_events_new_node": 0.021622532641993913,
+  "new_nodes": 103,
+  "items": 984
+ },
+ "mooc": {
+  "val_events": 61762,
+  "val_events_new_node": 0.10147015964508921,
+  "new_nodes": 292,
+  "items": 97
+ },
+ "lastfm": {
+  "val_events": 193965,
+  "val_events_new_node": 0.11602608718067693,
+  "new_nodes": 115,
+  "items": 1000
+ }
+}

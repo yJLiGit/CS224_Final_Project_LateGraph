@@ -1,0 +1,21 @@
+# Extended experiments v2: recalibrate the contractive SSM (with and without static embeddings) as well, for a like-for-like comparison
+scripts/recalibrate.py --model tgn_mooc_s0_ssm0.9c0.8 --epochs 3 --threads 2
+scripts/recalibrate.py --model tgn_mooc_s0_ssm0.9c0.8_nemb --epochs 3 --threads 2
+scripts/recalibrate.py --model tgn_mooc_s1_ssm0.9c0.8 --epochs 3 --threads 2
+scripts/recalibrate.py --model tgn_mooc_s1_ssm0.9c0.8_nemb --epochs 3 --threads 2
+scripts/recalibrate.py --model tgn_mooc_s2_ssm0.9c0.8 --epochs 3 --threads 2
+scripts/recalibrate.py --model tgn_mooc_s2_ssm0.9c0.8_nemb --epochs 3 --threads 2
+scripts/recalibrate.py --model tgn_wikipedia_s0_ssm0.9c0.8 --epochs 3 --threads 2
+scripts/recalibrate.py --model tgn_wikipedia_s0_ssm0.9c0.8_nemb --epochs 3 --threads 2
+scripts/recalibrate.py --model tgn_wikipedia_s1_ssm0.9c0.8 --epochs 3 --threads 2
+scripts/recalibrate.py --model tgn_wikipedia_s1_ssm0.9c0.8_nemb --epochs 3 --threads 2
+scripts/recalibrate.py --model tgn_wikipedia_s2_ssm0.9c0.8 --epochs 3 --threads 2
+scripts/recalibrate.py --model tgn_wikipedia_s2_ssm0.9c0.8_nemb --epochs 3 --threads 2
+scripts/recalibrate.py --model tgn_reddit_s0_ssm0.9c0.8 --epochs 3 --threads 2
+scripts/recalibrate.py --model tgn_reddit_s0_ssm0.9c0.8_nemb --epochs 3 --threads 2
+scripts/recalibrate.py --model tgn_reddit_s1_ssm0.9c0.8 --epochs 3 --threads 2
+scripts/recalibrate.py --model tgn_reddit_s1_ssm0.9c0.8_nemb --epochs 3 --threads 2
+scripts/recalibrate.py --model tgn_reddit_s2_ssm0.9c0.8 --epochs 3 --threads 2
+scripts/recalibrate.py --model tgn_reddit_s2_ssm0.9c0.8_nemb --epochs 3 --threads 2
+scripts/eval_test_ap.py --threads 2 --models tgn_mooc_s0_ssm0.9c0.8_recal tgn_mooc_s0_ssm0.9c0.8_nemb_recal tgn_mooc_s1_ssm0.9c0.8_recal tgn_mooc_s1_ssm0.9c0.8_nemb_recal tgn_mooc_s2_ssm0.9c0.8_recal tgn_mooc_s2_ssm0.9c0.8_nemb_recal tgn_wikipedia_s0_ssm0.9c0.8_recal tgn_wikipedia_s0_ssm0.9c0.8_nemb_recal tgn_wikipedia_s1_ssm0.9c0.8_recal tgn_wikipedia_s1_ssm0.9c0.8_nemb_recal tgn_wikipedia_s2_ssm0.9c0.8_recal tgn_wikipedia_s2_ssm0.9c0.8_nemb_recal tgn_reddit_s0_ssm0.9c0.8_recal tgn_reddit_s0_ssm0.9c0.8_nemb_recal tgn_reddit_s1_ssm0.9c0.8_recal tgn_reddit_s1_ssm0.9c0.8_nemb_recal tgn_reddit_s2_ssm0.9c0.8_recal tgn_reddit_s2_ssm0.9c0.8_nemb_recal  # needs: tgn_mooc_s0_ssm0.9c0.8_recal.pt tgn_mooc_s0_ssm0.9c0.8_nemb_recal.pt tgn_mooc_s1_ssm0.9c0.8_recal.pt tgn_mooc_s1_ssm0.9c0.8_nemb_recal.pt tgn_mooc_s2_ssm0.9c0.8_recal.pt tgn_mooc_s2_ssm0.9c0.8_nemb_recal.pt tgn_wikipedia_s0_ssm0.9c0.8_recal.pt tgn_wikipedia_s0_ssm0.9c0.8_nemb_recal.pt tgn_wikipedia_s1_ssm0.9c0.8_recal.pt tgn_wikipedia_s1_ssm0.9c0.8_nemb_recal.pt tgn_wikipedia_s2_ssm0.9c0.8_recal.pt tgn_wikipedia_s2_ssm0.9c0.8_nemb_recal.pt tgn_reddit_s0_ssm0.9c0.8_recal.pt tgn_reddit_s0_ssm0.9c0.8_nemb_recal.pt tgn_reddit_s1_ssm0.9c0.8_recal.pt tgn_reddit_s1_ssm0.9c0.8_nemb_recal.pt tgn_reddit_s2_ssm0.9c0.8_recal.pt tgn_reddit_s2_ssm0.9c0.8_nemb_recal.pt
+scripts/eval_test_ap.py --carried --threads 2 --models tgn_mooc_s0_ssm0.9c0.8_recal tgn_mooc_s0_ssm0.9c0.8_nemb_recal tgn_mooc_s1_ssm0.9c0.8_recal tgn_mooc_s1_ssm0.9c0.8_nemb_recal tgn_mooc_s2_ssm0.9c0.8_recal tgn_mooc_s2_ssm0.9c0.8_nemb_recal tgn_wikipedia_s0_ssm0.9c0.8_recal tgn_wikipedia_s0_ssm0.9c0.8_nemb_recal tgn_wikipedia_s1_ssm0.9c0.8_recal tgn_wikipedia_s1_ssm0.9c0.8_nemb_recal tgn_wikipedia_s2_ssm0.9c0.8_recal tgn_wikipedia_s2_ssm0.9c0.8_nemb_recal tgn_reddit_s0_ssm0.9c0.8_recal tgn_reddit_s0_ssm0.9c0.8_nemb_recal tgn_reddit_s1_ssm0.9c0.8_recal tgn_reddit_s1_ssm0.9c0.8_nemb_recal tgn_reddit_s2_ssm0.9c0.8_recal tgn_reddit_s2_ssm0.9c0.8_nemb_recal  # needs: tgn_mooc_s0_ssm0.9c0.8_recal.pt tgn_mooc_s0_ssm0.9c0.8_nemb_recal.pt tgn_mooc_s1_ssm0.9c0.8_recal.pt tgn_mooc_s1_ssm0.9c0.8_nemb_recal.pt tgn_mooc_s2_ssm0.9c0.8_recal.pt tgn_mooc_s2_ssm0.9c0.8_nemb_recal.pt tgn_wikipedia_s0_ssm0.9c0.8_recal.pt tgn_wikipedia_s0_ssm0.9c0.8_nemb_recal.pt tgn_wikipedia_s1_ssm0.9c0.8_recal.pt tgn_wikipedia_s1_ssm0.9c0.8_nemb_recal.pt tgn_wikipedia_s2_ssm0.9c0.8_recal.pt tgn_wikipedia_s2_ssm0.9c0.8_nemb_recal.pt tgn_reddit_s0_ssm0.9c0.8_recal.pt tgn_reddit_s0_ssm0.9c0.8_nemb_recal.pt tgn_reddit_s1_ssm0.9c0.8_recal.pt tgn_reddit_s1_ssm0.9c0.8_nemb_recal.pt tgn_reddit_s2_ssm0.9c0.8_recal.pt tgn_reddit_s2_ssm0.9c0.8_nemb_recal.pt

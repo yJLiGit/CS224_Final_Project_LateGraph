@@ -1,0 +1,8 @@
+{
+ "model": "tgn_mooc_s3_tefixed",
+ "data": "mooc",
+ "test_ap": 0.8197611560234187,
+ "val_ap": 0.8617836247012224,
+ "last_update_max": 2250150,
+ "t_last_val": 2250150
+}

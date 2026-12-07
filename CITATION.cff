@@ -1,0 +1,15 @@
+cff-version: 1.2.0
+message: "If you use this code or its results, please cite it as below."
+title: "LateGraph: exact repair of temporal-GNN memory after deletion requests"
+authors:
+  - family-names: Li
+    given-names: Yijin
+  - family-names: Zhou
+    given-names: Lexi
+license: MIT
+repository-code: "https://github.com/yJLiGit/CS224_Final_Project_LateGraph"
+keywords:
+  - temporal graph neural networks
+  - machine unlearning
+  - PyTorch Geometric
+  - TGN

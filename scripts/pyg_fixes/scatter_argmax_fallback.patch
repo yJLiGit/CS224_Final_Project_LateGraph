@@ -1,0 +1,13 @@
+--- a/torch_geometric/utils/_scatter.py
++++ b/torch_geometric/utils/_scatter.py
+@@ -177,7 +177,9 @@
+         res.scatter_reduce_(0, index, src.detach(), reduce="amax",
+                             include_self=True)
+ 
+-    out = index.new_full((dim_size, ), fill_value=dim_size - 1)
++    # A group without any entry gets the index `src.size(0)`, one past the
++    # last entry (as in `torch_scatter`), not the index of another group.
++    out = index.new_full((dim_size, ), fill_value=src.size(0))
+     nonzero = (src == res[index]).nonzero().view(-1)
+     out[index[nonzero]] = nonzero
+ 

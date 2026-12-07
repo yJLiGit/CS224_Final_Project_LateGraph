@@ -1,0 +1,7 @@
+{
+ "model": "tgn_wikipedia_s0_mixer_k20_dyglib",
+ "data": "wikipedia",
+ "test_ap": 0.9353265015756749,
+ "val_ap_recomputed": 0.9435986351818314,
+ "val_ap": 0.9435986351818314
+}

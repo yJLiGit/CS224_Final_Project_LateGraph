@@ -1,0 +1,8 @@
+{
+ "model": "tgn_wikipedia_s1_p5_ep60",
+ "data": "wikipedia",
+ "test_ap": 0.961390126091954,
+ "val_ap_recomputed": 0.9667243125811577,
+ "val_ap": 0.9732467009735412,
+ "order": "eval"
+}

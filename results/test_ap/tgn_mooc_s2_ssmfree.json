@@ -1,0 +1,7 @@
+{
+ "model": "tgn_mooc_s2_ssmfree",
+ "data": "mooc",
+ "test_ap": 0.6692316081072357,
+ "val_ap_recomputed": 0.6813710686554144,
+ "val_ap": 0.8252956375477757
+}

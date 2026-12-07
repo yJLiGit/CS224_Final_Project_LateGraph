@@ -1,0 +1,8 @@
+{
+ "model": "tgn_mooc_s1_jodie_recal",
+ "data": "mooc",
+ "test_ap": 0.7648193151470584,
+ "val_ap_recomputed": 0.8070871351331977,
+ "val_ap": 0.8070871351331977,
+ "order": "eval"
+}

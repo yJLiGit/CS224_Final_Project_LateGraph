@@ -1,0 +1,24 @@
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.pytest_cache/
+# per-query arrays written next to each result (large, not used by any table or figure)
+results/**/*.npz
+# scratch runs
+results/**/debug_*
+
+# local environments and editor files
+.venv/
+venv/
+.env
+.env.*
+.idea/
+.vscode/
+*.egg-info/
+
+# data and checkpoints live in $LATEGRAPH_HOME (default ~/.cache/lategraph), never in the repository
+*.pt
+*.pth
+*.ckpt
+*.parquet
+*.csv

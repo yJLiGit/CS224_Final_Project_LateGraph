@@ -1,0 +1,2 @@
+# Scale study (tgbl-coin, 22.8M events): one default TGN (GRU memory), as many epochs as fit in 2 hours, 4 threads
+scripts/train_tgn_scale.py --data tgbl-coin --seed 0 --hours 2 --threads 4
